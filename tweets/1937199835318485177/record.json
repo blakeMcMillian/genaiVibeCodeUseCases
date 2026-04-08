@@ -1,0 +1,315 @@
+{
+  "attached_media": [
+    {
+      "height": 2336,
+      "media_key": "3_1937199156860452864",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GuJQXpPagAA2ALA.jpg",
+      "width": 1080
+    },
+    {
+      "height": 2336,
+      "media_key": "3_1937199161604210693",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GuJQX66agAUaAeF.jpg",
+      "width": 1080
+    },
+    {
+      "height": 2336,
+      "media_key": "3_1937199184324792321",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GuJQZPjbEAEXgug.jpg",
+      "width": 1080
+    },
+    {
+      "height": 2336,
+      "media_key": "3_1937199222031622144",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GuJQbcBboAAhj7I.jpg",
+      "width": 1080
+    }
+  ],
+  "author": {
+    "created_at": "2014-06-25T22:38:54.000Z",
+    "description": "Compiling in real-time, the race towards AGI.\n\nThe Largest Show on X for AI.\n\n\ud83d\uddde\ufe0f Get my daily AI analysis newsletter to your email  \ud83d\udc49 https://t.co/6LBxO8215l",
+    "entities": {
+      "description": {
+        "urls": [
+          {
+            "display_url": "rohan-paul.com",
+            "end": 157,
+            "expanded_url": "https://www.rohan-paul.com",
+            "start": 134,
+            "url": "https://t.co/6LBxO8215l"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "rohan-paul.com",
+            "end": 23,
+            "expanded_url": "http://www.rohan-paul.com",
+            "start": 0,
+            "url": "https://t.co/2NKnK0wIil"
+          }
+        ]
+      }
+    },
+    "id": "2588345408",
+    "location": "Ex Inv Banking (Deutsche)",
+    "name": "Rohan Paul",
+    "pinned_tweet_id": "1965551636082032917",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 142263,
+      "following_count": 7469,
+      "like_count": 63159,
+      "listed_count": 2449,
+      "media_count": 28365,
+      "tweet_count": 69928
+    },
+    "url": "https://t.co/2NKnK0wIil",
+    "username": "rohanpaul_ai",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "OCR Based, Emergency Navigation",
+    "tweet_id": "1937199835318485177",
+    "tweet_url": "https://x.com/rohanpaul_ai/status/1937199835318485177?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_1937199156860452864",
+        "3_1937199161604210693",
+        "3_1937199184324792321",
+        "3_1937199222031622144"
+      ]
+    },
+    "author_id": "2588345408",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+          "id": "1557696420500541440",
+          "name": "Automotive, Aircraft & Boat Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1620189216029163524",
+          "name": "ChatGPT"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "GPS & Maps",
+          "id": "1037076248877395968",
+          "name": "GPS and maps"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Car culture",
+          "id": "847528391163092993",
+          "name": "Automotive"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Offroad vehicles",
+          "id": "847528966525145089",
+          "name": "Offroad vehicles"
+        }
+      }
+    ],
+    "conversation_id": "1937199835318485177",
+    "created_at": "2025-06-23T17:23:26.000Z",
+    "edit_controls": {
+      "editable_until": "2025-06-23T18:23:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1937199835318485177"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 6,
+          "normalized_text": "ChatGPT",
+          "probability": 0.8391,
+          "start": 0,
+          "type": "Other"
+        },
+        {
+          "end": 129,
+          "normalized_text": "ATV",
+          "probability": 0.3998,
+          "start": 127,
+          "type": "Organization"
+        },
+        {
+          "end": 163,
+          "normalized_text": "GPS",
+          "probability": 0.353,
+          "start": 161,
+          "type": "Organization"
+        },
+        {
+          "end": 181,
+          "normalized_text": "ChatGPT",
+          "probability": 0.8803,
+          "start": 175,
+          "type": "Other"
+        },
+        {
+          "end": 208,
+          "normalized_text": "ChatGPT",
+          "probability": 0.8096,
+          "start": 202,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/p0eBZSXAQI",
+          "end": 297,
+          "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+          "media_key": "3_1937199156860452864",
+          "start": 274,
+          "url": "https://t.co/p0eBZSXAQI"
+        },
+        {
+          "display_url": "pic.x.com/p0eBZSXAQI",
+          "end": 297,
+          "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+          "media_key": "3_1937199161604210693",
+          "start": 274,
+          "url": "https://t.co/p0eBZSXAQI"
+        },
+        {
+          "display_url": "pic.x.com/p0eBZSXAQI",
+          "end": 297,
+          "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+          "media_key": "3_1937199184324792321",
+          "start": 274,
+          "url": "https://t.co/p0eBZSXAQI"
+        },
+        {
+          "display_url": "pic.x.com/p0eBZSXAQI",
+          "end": 297,
+          "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+          "media_key": "3_1937199222031622144",
+          "start": 274,
+          "url": "https://t.co/p0eBZSXAQI"
+        }
+      ]
+    },
+    "id": "1937199835318485177",
+    "lang": "en",
+    "note_tweet": {
+      "text": "ChatGPT literally saved this guy\u2019s life after he got lost in the woods.\n\nThe groupd got lost for 5 hrs in unmapped woods on an ATV ride, then one guy sent phone GPS coords to ChatGPT every few minutes. ChatGPT replied with clear compass cues, road names, and terrain notes, guiding them back to town unharmed.\n\nFrom r/ChatGPT/Own_Analyst3795"
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1852,
+      "impression_count": 1533640,
+      "like_count": 5302,
+      "quote_count": 235,
+      "reply_count": 352,
+      "retweet_count": 404
+    },
+    "reply_settings": "everyone",
+    "text": "ChatGPT literally saved this guy\u2019s life after he got lost in the woods.\n\nThe groupd got lost for 5 hrs in unmapped woods on an ATV ride, then one guy sent phone GPS coords to ChatGPT every few minutes. ChatGPT replied with clear compass cues, road names, and terrain notes, https://t.co/p0eBZSXAQI"
+  }
+}

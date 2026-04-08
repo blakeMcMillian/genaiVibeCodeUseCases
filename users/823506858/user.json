@@ -1,0 +1,46 @@
+{
+  "created_at": "2012-09-14T15:44:30.000Z",
+  "description": "Currently building @OpenPipeAI (acquired by @CoreWeave). Formerly @ycombinator, @google.",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 30,
+          "start": 19,
+          "username": "OpenPipeAI"
+        },
+        {
+          "end": 54,
+          "start": 44,
+          "username": "CoreWeave"
+        },
+        {
+          "end": 78,
+          "start": 66,
+          "username": "ycombinator"
+        },
+        {
+          "end": 87,
+          "start": 80,
+          "username": "google"
+        }
+      ]
+    }
+  },
+  "id": "823506858",
+  "location": "Seattle",
+  "name": "Kyle Corbitt",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1991638137173688320/cAEpKRUy_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 19930,
+    "following_count": 275,
+    "like_count": 6735,
+    "listed_count": 404,
+    "media_count": 259,
+    "tweet_count": 2911
+  },
+  "username": "corbtt",
+  "verified": true,
+  "verified_type": "blue"
+}

@@ -1,0 +1,171 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 35166,
+      "height": 704,
+      "media_key": "13_1952844501950836736",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1952844501950836736/img/a_XCwFlzBPqeAzzk.jpg",
+      "public_metrics": {
+        "view_count": 17114
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1952844501950836736/vid/avc1/490x270/FOtPb1ePaSLsoYSE.mp4"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1952844501950836736/vid/avc1/654x360/7srNyM9zF1cFZTJR.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1952844501950836736/vid/avc1/1280x704/_4ZNNRWo_W-OGq61.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/1952844501950836736/pl/gdTndcxcLaJxmilU.m3u8"
+        }
+      ],
+      "width": 1280
+    }
+  ],
+  "author": {
+    "created_at": "2017-10-24T22:38:37.000Z",
+    "description": "Partner @a16z AI \ud83e\udd16 and twin to @omooretweets | Investor in @elevenlabs, @bfl_ml, @hedra_labs, @krea_ai, @MireloAI, @ShizukuAILabs, @wabi, @WaveFormsAI",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 13,
+            "start": 8,
+            "username": "a16z"
+          },
+          {
+            "end": 44,
+            "start": 31,
+            "username": "omooretweets"
+          },
+          {
+            "end": 70,
+            "start": 59,
+            "username": "elevenlabs"
+          },
+          {
+            "end": 79,
+            "start": 72,
+            "username": "bfl_ml"
+          },
+          {
+            "end": 92,
+            "start": 81,
+            "username": "hedra_labs"
+          },
+          {
+            "end": 102,
+            "start": 94,
+            "username": "krea_ai"
+          },
+          {
+            "end": 113,
+            "start": 104,
+            "username": "MireloAI"
+          },
+          {
+            "end": 129,
+            "start": 115,
+            "username": "ShizukuAILabs"
+          },
+          {
+            "end": 136,
+            "start": 131,
+            "username": "wabi"
+          },
+          {
+            "end": 150,
+            "start": 138,
+            "username": "WaveFormsAI"
+          }
+        ]
+      }
+    },
+    "id": "922955517030408192",
+    "location": "San Francisco, CA",
+    "name": "Justine Moore",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1987694712883691520/gK8yLQrE_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 161557,
+      "following_count": 957,
+      "like_count": 48194,
+      "listed_count": 2182,
+      "media_count": 3743,
+      "tweet_count": 11583
+    },
+    "username": "venturetwins",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Genie 3, world explorer and generative games",
+    "tweet_id": "1952845984784105688",
+    "tweet_url": "https://x.com/venturetwins/status/1952845984784105688?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_1952844501950836736"
+      ]
+    },
+    "author_id": "922955517030408192",
+    "conversation_id": "1952845984784105688",
+    "created_at": "2025-08-05T21:35:39.000Z",
+    "edit_controls": {
+      "editable_until": "2025-08-05T22:35:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1952845984784105688"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 37,
+          "normalized_text": "Genie 3",
+          "probability": 0.9689,
+          "start": 31,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mlGkHmsjGp",
+          "end": 291,
+          "expanded_url": "https://x.com/venturetwins/status/1952845984784105688/video/1",
+          "media_key": "13_1952844501950836736",
+          "start": 268,
+          "url": "https://t.co/mlGkHmsjGp"
+        }
+      ]
+    },
+    "id": "1952845984784105688",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 160,
+      "impression_count": 75022,
+      "like_count": 504,
+      "quote_count": 9,
+      "reply_count": 24,
+      "retweet_count": 39
+    },
+    "reply_settings": "everyone",
+    "text": "Blown away by the outputs from Genie 3. \n\nThis is a huge moment for world models - we now have real-time, playable simulations that you can generate from a text prompt.\n\nI pulled together some of my favorite outputs that showcase how you can interact with the scenes\ud83d\udc47 https://t.co/mlGkHmsjGp"
+  }
+}

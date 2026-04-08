@@ -1,0 +1,431 @@
+{
+  "attached_media": [
+    {
+      "height": 937,
+      "media_key": "3_2032826121457381385",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HDYMlkuaMAkl_eG.jpg",
+      "width": 1179
+    },
+    {
+      "height": 1193,
+      "media_key": "3_2032826121301958656",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HDYMlkJWoAASu6I.jpg",
+      "width": 1179
+    },
+    {
+      "height": 831,
+      "media_key": "3_2032826121428008961",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HDYMlknaAAE6E7_.jpg",
+      "width": 1179
+    },
+    {
+      "height": 823,
+      "media_key": "3_2032826121285140480",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HDYMlkFWAAA-HyI.jpg",
+      "width": 1179
+    }
+  ],
+  "author": {
+    "created_at": "2018-08-03T14:04:31.000Z",
+    "description": "searching for patterns | AI @limitlessFT | @26cryptocapital | Prev. @coinbase @consensys",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 40,
+            "start": 28,
+            "username": "limitlessFT"
+          },
+          {
+            "end": 59,
+            "start": 43,
+            "username": "26cryptocapital"
+          },
+          {
+            "end": 77,
+            "start": 68,
+            "username": "coinbase"
+          },
+          {
+            "end": 88,
+            "start": 78,
+            "username": "consensys"
+          }
+        ]
+      }
+    },
+    "id": "1025381906173583361",
+    "location": "Metaverse",
+    "name": "Ejaaz",
+    "pinned_tweet_id": "2028990731747049785",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2028549983431987200/A0a062o__normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 50474,
+      "following_count": 694,
+      "like_count": 56314,
+      "listed_count": 1605,
+      "media_count": 315,
+      "tweet_count": 4573
+    },
+    "username": "cryptopunk7213",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2032696932771180544",
+          "3_2032696939087536128",
+          "3_2032696942816276480",
+          "3_2032696946725629956"
+        ]
+      },
+      "author_id": "2228640597",
+      "conversation_id": "2032696950630252586",
+      "created_at": "2026-03-14T05:54:53.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-14T06:54:53.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2032696950630252586"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "theaustralian.com.au/business/techn\u2026",
+            "end": 37,
+            "expanded_url": "https://www.theaustralian.com.au/business/technology/tech-boss-uses-ai-and-chatgpt-to-create-cancer-vaccine-for-his-dying-dog/news-story/292a21bcbe93efa17810bfcfcdfadbf7",
+            "start": 14,
+            "status": 403,
+            "unwound_url": "https://www.theaustralian.com.au/business/technology/tech-boss-uses-ai-and-chatgpt-to-create-cancer-vaccine-for-his-dying-dog/news-story/292a21bcbe93efa17810bfcfcdfadbf7",
+            "url": "https://t.co/fA4oTX8fB9"
+          },
+          {
+            "display_url": "pic.x.com/A4LtSnMnYJ",
+            "end": 61,
+            "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+            "media_key": "3_2032696932771180544",
+            "start": 38,
+            "url": "https://t.co/A4LtSnMnYJ"
+          },
+          {
+            "display_url": "pic.x.com/A4LtSnMnYJ",
+            "end": 61,
+            "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+            "media_key": "3_2032696939087536128",
+            "start": 38,
+            "url": "https://t.co/A4LtSnMnYJ"
+          },
+          {
+            "display_url": "pic.x.com/A4LtSnMnYJ",
+            "end": 61,
+            "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+            "media_key": "3_2032696942816276480",
+            "start": 38,
+            "url": "https://t.co/A4LtSnMnYJ"
+          },
+          {
+            "display_url": "pic.x.com/A4LtSnMnYJ",
+            "end": 61,
+            "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+            "media_key": "3_2032696946725629956",
+            "start": 38,
+            "url": "https://t.co/A4LtSnMnYJ"
+          }
+        ]
+      },
+      "id": "2032696950630252586",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 6381,
+        "impression_count": 13005642,
+        "like_count": 12850,
+        "quote_count": 731,
+        "reply_count": 225,
+        "retweet_count": 1763
+      },
+      "reply_settings": "everyone",
+      "text": "This is wild. https://t.co/fA4oTX8fB9 https://t.co/A4LtSnMnYJ"
+    }
+  ],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Cancer Vaccine, with ChatGPT",
+    "tweet_id": "2032826128306470987",
+    "tweet_url": "https://x.com/cryptopunk7213/status/2032826128306470987?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_2032826121457381385",
+        "3_2032826121301958656",
+        "3_2032826121428008961",
+        "3_2032826121285140480"
+      ]
+    },
+    "author_id": "1025381906173583361",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1620189216029163524",
+          "name": "ChatGPT"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2032826128306470987",
+    "created_at": "2026-03-14T14:28:11.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-14T15:28:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2032826128306470987"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 40,
+          "normalized_text": "AI",
+          "probability": 0.6953,
+          "start": 39,
+          "type": "Organization"
+        },
+        {
+          "end": 59,
+          "normalized_text": "cancer",
+          "probability": 0.4965,
+          "start": 54,
+          "type": "Other"
+        },
+        {
+          "end": 92,
+          "normalized_text": "DNA",
+          "probability": 0.7996,
+          "start": 90,
+          "type": "Other"
+        },
+        {
+          "end": 203,
+          "normalized_text": "google",
+          "probability": 0.4457,
+          "start": 198,
+          "type": "Other"
+        },
+        {
+          "end": 226,
+          "normalized_text": "CHATGPT",
+          "probability": 0.8223,
+          "start": 220,
+          "type": "Other"
+        },
+        {
+          "end": 247,
+          "normalized_text": "DNA",
+          "probability": 0.7191,
+          "start": 245,
+          "type": "Other"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 189,
+          "id": "1482581556",
+          "start": 175,
+          "username": "demishassabis"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EiaG8bhTOB",
+          "end": 303,
+          "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+          "media_key": "3_2032826121457381385",
+          "start": 280,
+          "url": "https://t.co/EiaG8bhTOB"
+        },
+        {
+          "display_url": "pic.x.com/EiaG8bhTOB",
+          "end": 303,
+          "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+          "media_key": "3_2032826121301958656",
+          "start": 280,
+          "url": "https://t.co/EiaG8bhTOB"
+        },
+        {
+          "display_url": "pic.x.com/EiaG8bhTOB",
+          "end": 303,
+          "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+          "media_key": "3_2032826121428008961",
+          "start": 280,
+          "url": "https://t.co/EiaG8bhTOB"
+        },
+        {
+          "display_url": "pic.x.com/EiaG8bhTOB",
+          "end": 303,
+          "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+          "media_key": "3_2032826121285140480",
+          "start": 280,
+          "url": "https://t.co/EiaG8bhTOB"
+        },
+        {
+          "display_url": "x.com/sebkrier/statu\u2026",
+          "end": 327,
+          "expanded_url": "https://twitter.com/sebkrier/status/2032696950630252586",
+          "start": 304,
+          "url": "https://t.co/nfQDdAjiBz"
+        }
+      ]
+    },
+    "id": "2032826128306470987",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 189,
+            "id": "1482581556",
+            "start": 175,
+            "username": "demishassabis"
+          }
+        ]
+      },
+      "text": "this is so fucking wholesome\n\nguy used AI to save his cancer-ridden dog by sequencing its DNA and creating a CUSTOM cure. \n\nthe tech behind this is fucking awesome (well done @demishassabis and the google team):\n\n- used CHATGPT to sequence dogs DNA discovers mutations\n\n- ran the mutations through Google\u2019s Alphafold (AI protein sequencer) which CREATED A CUSTOM VACCINE TO TREAT THEM.\n\n- treated dog and reduced tumour by 50% in WEEKS. dog is alive and well.\n\n- this is the 1st time AI has been used to create a custom vaccine for a dog (and it worked)\n\n- dude is now working on similar vaccines for humans using AI! \n\n2026 is definitely the year we see AI change personalised medicine in a HUGE way\n\nso sick"
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 5388,
+      "impression_count": 1340347,
+      "like_count": 10210,
+      "quote_count": 316,
+      "reply_count": 287,
+      "retweet_count": 1386
+    },
+    "referenced_tweets": [
+      {
+        "id": "2032696950630252586",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "this is so fucking wholesome\n\nguy used AI to save his cancer-ridden dog by sequencing its DNA and creating a CUSTOM cure. \n\nthe tech behind this is fucking awesome (well done @demishassabis and the google team):\n\n- used CHATGPT to sequence dogs DNA discovers mutations\n\n- ran the https://t.co/EiaG8bhTOB https://t.co/nfQDdAjiBz"
+  }
+}

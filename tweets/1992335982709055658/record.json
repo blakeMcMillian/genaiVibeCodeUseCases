@@ -1,0 +1,143 @@
+{
+  "attached_media": [
+    {
+      "height": 960,
+      "media_key": "3_1992335942191923200",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G6Yy-8uXwAAMVGo.jpg",
+      "width": 1280
+    },
+    {
+      "height": 896,
+      "media_key": "3_1992335967970082816",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G6YzAcwXQAAtgQt.jpg",
+      "width": 1200
+    }
+  ],
+  "author": {
+    "created_at": "2012-07-25T22:59:42.000Z",
+    "description": "Markdown engineer. Creator of @tailwindcss. Listener of Slayer. Austin 3:16.",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 42,
+            "start": 30,
+            "username": "tailwindcss"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "tailwindcss.com",
+            "end": 23,
+            "expanded_url": "https://tailwindcss.com",
+            "start": 0,
+            "url": "https://t.co/Sb9XawrHZ8"
+          }
+        ]
+      }
+    },
+    "id": "716933677",
+    "name": "Adam Wathan",
+    "pinned_tweet_id": "1941162664652411106",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1677042510839857154/Kq4tpySA_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 285959,
+      "following_count": 819,
+      "like_count": 13714,
+      "listed_count": 2757,
+      "media_count": 5042,
+      "tweet_count": 42401
+    },
+    "url": "https://t.co/Sb9XawrHZ8",
+    "username": "adamwathan",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Floor Plan from images",
+    "tweet_id": "1992335982709055658",
+    "tweet_url": "https://x.com/adamwathan/status/1992335982709055658?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_1992335942191923200",
+        "3_1992335967970082816"
+      ]
+    },
+    "author_id": "716933677",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "for types of exercises& fitness and moves, e.g., yoga, crunches, squats ",
+          "id": "162",
+          "name": "Exercise & fitness"
+        },
+        "entity": {
+          "description": "Exercises",
+          "id": "872554146750017536",
+          "name": "Exercises"
+        }
+      }
+    ],
+    "conversation_id": "1992335982709055658",
+    "created_at": "2025-11-22T20:54:48.000Z",
+    "edit_controls": {
+      "editable_until": "2025-11-22T21:54:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "1992335982709055658"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 25,
+          "normalized_text": "Nano Banana Pro",
+          "probability": 0.7774,
+          "start": 11,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hZ1TKI1vCv",
+          "end": 160,
+          "expanded_url": "https://x.com/adamwathan/status/1992335982709055658/photo/1",
+          "media_key": "3_1992335942191923200",
+          "start": 137,
+          "url": "https://t.co/hZ1TKI1vCv"
+        },
+        {
+          "display_url": "pic.x.com/hZ1TKI1vCv",
+          "end": 160,
+          "expanded_url": "https://x.com/adamwathan/status/1992335982709055658/photo/1",
+          "media_key": "3_1992335967970082816",
+          "start": 137,
+          "url": "https://t.co/hZ1TKI1vCv"
+        }
+      ]
+    },
+    "id": "1992335982709055658",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 2381,
+      "impression_count": 654598,
+      "like_count": 7764,
+      "quote_count": 44,
+      "reply_count": 143,
+      "retweet_count": 224
+    },
+    "reply_settings": "everyone",
+    "text": "Impressive Nano Banana Pro moment, gave it this wide angle photo of my basement gym and asked it to give me an overhead floor plan view: https://t.co/hZ1TKI1vCv"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 162162,
+      "height": 720,
+      "media_key": "13_2032863531385892869",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2032863531385892869/img/rh2RvJJ06Slp-ZR-.jpg",
+      "public_metrics": {
+        "view_count": 308692
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2032863531385892869/vid/avc1/480x270/emAxNsQigzyHqRUh.mp4"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2032863531385892869/vid/avc1/640x360/8eImUQSn1IivKf9x.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2032863531385892869/vid/avc1/1280x720/UNkVdW13gJSP3Iud.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2032863531385892869/pl/JpUYohrHKNf7vOJk.m3u8"
+        }
+      ],
+      "width": 1280
+    }
+  ],
+  "author": {
+    "created_at": "2020-06-29T12:51:14.000Z",
+    "description": "shitposting & building.",
+    "id": "1277585390254186496",
+    "name": "CG",
+    "pinned_tweet_id": "1950524713241071993",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1955738644528160769/cgVyKTcs_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 17572,
+      "following_count": 856,
+      "like_count": 144122,
+      "listed_count": 174,
+      "media_count": 2971,
+      "tweet_count": 82941
+    },
+    "username": "cgtwts",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": null,
+    "title": "Anthropic, marketing",
+    "tweet_id": "2032863625128587534",
+    "tweet_url": "https://x.com/cgtwts/status/2032863625128587534?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_2032863531385892869"
+      ]
+    },
+    "author_id": "1277585390254186496",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "SEO",
+          "id": "849075738321932288",
+          "name": "Search engine optimization"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Marketing",
+          "id": "857879016971186177",
+          "name": "Marketing"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "SEO",
+          "id": "849075738321932288",
+          "name": "Search engine optimization"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Marketing",
+          "id": "857879016971186177",
+          "name": "Marketing"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Digital marketing",
+          "id": "1088088915779579905",
+          "name": "Digital marketing"
+        }
+      }
+    ],
+    "conversation_id": "2032863625128587534",
+    "created_at": "2026-03-14T16:57:11.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-14T17:57:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2032863625128587534"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 24,
+          "normalized_text": "Anthropic",
+          "probability": 0.4382,
+          "start": 16,
+          "type": "Other"
+        },
+        {
+          "end": 81,
+          "normalized_text": "Austin lau",
+          "probability": 0.7406,
+          "start": 72,
+          "type": "Person"
+        },
+        {
+          "end": 231,
+          "normalized_text": "Claude Code",
+          "probability": 0.6503,
+          "start": 221,
+          "type": "Other"
+        },
+        {
+          "end": 239,
+          "normalized_text": "AI",
+          "probability": 0.623,
+          "start": 238,
+          "type": "Organization"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Gzyt1166qo",
+          "end": 311,
+          "expanded_url": "https://x.com/cgtwts/status/2032863625128587534/video/1",
+          "media_key": "13_2032863531385892869",
+          "start": 288,
+          "url": "https://t.co/Gzyt1166qo"
+        }
+      ]
+    },
+    "id": "2032863625128587534",
+    "lang": "en",
+    "note_tweet": {
+      "text": "This is INSANE, Anthropic ran its marketing with basically one person.\n\nAustin lau, a non-technical growth lead, was running paid search, paid social, email, and seo solo.\n\nHere\u2019s the workflow: \n\n> export ad CSVs into Claude Code\n> AI flags underperforming ads\n> agents generate new headlines + descriptions\n> Figma auto-swaps copy across 100 ad templates\n> MCP server pulls live Meta data\n\nThe results: \n\n> ad creation went from 2 hours to 15 minutes.\n> total marketing output grew 10\u00d7.\n> conversion rates landed 41% above industry average.\n\nOne person doing what used to take an entire marketing team."
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 9720,
+      "impression_count": 1064093,
+      "like_count": 6542,
+      "quote_count": 95,
+      "reply_count": 193,
+      "retweet_count": 436
+    },
+    "reply_settings": "everyone",
+    "text": "This is INSANE, Anthropic ran its marketing with basically one person.\n\nAustin lau, a non-technical growth lead, was running paid search, paid social, email, and seo solo.\n\nHere\u2019s the workflow: \n\n&gt; export ad CSVs into Claude Code\n&gt; AI flags underperforming ads\n&gt; agents generate https://t.co/Gzyt1166qo"
+  }
+}

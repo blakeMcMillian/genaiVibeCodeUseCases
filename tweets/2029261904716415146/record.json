@@ -1,0 +1,156 @@
+{
+  "attached_media": [
+    {
+      "height": 645,
+      "media_key": "3_2029261898575945728",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HCli8fzaoAAwd2s.jpg",
+      "width": 968
+    }
+  ],
+  "author": {
+    "created_at": "2020-06-29T12:51:14.000Z",
+    "description": "shitposting & building.",
+    "id": "1277585390254186496",
+    "name": "CG",
+    "pinned_tweet_id": "1950524713241071993",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1955738644528160769/cgVyKTcs_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 17572,
+      "following_count": 856,
+      "like_count": 144122,
+      "listed_count": 174,
+      "media_count": 2971,
+      "tweet_count": 82941
+    },
+    "username": "cgtwts",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2029240549643804672"
+        ]
+      },
+      "author_id": "1846671939437252609",
+      "conversation_id": "2029240601334436080",
+      "created_at": "2026-03-04T17:00:35.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-04T18:00:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2029240601334436080"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 81,
+            "normalized_text": "NotebookLM Studio",
+            "probability": 0.8592,
+            "start": 65,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/eHR1YqpxRN",
+            "end": 304,
+            "expanded_url": "https://x.com/NotebookLM/status/2029240601334436080/video/1",
+            "media_key": "13_2029240549643804672",
+            "start": 281,
+            "url": "https://t.co/eHR1YqpxRN"
+          }
+        ]
+      },
+      "id": "2029240601334436080",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 9703,
+        "impression_count": 3480984,
+        "like_count": 15019,
+        "quote_count": 610,
+        "reply_count": 498,
+        "retweet_count": 1711
+      },
+      "reply_settings": "everyone",
+      "text": "Introducing Cinematic Video Overviews, the next evolution of the NotebookLM Studio. Unlike standard templates, these are powered by a novel combination of our most advanced models to create bespoke, immersive videos from your sources. \n\nRolling out now for Ultra users in English! https://t.co/eHR1YqpxRN"
+    }
+  ],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "NotebookLM explainer video as a service",
+    "tweet_id": "2029261904716415146",
+    "tweet_url": "https://x.com/cgtwts/status/2029261904716415146?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_2029261898575945728"
+      ]
+    },
+    "author_id": "1277585390254186496",
+    "conversation_id": "2029261904716415146",
+    "created_at": "2026-03-04T18:25:14.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-04T19:25:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2029261904716415146"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 9,
+          "normalized_text": "NotebookLM",
+          "probability": 0.8283,
+          "start": 0,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EKpTAklH7U",
+          "end": 104,
+          "expanded_url": "https://x.com/cgtwts/status/2029261904716415146/photo/1",
+          "media_key": "3_2029261898575945728",
+          "start": 81,
+          "url": "https://t.co/EKpTAklH7U"
+        },
+        {
+          "display_url": "x.com/NotebookLM/sta\u2026",
+          "end": 128,
+          "expanded_url": "https://twitter.com/NotebookLM/status/2029240601334436080",
+          "start": 105,
+          "url": "https://t.co/z5DfLGBPoj"
+        }
+      ]
+    },
+    "id": "2029261904716415146",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1247,
+      "impression_count": 414892,
+      "like_count": 2514,
+      "quote_count": 2,
+      "reply_count": 32,
+      "retweet_count": 114
+    },
+    "referenced_tweets": [
+      {
+        "id": "2029240601334436080",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "NotebookLM just wiped out a whole bunch of video designers with a casual launch. https://t.co/EKpTAklH7U https://t.co/z5DfLGBPoj"
+  }
+}

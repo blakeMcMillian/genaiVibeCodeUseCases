@@ -1,0 +1,235 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 34600,
+      "height": 720,
+      "media_key": "13_2018196926479405056",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2018196926479405056/img/CmF2aw2RgNjooppG.jpg",
+      "public_metrics": {
+        "view_count": 16251
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2018196926479405056/vid/avc1/480x270/3gJLwz0JSp0WbFD6.mp4"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2018196926479405056/vid/avc1/640x360/n-3I13KbCYjVAeIy.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2018196926479405056/vid/avc1/1280x720/aI6wvhTwEAAOFLm1.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2018196926479405056/pl/NFepLXBJaRLmSO5B.m3u8?v=cfc"
+        }
+      ],
+      "width": 1280
+    }
+  ],
+  "author": {
+    "created_at": "2009-05-10T22:33:52.000Z",
+    "description": "Professor @Wharton studying AI, innovation & startups. Democratizing education using tech\nBook: https://t.co/CSmipbJ2jV\nSubstack: https://t.co/UIBhxu4bgq",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 18,
+            "start": 10,
+            "username": "Wharton"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "a.co/d/4VguzZz",
+            "end": 119,
+            "expanded_url": "https://a.co/d/4VguzZz",
+            "start": 96,
+            "url": "https://t.co/CSmipbJ2jV"
+          },
+          {
+            "display_url": "oneusefulthing.org",
+            "end": 153,
+            "expanded_url": "https://www.oneusefulthing.org/",
+            "start": 130,
+            "url": "https://t.co/UIBhxu4bgq"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "mgmt.wharton.upenn.edu/profile/emolli\u2026",
+            "end": 23,
+            "expanded_url": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+            "start": 0,
+            "url": "https://t.co/uItckI9ujc"
+          }
+        ]
+      }
+    },
+    "id": "39125788",
+    "location": "Philadelphia, PA",
+    "name": "Ethan Mollick",
+    "pinned_tweet_id": "1980069106855584157",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 339564,
+      "following_count": 585,
+      "like_count": 7103,
+      "listed_count": 7963,
+      "media_count": 14102,
+      "tweet_count": 34864
+    },
+    "url": "https://t.co/uItckI9ujc",
+    "username": "emollick",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Gene 3, History Simulator",
+    "tweet_id": "2018198584508760108",
+    "tweet_url": "https://x.com/emollick/status/2018198584508760108?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_2018196926479405056"
+      ]
+    },
+    "author_id": "39125788",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1412579054855671809",
+          "name": "Google Innovation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1462809963009503234",
+          "name": "Watercraft"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "id": "1462809963009503234",
+          "name": "Watercraft"
+        }
+      }
+    ],
+    "conversation_id": "2018198584508760108",
+    "created_at": "2026-02-02T05:43:33.000Z",
+    "edit_controls": {
+      "editable_until": "2026-02-02T06:38:47.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2018197383117463957",
+      "2018198584508760108"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 25,
+          "normalized_text": "WWI",
+          "probability": 0.8526,
+          "start": 23,
+          "type": "Other"
+        },
+        {
+          "end": 59,
+          "normalized_text": "Genie 3",
+          "probability": 0.8857,
+          "start": 53,
+          "type": "Other"
+        },
+        {
+          "end": 134,
+          "normalized_text": "Battle of Jutland",
+          "probability": 0.5949,
+          "start": 118,
+          "type": "Other"
+        },
+        {
+          "end": 218,
+          "normalized_text": "AI",
+          "probability": 0.4549,
+          "start": 217,
+          "type": "Organization"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tl7Iz0YkOM",
+          "end": 299,
+          "expanded_url": "https://x.com/emollick/status/2018198584508760108/video/1",
+          "media_key": "13_2018196926479405056",
+          "start": 276,
+          "url": "https://t.co/tl7Iz0YkOM"
+        }
+      ]
+    },
+    "id": "2018198584508760108",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 62,
+      "impression_count": 30205,
+      "like_count": 374,
+      "quote_count": 5,
+      "reply_count": 16,
+      "retweet_count": 21
+    },
+    "reply_settings": "everyone",
+    "text": "Took an old photo of a WWI battlecruiser, gave it to Genie 3, and prompted it to let me play as a torpedo boat at the Battle of Jutland.\n\nConsidering this is a research preview, astonishing how fast this has come. An AI dynamically generating the world with no game engine... https://t.co/tl7Iz0YkOM"
+  }
+}

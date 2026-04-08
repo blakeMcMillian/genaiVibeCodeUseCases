@@ -1,0 +1,255 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 122200,
+      "height": 1080,
+      "media_key": "13_2022634286243835905",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2022634286243835905/img/_ScI0KjHVSyl9WOg.jpg",
+      "public_metrics": {
+        "view_count": 34291
+      },
+      "type": "video",
+      "variants": [
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2022634286243835905/pl/sd59A68pDwLwnLZJ.m3u8?v=3b0"
+        },
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/480x270/I0AT72SxdcBiNFWz.mp4"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/640x360/2YEhizq2D4-Qptiz.mp4"
+        },
+        {
+          "bit_rate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/1920x1080/vqGv0iXsr94rNM6a.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/1280x720/Ue8qNDaDb0uamyB1.mp4"
+        }
+      ],
+      "width": 1920
+    }
+  ],
+  "author": {
+    "created_at": "2014-12-11T18:10:28.000Z",
+    "description": "McAfee Professor of Engineering @MIT; Co-Founder & CTO at Unreasonable Labs; AI-Driven Scientific Discovery",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 36,
+            "start": 32,
+            "username": "MIT"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "meche.mit.edu/people/faculty\u2026",
+            "end": 23,
+            "expanded_url": "https://meche.mit.edu/people/faculty/mbuehler@mit.edu",
+            "start": 0,
+            "url": "https://t.co/YY10ChEC0W"
+          }
+        ]
+      }
+    },
+    "id": "2915980918",
+    "location": "Cambridge, MA",
+    "name": "Markus J. Buehler",
+    "pinned_tweet_id": "2035311851563565551",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1133792154181021696/vn_-rmPd_normal.png",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 17795,
+      "following_count": 2345,
+      "like_count": 18215,
+      "listed_count": 221,
+      "media_count": 1216,
+      "tweet_count": 6293
+    },
+    "url": "https://t.co/YY10ChEC0W",
+    "username": "ProfBuehlerMIT",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Vibe Coding, 3D printed objects",
+    "tweet_id": "2022635227609268480",
+    "tweet_url": "https://x.com/ProfBuehlerMIT/status/2022635227609268480?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_2022634286243835905"
+      ]
+    },
+    "author_id": "2915980918",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1838998617064878080",
+          "name": "developers"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Web design",
+          "id": "849075668352499712",
+          "name": "Web design"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Web design",
+          "id": "849075668352499712",
+          "name": "Web design"
+        }
+      }
+    ],
+    "conversation_id": "2022635227609268480",
+    "created_at": "2026-02-14T11:33:11.000Z",
+    "edit_controls": {
+      "editable_until": "2026-02-14T12:33:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2022635227609268480"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 23,
+          "normalized_text": "Gemini 3 Deep Think",
+          "probability": 0.8922,
+          "start": 5,
+          "type": "Other"
+        },
+        {
+          "end": 182,
+          "normalized_text": "STL",
+          "probability": 0.5939,
+          "start": 180,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fMrdCjuzMG",
+          "end": 299,
+          "expanded_url": "https://x.com/ProfBuehlerMIT/status/2022635227609268480/video/1",
+          "media_key": "13_2022634286243835905",
+          "start": 276,
+          "url": "https://t.co/fMrdCjuzMG"
+        }
+      ]
+    },
+    "id": "2022635227609268480",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 353,
+            "id": "61559439",
+            "start": 346,
+            "username": "nvidia"
+          },
+          {
+            "end": 501,
+            "id": "1806359170830172162",
+            "start": 491,
+            "username": "GeminiApp"
+          }
+        ]
+      },
+      "text": "Gave Gemini 3 Deep Think an image of a 3D spider web and asked for an interactive design tool. It generated a full design suite (procedural control, simulation, optimization) with STL export capability. I used it to engineer new metamaterials and a spider-web inspired bridge design, 3D printed it, then validated the structural integrity with a @nvidia DGX Spark load test.  A mind-blowing example of the future of material and architecture design - image in, fabrication-ready design out! @GeminiApp"
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 269,
+      "impression_count": 95370,
+      "like_count": 666,
+      "quote_count": 17,
+      "reply_count": 41,
+      "retweet_count": 98
+    },
+    "reply_settings": "everyone",
+    "text": "Gave Gemini 3 Deep Think an image of a 3D spider web and asked for an interactive design tool. It generated a full design suite (procedural control, simulation, optimization) with STL export capability. I used it to engineer new metamaterials and a spider-web inspired bridge https://t.co/fMrdCjuzMG"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "created_at": "2022-09-19T09:41:12.000Z",
+  "description": "Follow Me.\n\nAs mentioned in Codex\nAs mentioned in @theinformation\nand @DaphneB76234\n\nhttps://t.co/WmRvQs4DAZ \nhttps://t.co/0pUPZy2C8j \nhttps://t.co/kR8Q677Nwg",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 65,
+          "start": 50,
+          "username": "theinformation"
+        },
+        {
+          "end": 83,
+          "start": 70,
+          "username": "DaphneB76234"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "tpot.live",
+          "end": 108,
+          "expanded_url": "http://tpot.live",
+          "start": 85,
+          "url": "https://t.co/WmRvQs4DAZ"
+        },
+        {
+          "display_url": "jasonbotterill.com",
+          "end": 133,
+          "expanded_url": "http://jasonbotterill.com",
+          "start": 110,
+          "url": "https://t.co/0pUPZy2C8j"
+        },
+        {
+          "display_url": "asciibench.com",
+          "end": 158,
+          "expanded_url": "http://asciibench.com",
+          "start": 135,
+          "url": "https://t.co/kR8Q677Nwg"
+        }
+      ]
+    },
+    "url": {
+      "urls": [
+        {
+          "display_url": "asciibench.com",
+          "end": 23,
+          "expanded_url": "http://asciibench.com",
+          "start": 0,
+          "url": "https://t.co/kR8Q677Nwg"
+        }
+      ]
+    }
+  },
+  "id": "1571796477542035456",
+  "location": "Blood Gulch",
+  "name": "JB",
+  "pinned_tweet_id": "2033023757925888398",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/2004874708161101829/GAwOd1wv_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 5476,
+    "following_count": 601,
+    "like_count": 100755,
+    "listed_count": 52,
+    "media_count": 8776,
+    "tweet_count": 25603
+  },
+  "url": "https://t.co/kR8Q677Nwg",
+  "username": "JasonBotterill",
+  "verified": true,
+  "verified_type": "blue"
+}

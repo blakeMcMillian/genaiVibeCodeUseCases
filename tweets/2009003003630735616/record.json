@@ -1,0 +1,139 @@
+{
+  "attached_media": [
+    {
+      "height": 854,
+      "media_key": "3_2009002327114698759",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G-Fo-Oya0AcH9Bk.jpg",
+      "width": 1012
+    },
+    {
+      "height": 730,
+      "media_key": "3_2009002407502712832",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G-FpC6QakAAIL_c.jpg",
+      "width": 1014
+    }
+  ],
+  "author": {
+    "created_at": "2012-09-14T15:44:30.000Z",
+    "description": "Currently building @OpenPipeAI (acquired by @CoreWeave). Formerly @ycombinator, @google.",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 30,
+            "start": 19,
+            "username": "OpenPipeAI"
+          },
+          {
+            "end": 54,
+            "start": 44,
+            "username": "CoreWeave"
+          },
+          {
+            "end": 78,
+            "start": 66,
+            "username": "ycombinator"
+          },
+          {
+            "end": 87,
+            "start": 80,
+            "username": "google"
+          }
+        ]
+      }
+    },
+    "id": "823506858",
+    "location": "Seattle",
+    "name": "Kyle Corbitt",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1991638137173688320/cAEpKRUy_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 19930,
+      "following_count": 275,
+      "like_count": 6735,
+      "listed_count": 404,
+      "media_count": 259,
+      "tweet_count": 2911
+    },
+    "username": "corbtt",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Return Orders on Amazon (it did my taxes for me)",
+    "tweet_id": "2009003003630735616",
+    "tweet_url": "https://x.com/corbtt/status/2009003003630735616?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_2009002327114698759",
+        "3_2009002407502712832"
+      ]
+    },
+    "author_id": "823506858",
+    "conversation_id": "2009003003630735616",
+    "created_at": "2026-01-07T20:43:36.000Z",
+    "edit_controls": {
+      "editable_until": "2026-01-07T21:43:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2009003003630735616"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 10,
+          "normalized_text": "Claude Code",
+          "probability": 0.5546,
+          "start": 0,
+          "type": "Person"
+        },
+        {
+          "end": 68,
+          "normalized_text": "Amazon",
+          "probability": 0.9015,
+          "start": 63,
+          "type": "Organization"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qw3AGr7fbc",
+          "end": 264,
+          "expanded_url": "https://x.com/corbtt/status/2009003003630735616/photo/1",
+          "media_key": "3_2009002327114698759",
+          "start": 241,
+          "url": "https://t.co/qw3AGr7fbc"
+        },
+        {
+          "display_url": "pic.x.com/qw3AGr7fbc",
+          "end": 264,
+          "expanded_url": "https://x.com/corbtt/status/2009003003630735616/photo/1",
+          "media_key": "3_2009002407502712832",
+          "start": 241,
+          "url": "https://t.co/qw3AGr7fbc"
+        }
+      ]
+    },
+    "id": "2009003003630735616",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 2024,
+      "impression_count": 335424,
+      "like_count": 3714,
+      "quote_count": 53,
+      "reply_count": 213,
+      "retweet_count": 137
+    },
+    "reply_settings": "everyone",
+    "text": "Claude Code just processed a return for the shoes I ordered on Amazon and ordered the next size up for me.\n\nCompletely autonomously, from a 2-sentence task description.\n\nHAVE YOU UPDATED YOUR WORLDVIEW THAT BROWSER AGENTS ACTUALLY WORK YET? https://t.co/qw3AGr7fbc"
+  }
+}

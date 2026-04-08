@@ -1,0 +1,35 @@
+{
+  "created_at": "2007-01-21T20:23:15.000Z",
+  "description": "Shopify CEO by day, Dad in evening, hacker at night, Aspiring comprehensivist. \n+ qmd !",
+  "entities": {
+    "url": {
+      "urls": [
+        {
+          "display_url": "changelog.shopify.com",
+          "end": 23,
+          "expanded_url": "https://changelog.shopify.com/",
+          "start": 0,
+          "url": "https://t.co/kOfIOuNdwf"
+        }
+      ]
+    }
+  },
+  "id": "676573",
+  "location": "Canada",
+  "name": "tobi lutke",
+  "pinned_tweet_id": "2013449759365755101",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1999293930936909824/_HWYanot_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 458380,
+    "following_count": 2166,
+    "like_count": 7589,
+    "listed_count": 4458,
+    "media_count": 495,
+    "tweet_count": 8508
+  },
+  "url": "https://t.co/kOfIOuNdwf",
+  "username": "tobi",
+  "verified": true,
+  "verified_type": "blue"
+}

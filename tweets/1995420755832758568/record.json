@@ -1,0 +1,387 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 42048,
+      "height": 1080,
+      "media_key": "13_1995420500231868417",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1995420500231868417/img/6PiOULvI5Mt0Xdsd.jpg",
+      "public_metrics": {
+        "view_count": 277305
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/640x360/A8V_inFRQMG7G1_P.mp4"
+        },
+        {
+          "bit_rate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/1920x1080/uZ_quwkfj7zztTw6.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/1280x720/Hcz5sfkvMV4807yY.mp4"
+        },
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/480x270/X9ZskzJE7K5kuINL.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/1995420500231868417/pl/1HI7pAhPjr4bZois.m3u8?v=cfc"
+        }
+      ],
+      "width": 1920
+    }
+  ],
+  "author": {
+    "created_at": "2024-05-01T18:05:55.000Z",
+    "description": "3DGS, AI, web, good UX. Day job doing innovation in ad land, working on https://t.co/slQ8mZ9Rvj, https://t.co/SHm2JeuMFl, Node Banana, easypeasyease\nLnkdn: https://t.co/K7yxmCakMe",
+    "entities": {
+      "description": {
+        "urls": [
+          {
+            "display_url": "reflct.app",
+            "end": 95,
+            "expanded_url": "http://reflct.app",
+            "start": 72,
+            "url": "https://t.co/slQ8mZ9Rvj"
+          },
+          {
+            "display_url": "flipperstudio.com",
+            "end": 120,
+            "expanded_url": "http://flipperstudio.com",
+            "start": 97,
+            "url": "https://t.co/SHm2JeuMFl"
+          },
+          {
+            "display_url": "bit.ly/4s1sYkj",
+            "end": 179,
+            "expanded_url": "http://bit.ly/4s1sYkj",
+            "start": 156,
+            "url": "https://t.co/K7yxmCakMe"
+          }
+        ]
+      }
+    },
+    "id": "1785732339626356736",
+    "location": "Auckland, NZ",
+    "name": "willie",
+    "pinned_tweet_id": "1997819640874205685",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1873296328027262976/6wO0LP7D_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 6111,
+      "following_count": 208,
+      "like_count": 905,
+      "listed_count": 81,
+      "media_count": 116,
+      "tweet_count": 911
+    },
+    "username": "ReflctWillie",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Architectural Plans, from Image",
+    "tweet_id": "1995420755832758568",
+    "tweet_url": "https://x.com/ReflctWillie/status/1995420755832758568?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_1995420500231868417"
+      ]
+    },
+    "author_id": "1785732339626356736",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+          "id": "1557696986668707842",
+          "name": "Household Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "description": "Google - AI",
+          "id": "10050907858",
+          "name": "Google - AI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "description": "Google Maps",
+          "id": "1006154112021377024",
+          "name": "Google Maps"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Home and garden",
+          "id": "864911475436957696",
+          "name": "Home and garden"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Gardening",
+          "id": "864913136821784576",
+          "name": "Gardening"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "GPS & Maps",
+          "id": "1037076248877395968",
+          "name": "GPS and maps"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gardening",
+          "id": "864913136821784576",
+          "name": "Gardening"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278016095144665089",
+          "name": "At home"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10043701926",
+          "name": "Google Maps"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Landscaping",
+          "id": "864913493580857344",
+          "name": "Landscaping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1277995430236680192",
+          "name": "Outdoors"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Landscaping",
+          "id": "864913493580857344",
+          "name": "Landscaping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1277995430236680192",
+          "name": "Outdoors"
+        }
+      }
+    ],
+    "conversation_id": "1995420755832758568",
+    "created_at": "2025-12-01T09:12:35.000Z",
+    "edit_controls": {
+      "editable_until": "2025-12-01T10:12:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "1995420755832758568"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 25,
+          "normalized_text": "Nano Banana  Pro",
+          "probability": 0.83,
+          "start": 10,
+          "type": "Other"
+        },
+        {
+          "end": 100,
+          "normalized_text": "Google  Maps",
+          "probability": 0.9307,
+          "start": 89,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zhwsGbaJam",
+          "end": 298,
+          "expanded_url": "https://x.com/ReflctWillie/status/1995420755832758568/video/1",
+          "media_key": "13_1995420500231868417",
+          "start": 275,
+          "url": "https://t.co/zhwsGbaJam"
+        }
+      ]
+    },
+    "id": "1995420755832758568",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 7068,
+      "impression_count": 638121,
+      "like_count": 7234,
+      "quote_count": 54,
+      "reply_count": 84,
+      "retweet_count": 344
+    },
+    "reply_settings": "everyone",
+    "text": "Turns out Nano Banana  Pro is great at landscaping plans... Just get an ugly cutout from Google  Maps with \"Here is my property, create a landscape  architecture style map\".\n\nThen just annotate the image and throw it in until you land on the design.\n\nIs this vibe gardening? https://t.co/zhwsGbaJam"
+  }
+}

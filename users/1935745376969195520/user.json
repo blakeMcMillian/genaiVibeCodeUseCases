@@ -1,0 +1,46 @@
+{
+  "created_at": "2025-06-19T17:04:11.000Z",
+  "description": "Building AI systems that print winning videos. Founder of Calico AI. \nMy YouTube: https://t.co/NcllB7i8r3",
+  "entities": {
+    "description": {
+      "urls": [
+        {
+          "display_url": "youtube.com/@davidroberts-\u2026",
+          "end": 105,
+          "expanded_url": "http://youtube.com/@davidroberts-ai",
+          "start": 82,
+          "url": "https://t.co/NcllB7i8r3"
+        }
+      ]
+    },
+    "url": {
+      "urls": [
+        {
+          "display_url": "heycalico.ai",
+          "end": 23,
+          "expanded_url": "http://heycalico.ai",
+          "start": 0,
+          "url": "https://t.co/cu5JWiQi19"
+        }
+      ]
+    }
+  },
+  "id": "1935745376969195520",
+  "location": "Create your first AI Video \ud83d\udc49",
+  "name": "David Roberts",
+  "pinned_tweet_id": "2033526409541636100",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1935745579960696832/B7dByvKW_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 33360,
+    "following_count": 179,
+    "like_count": 3096,
+    "listed_count": 209,
+    "media_count": 161,
+    "tweet_count": 1065
+  },
+  "url": "https://t.co/cu5JWiQi19",
+  "username": "recap_david",
+  "verified": true,
+  "verified_type": "blue"
+}

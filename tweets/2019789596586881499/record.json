@@ -1,0 +1,271 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 58850,
+      "height": 1322,
+      "media_key": "13_2019789478764720128",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2019789478764720128/img/OoExVnZACXTw1yns.jpg",
+      "public_metrics": {
+        "view_count": 84631
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 288000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2019789478764720128/vid/avc1/520x270/fbXSqe9_VwD6tShd.mp4?tag=14"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2019789478764720128/vid/avc1/692x360/yKkGZ5YjQaRbtcxU.mp4?tag=14"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2019789478764720128/vid/avc1/1386x720/ZD2_ettONXfiAlx9.mp4?tag=14"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2019789478764720128/pl/MYgJwlCkHvOUcwNT.m3u8?tag=14"
+        }
+      ],
+      "width": 2548
+    }
+  ],
+  "author": {
+    "created_at": "2010-05-16T15:23:25.000Z",
+    "description": "Geospatial, AI, open source.\n\nBuilding: https://t.co/LK0sd3EBsx",
+    "entities": {
+      "description": {
+        "urls": [
+          {
+            "display_url": "clearforkintelligence.com",
+            "end": 63,
+            "expanded_url": "https://clearforkintelligence.com",
+            "start": 40,
+            "url": "https://t.co/LK0sd3EBsx"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "walker-data.com",
+            "end": 23,
+            "expanded_url": "https://walker-data.com/",
+            "start": 0,
+            "url": "https://t.co/VNbiFL7s32"
+          }
+        ]
+      }
+    },
+    "id": "144529492",
+    "location": "Fort Worth, TX",
+    "name": "Kyle Walker",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1816195008493498368/QBhVZ1l__normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 18573,
+      "following_count": 352,
+      "like_count": 6328,
+      "listed_count": 374,
+      "media_count": 1926,
+      "tweet_count": 8187
+    },
+    "url": "https://t.co/VNbiFL7s32",
+    "username": "kyle_e_walker",
+    "verified": false,
+    "verified_type": "none"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Compliance, Visualizer",
+    "tweet_id": "2019789596586881499",
+    "tweet_url": "https://x.com/kyle_e_walker/status/2019789596586881499?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_2019789478764720128"
+      ]
+    },
+    "author_id": "144529492",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Web Development",
+          "id": "898673391980261376",
+          "name": "Web development"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Web Development",
+          "id": "898673391980261376",
+          "name": "Web development"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Fort Worth",
+          "id": "1016389346591571969",
+          "name": "Fort Worth"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "JavaScript",
+          "id": "898659750950207489",
+          "name": "JavaScript"
+        }
+      }
+    ],
+    "conversation_id": "2019789596586881499",
+    "created_at": "2026-02-06T15:05:40.000Z",
+    "edit_controls": {
+      "editable_until": "2026-02-06T16:05:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2019789596586881499"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 42,
+          "normalized_text": "Claude Code",
+          "probability": 0.819,
+          "start": 32,
+          "type": "Other"
+        },
+        {
+          "end": 154,
+          "normalized_text": "zoom",
+          "probability": 0.7747,
+          "start": 151,
+          "type": "Other"
+        },
+        {
+          "end": 172,
+          "normalized_text": "ArcGIS",
+          "probability": 0.7292,
+          "start": 167,
+          "type": "Other"
+        },
+        {
+          "end": 191,
+          "normalized_text": "JavaScript",
+          "probability": 0.9072,
+          "start": 182,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zIDNOxJNkw",
+          "end": 295,
+          "expanded_url": "https://x.com/kyle_e_walker/status/2019789596586881499/video/1",
+          "media_key": "13_2019789478764720128",
+          "start": 272,
+          "url": "https://t.co/zIDNOxJNkw"
+        }
+      ]
+    },
+    "id": "2019789596586881499",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1396,
+      "impression_count": 176856,
+      "like_count": 2016,
+      "quote_count": 11,
+      "reply_count": 61,
+      "retweet_count": 126
+    },
+    "reply_settings": "everyone",
+    "text": "Showed my Advanced GIS students Claude Code this week.\n\nWe built this map of code compliance violations in Fort Worth; heatmap giving way to points on zoom.\n\nUsed the ArcGIS SDK for JavaScript.\n\nTook 10 minutes.\n\nFaculty need to be teaching skills for 2026, not for 2016. https://t.co/zIDNOxJNkw"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 31068,
+      "height": 1080,
+      "media_key": "7_1905996991718391808",
+      "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1905996991718391808/pu/img/avRoeTwPMLXJIyYO.jpg",
+      "public_metrics": {
+        "view_count": 620857
+      },
+      "type": "video",
+      "variants": [
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/pl/88lFb-fbqmZzQAEz.m3u8?tag=14&v=cfc"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/640x360/wA3tSyD2U4zCDYAR.mp4?tag=14"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/1280x720/Oup3HTLnx8XmnTAS.mp4?tag=14"
+        },
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/480x270/p4axMwr04dgM0Y6D.mp4?tag=14"
+        },
+        {
+          "bit_rate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/1920x1080/BQJDJ6Xp847CTB6O.mp4?tag=14"
+        }
+      ],
+      "width": 1920
+    }
+  ],
+  "author": {
+    "created_at": "2023-09-07T21:39:09.000Z",
+    "description": "Three.js dev shipping frictionless AAA experiences\nCommunity feedback drives the roadmap \u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\nDrop demo \u2192 get your feedback \u2192 ship upgrades fast \ud83d\ude80",
+    "entities": {
+      "url": {
+        "urls": [
+          {
+            "display_url": "renderfiction.com",
+            "end": 23,
+            "expanded_url": "https://www.renderfiction.com/",
+            "start": 0,
+            "url": "https://t.co/wL0fCGkrlt"
+          }
+        ]
+      }
+    },
+    "id": "1699900097084207105",
+    "location": "North Carolina, USA",
+    "name": "renderfiction",
+    "pinned_tweet_id": "2030043673648357397",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1791121998610857984/bGDxmpxU_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 2176,
+      "following_count": 194,
+      "like_count": 5114,
+      "listed_count": 53,
+      "media_count": 771,
+      "tweet_count": 3169
+    },
+    "url": "https://t.co/wL0fCGkrlt",
+    "username": "renderfiction",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Sub atomic particle simulator",
+    "tweet_id": "1905998185962643767",
+    "tweet_url": "https://x.com/renderfiction/status/1905998185962643767?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "7_1905996991718391808"
+      ]
+    },
+    "author_id": "1699900097084207105",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10040692468",
+          "name": "GitHub"
+        }
+      }
+    ],
+    "conversation_id": "1905998185962643767",
+    "created_at": "2025-03-29T14:59:13.000Z",
+    "edit_controls": {
+      "editable_until": "2025-03-29T15:59:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1905998185962643767"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 9,
+          "normalized_text": "Gemini 2.5",
+          "probability": 0.5958,
+          "start": 0,
+          "type": "Other"
+        },
+        {
+          "end": 127,
+          "normalized_text": "Gemini",
+          "probability": 0.7672,
+          "start": 122,
+          "type": "Other"
+        },
+        {
+          "end": 167,
+          "normalized_text": "GitHub",
+          "probability": 0.7298,
+          "start": 162,
+          "type": "Other"
+        }
+      ],
+      "hashtags": [
+        {
+          "end": 186,
+          "start": 178,
+          "tag": "threejs"
+        },
+        {
+          "end": 195,
+          "start": 187,
+          "tag": "Physics"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M7OrFodfIv",
+          "end": 219,
+          "expanded_url": "https://x.com/renderfiction/status/1905998185962643767/video/1",
+          "media_key": "7_1905996991718391808",
+          "start": 196,
+          "url": "https://t.co/M7OrFodfIv"
+        }
+      ]
+    },
+    "id": "1905998185962643767",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1926,
+      "impression_count": 513391,
+      "like_count": 2685,
+      "quote_count": 60,
+      "reply_count": 57,
+      "retweet_count": 343
+    },
+    "reply_settings": "everyone",
+    "text": "Gemini 2.5 Pro physics simulations in Three.js! \n\nAll of these started out as \"one-shot prompts\" but I continued to query Gemini for better results. \n\nClone with GitHub below \ud83d\udc47\n\n#threejs #Physics https://t.co/M7OrFodfIv"
+  }
+}

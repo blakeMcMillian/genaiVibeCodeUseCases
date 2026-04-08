@@ -1,0 +1,47 @@
+{
+  "created_at": "2018-08-03T14:04:31.000Z",
+  "description": "searching for patterns | AI @limitlessFT | @26cryptocapital | Prev. @coinbase @consensys",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 40,
+          "start": 28,
+          "username": "limitlessFT"
+        },
+        {
+          "end": 59,
+          "start": 43,
+          "username": "26cryptocapital"
+        },
+        {
+          "end": 77,
+          "start": 68,
+          "username": "coinbase"
+        },
+        {
+          "end": 88,
+          "start": 78,
+          "username": "consensys"
+        }
+      ]
+    }
+  },
+  "id": "1025381906173583361",
+  "location": "Metaverse",
+  "name": "Ejaaz",
+  "pinned_tweet_id": "2028990731747049785",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/2028549983431987200/A0a062o__normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 50474,
+    "following_count": 694,
+    "like_count": 56314,
+    "listed_count": 1605,
+    "media_count": 315,
+    "tweet_count": 4573
+  },
+  "username": "cryptopunk7213",
+  "verified": true,
+  "verified_type": "blue"
+}

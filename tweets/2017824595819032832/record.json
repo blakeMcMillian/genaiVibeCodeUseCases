@@ -1,0 +1,129 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 20650,
+      "height": 704,
+      "media_key": "13_2017824545135091712",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2017824545135091712/img/ePFUOojwwny1kejQ.jpg",
+      "public_metrics": {
+        "view_count": 115164
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2017824545135091712/vid/avc1/490x270/3LGth4n_bEm3zp2W.mp4"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2017824545135091712/vid/avc1/654x360/nIhb_g-xSejEDs-p.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2017824545135091712/vid/avc1/1280x704/Av2ecg4k9P_z-I6k.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2017824545135091712/pl/9B5_E0ZNMKAFPtl6.m3u8"
+        }
+      ],
+      "width": 1280
+    }
+  ],
+  "author": {
+    "created_at": "2023-01-11T02:45:16.000Z",
+    "description": "Agi 2029 - Applied in RL, CL, and generalization | Program Manager | Investing in early startups \ud83d\udcc8 E/CC \ud83e\uddbe\ud83e\udd16",
+    "entities": {
+      "url": {
+        "urls": [
+          {
+            "display_url": "asciibench.com",
+            "end": 23,
+            "expanded_url": "https://www.asciibench.com/",
+            "start": 0,
+            "url": "https://t.co/x7yNJRLtTu"
+          }
+        ]
+      }
+    },
+    "id": "1613004034096381952",
+    "name": "Chris",
+    "pinned_tweet_id": "2035078082433020144",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2001137569275256832/bO_iEVnF_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 36669,
+      "following_count": 1187,
+      "like_count": 45606,
+      "listed_count": 539,
+      "media_count": 4142,
+      "tweet_count": 28014
+    },
+    "url": "https://t.co/x7yNJRLtTu",
+    "username": "chatgpt21",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Genie 3 Nastalgia Simulator",
+    "tweet_id": "2017824595819032832",
+    "tweet_url": "https://x.com/chatgpt21/status/2017824595819032832?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_2017824545135091712"
+      ]
+    },
+    "author_id": "1613004034096381952",
+    "conversation_id": "2017824595819032832",
+    "created_at": "2026-02-01T04:57:27.000Z",
+    "edit_controls": {
+      "editable_until": "2026-02-01T05:57:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2017824595819032832"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 58,
+          "normalized_text": "genie 3",
+          "probability": 0.5732,
+          "start": 52,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EfjT3u5rEU",
+          "end": 155,
+          "expanded_url": "https://x.com/chatgpt21/status/2017824595819032832/video/1",
+          "media_key": "13_2017824545135091712",
+          "start": 132,
+          "url": "https://t.co/EfjT3u5rEU"
+        }
+      ]
+    },
+    "id": "2017824595819032832",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 509,
+      "impression_count": 217715,
+      "like_count": 1700,
+      "quote_count": 41,
+      "reply_count": 198,
+      "retweet_count": 69
+    },
+    "reply_settings": "everyone",
+    "text": "This is genuinely a mind blowing blowing example of genie 3, im so blessed to have an IQ above 95 to understand why this is so cool https://t.co/EfjT3u5rEU"
+  }
+}

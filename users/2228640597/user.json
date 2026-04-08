@@ -1,0 +1,30 @@
+{
+  "created_at": "2013-12-16T14:18:24.000Z",
+  "description": "\ud83e\udebc AGI policy dev lead @GoogleDeepMind | rekkid junkie, dimensional glider, deep ArXiv dweller, interstellar fugitive, uncertain   \ud83d\udef8",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 37,
+          "start": 22,
+          "username": "GoogleDeepMind"
+        }
+      ]
+    }
+  },
+  "id": "2228640597",
+  "name": "S\u00e9b Krier",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 21271,
+    "following_count": 7504,
+    "like_count": 107100,
+    "listed_count": 402,
+    "media_count": 3394,
+    "tweet_count": 33379
+  },
+  "username": "sebkrier",
+  "verified": true,
+  "verified_type": "blue"
+}

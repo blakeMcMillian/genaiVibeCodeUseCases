@@ -1,0 +1,43 @@
+{
+  "created_at": "2012-07-25T22:59:42.000Z",
+  "description": "Markdown engineer. Creator of @tailwindcss. Listener of Slayer. Austin 3:16.",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 42,
+          "start": 30,
+          "username": "tailwindcss"
+        }
+      ]
+    },
+    "url": {
+      "urls": [
+        {
+          "display_url": "tailwindcss.com",
+          "end": 23,
+          "expanded_url": "https://tailwindcss.com",
+          "start": 0,
+          "url": "https://t.co/Sb9XawrHZ8"
+        }
+      ]
+    }
+  },
+  "id": "716933677",
+  "name": "Adam Wathan",
+  "pinned_tweet_id": "1941162664652411106",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1677042510839857154/Kq4tpySA_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 285959,
+    "following_count": 819,
+    "like_count": 13714,
+    "listed_count": 2757,
+    "media_count": 5042,
+    "tweet_count": 42401
+  },
+  "url": "https://t.co/Sb9XawrHZ8",
+  "username": "adamwathan",
+  "verified": true,
+  "verified_type": "blue"
+}

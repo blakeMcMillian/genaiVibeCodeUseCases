@@ -1,0 +1,48 @@
+{
+  "created_at": "2024-05-01T18:05:55.000Z",
+  "description": "3DGS, AI, web, good UX. Day job doing innovation in ad land, working on https://t.co/slQ8mZ9Rvj, https://t.co/SHm2JeuMFl, Node Banana, easypeasyease\nLnkdn: https://t.co/K7yxmCakMe",
+  "entities": {
+    "description": {
+      "urls": [
+        {
+          "display_url": "reflct.app",
+          "end": 95,
+          "expanded_url": "http://reflct.app",
+          "start": 72,
+          "url": "https://t.co/slQ8mZ9Rvj"
+        },
+        {
+          "display_url": "flipperstudio.com",
+          "end": 120,
+          "expanded_url": "http://flipperstudio.com",
+          "start": 97,
+          "url": "https://t.co/SHm2JeuMFl"
+        },
+        {
+          "display_url": "bit.ly/4s1sYkj",
+          "end": 179,
+          "expanded_url": "http://bit.ly/4s1sYkj",
+          "start": 156,
+          "url": "https://t.co/K7yxmCakMe"
+        }
+      ]
+    }
+  },
+  "id": "1785732339626356736",
+  "location": "Auckland, NZ",
+  "name": "willie",
+  "pinned_tweet_id": "1997819640874205685",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1873296328027262976/6wO0LP7D_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 6111,
+    "following_count": 208,
+    "like_count": 905,
+    "listed_count": 81,
+    "media_count": 116,
+    "tweet_count": 911
+  },
+  "username": "ReflctWillie",
+  "verified": true,
+  "verified_type": "blue"
+}

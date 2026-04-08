@@ -1,0 +1,158 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 8033,
+      "height": 1080,
+      "media_key": "13_2007987628004827136",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2007987628004827136/img/HZOOfcb9bI6Iav9Z.jpg",
+      "public_metrics": {
+        "view_count": 21079
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 288000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2007987628004827136/vid/avc1/480x270/IaQZgUD2OA1wzptG.mp4?tag=14"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2007987628004827136/vid/avc1/640x360/ywGTSsiVs11cv7kb.mp4?tag=14"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2007987628004827136/vid/avc1/1280x720/UKkrRpotrmXBFMIM.mp4?tag=14"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2007987628004827136/pl/FtC1T4V4nqMxxRgT.m3u8?tag=14"
+        }
+      ],
+      "width": 1920
+    }
+  ],
+  "author": {
+    "created_at": "2025-06-19T17:04:11.000Z",
+    "description": "Building AI systems that print winning videos. Founder of Calico AI. \nMy YouTube: https://t.co/NcllB7i8r3",
+    "entities": {
+      "description": {
+        "urls": [
+          {
+            "display_url": "youtube.com/@davidroberts-\u2026",
+            "end": 105,
+            "expanded_url": "http://youtube.com/@davidroberts-ai",
+            "start": 82,
+            "url": "https://t.co/NcllB7i8r3"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "heycalico.ai",
+            "end": 23,
+            "expanded_url": "http://heycalico.ai",
+            "start": 0,
+            "url": "https://t.co/cu5JWiQi19"
+          }
+        ]
+      }
+    },
+    "id": "1935745376969195520",
+    "location": "Create your first AI Video \ud83d\udc49",
+    "name": "David Roberts",
+    "pinned_tweet_id": "2033526409541636100",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1935745579960696832/B7dByvKW_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 33360,
+      "following_count": 179,
+      "like_count": 3096,
+      "listed_count": 209,
+      "media_count": 161,
+      "tweet_count": 1065
+    },
+    "url": "https://t.co/cu5JWiQi19",
+    "username": "recap_david",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Nano Banana Pro, recipe creator",
+    "tweet_id": "2007987682681782457",
+    "tweet_url": "https://x.com/recap_david/status/2007987682681782457?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_2007987628004827136"
+      ]
+    },
+    "author_id": "1935745376969195520",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2007987682681782457",
+    "created_at": "2026-01-05T01:29:04.000Z",
+    "edit_controls": {
+      "editable_until": "2026-01-05T02:29:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2007987682681782457"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 28,
+          "normalized_text": "Nano Banana",
+          "probability": 0.4318,
+          "start": 18,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RUhuaLNU88",
+          "end": 301,
+          "expanded_url": "https://x.com/recap_david/status/2007987682681782457/video/1",
+          "media_key": "13_2007987628004827136",
+          "start": 278,
+          "url": "https://t.co/RUhuaLNU88"
+        }
+      ]
+    },
+    "id": "2007987682681782457",
+    "lang": "en",
+    "note_tweet": {
+      "text": "Kling 2.5 Turbo + Nano Banana Pro\n\nPerfect for food-based ads.\nGet this video template for free in Fabric AI (link below)\n\nImage Prompt 1:\n\n[Overhead, top-down food photography of a vibrant, healthy steak salad bowl on a light beige stone surface. A shallow ceramic bowl filled with finely chopped curly kale as the base. Medium-rare sliced steak arranged neatly across the center, pink interior with seared edges and visible seasoning. On one side, fanned avocado slices with cracked black pepper. Bright red diced bell peppers, crumbled white cheese (feta-style), and finely chopped greens distributed evenly around the bowl. A lemon wedge tucked against the edge of the bowl. A blue-handled fork resting inside the bowl, angled slightly toward the center. Natural soft daylight from above, minimal shadows, clean editorial food styling. Sharp focus, high detail, realistic textures, fresh and appetizing. Modern cookbook / Instagram food photography aesthetic. No hands, no text, no branding, no clutter.]\n\nImage Prompt 2:\n\n[Using the original steak salad image as the sole ingredient reference, create a clean, vertically stacked exploded-view visualization of the same salad.\nThe ingredients are arranged in a strict bottom-to-top order, evenly spaced along a single centered vertical axis, with symmetry, alignment, and visual balance.\nBottom layer (base of the salad):\nFinely chopped curly kale and mixed leafy greens, forming a soft, natural pile that anchors the composition.\nMiddle layers (core ingredients), stacked upward in this order:\n\u2013 Diced red bell peppers and chopped greens, evenly distributed\n\u2013 Crumbled white cheese (feta-style), centered and proportionally scaled\n\u2013 Medium-rare sliced steak, laid flat and neatly fanned, pink interior visible\n\u2013 Avocado slices, evenly cut and symmetrically fanned\nTop layer (finishing elements):\nLemon wedge and light vinaigrette droplets, placed delicately at the top of the image to signal freshness and completion.\nAll ingredient layers are parallel, evenly spaced, and centered, with no rotation, tilt, or perspective distortion.\nIngredients appear to float gently while maintaining realistic proportions, textures, and color accuracy.\nAdd short, minimal annotations with thin leader lines.\nAlternate caption placement from left to right as you move up the stack to create visual balance and avoid crowding.\nExample annotations:\n\u2013 Leafy greens: \u201cFresh base, rich in nutrients\u201d\n\u2013 Steak: \u201cHigh-quality protein\u201d\n\u2013 Avocado: \u201cHealthy fats, creamy balance\u201d\n\u2013 Red pepper: \u201cNatural sweetness & antioxidants\u201d\n\u2013 Lemon & vinaigrette: \u201cLight finish enhancing natural flavors\u201d\nBackground is pure white or very light neutral, matte and distraction-free.\nLighting is soft, even, and shadow-minimized with a clean editorial food-photography feel.\nStyle is premium food photography combined with a technical exploded diagram, suitable for marketing, nutrition education, or app UI.\nNo hands, no bowl, no clutter, no branding, no dramatic shadows.]\n\nKling 2.5 Turbo Prompt:\n\nA high-angle, cinematic studio shot of a fresh steak salad in a white ceramic bowl, centered on a clean white background. The salad is fully assembled: finely chopped curly kale and leafy greens, medium-rare sliced steak, avocado slices, diced red bell peppers, crumbled white cheese, and a lemon wedge.\nAfter a brief moment of stillness, the salad bursts upward in a controlled, elegant explosion, with each ingredient separating cleanly and moving upward along a vertical axis. The motion is smooth, slow, and weightless\u2014no chaos, no spinning\u2014creating a precise, visually satisfying deconstruction.\nThe ingredients settle into a perfectly aligned exploded-view composition, hovering in mid-air in distinct horizontal layers, evenly spaced and centered:\n\u2013 Leafy greens at the bottom\n\u2013 Red bell peppers and crumbled cheese above\n\u2013 Medium-rare sliced steak laid flat and neatly fanned\n\u2013 Avocado slices symmetrically arranged\n\u2013 Lemon wedge and light vinaigrette droplets at the top\nOnce the ingredients are fully separated and stable, minimal technical annotation lines and labels fade in, alternating left and right for balance. Text is clean, modern, and readable, connected with thin leader lines, never overlapping the ingredients.\nLighting is soft and diffuse, studio-style, with minimal shadows.\nMotion is slow-motion and cinematic, emphasizing clarity and elegance.\nUltra-realistic food textures, high detail, premium editorial aesthetic.\nCamera remains locked and steady throughout.\nNo hands, no people, no clutter, no branding, no background movement.\nEnd on the fully exploded, clearly labeled ingredient view.]"
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1334,
+      "impression_count": 75395,
+      "like_count": 1077,
+      "quote_count": 11,
+      "reply_count": 43,
+      "retweet_count": 136
+    },
+    "reply_settings": "everyone",
+    "text": "Kling 2.5 Turbo + Nano Banana Pro\n\nPerfect for food-based ads.\nGet this video template for free in Fabric AI (link below)\n\nImage Prompt 1:\n\n[Overhead, top-down food photography of a vibrant, healthy steak salad bowl on a light beige stone surface. A shallow ceramic bowl filled https://t.co/RUhuaLNU88"
+  }
+}

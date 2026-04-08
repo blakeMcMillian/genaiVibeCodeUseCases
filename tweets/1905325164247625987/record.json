@@ -1,0 +1,242 @@
+{
+  "attached_media": [
+    {
+      "height": 2796,
+      "media_key": "3_1905325159428284416",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GnETIz1WYAAIbbs.jpg",
+      "width": 1290
+    }
+  ],
+  "author": {
+    "created_at": "2009-06-24T15:41:08.000Z",
+    "description": "https://t.co/xtPXkQL3aC \u22c5 https://t.co/JcBILXzQnp \u22c5 https://t.co/enDskNftvG \u22c5 https://t.co/Iw4TIuqTtK \u22c5 https://t.co/4YoOCTlCDz \u22c5 https://t.co/8qPMrCs6BM \u22c5 https://t.co/TgJjahJRbR \u22c5https://t.co/8nztYWTcsC \u22c5 https://t.co/rbFIE4fTwf \u22c5 https://t.co/V55LRtPFTK \u22c5 https://t.co/gidyKG3hgS \u22c5 https://t.co/KUanHVy8GM",
+    "entities": {
+      "description": {
+        "urls": [
+          {
+            "display_url": "tinkerer.club",
+            "end": 23,
+            "expanded_url": "http://tinkerer.club",
+            "start": 0,
+            "url": "https://t.co/xtPXkQL3aC"
+          },
+          {
+            "display_url": "benji.so",
+            "end": 49,
+            "expanded_url": "http://benji.so",
+            "start": 26,
+            "url": "https://t.co/JcBILXzQnp"
+          },
+          {
+            "display_url": "sizzy.co",
+            "end": 75,
+            "expanded_url": "http://sizzy.co",
+            "start": 52,
+            "url": "https://t.co/enDskNftvG"
+          },
+          {
+            "display_url": "zerotoshipped.com",
+            "end": 101,
+            "expanded_url": "http://zerotoshipped.com",
+            "start": 78,
+            "url": "https://t.co/Iw4TIuqTtK"
+          },
+          {
+            "display_url": "glink.so",
+            "end": 127,
+            "expanded_url": "http://glink.so",
+            "start": 104,
+            "url": "https://t.co/4YoOCTlCDz"
+          },
+          {
+            "display_url": "joinrepo.com",
+            "end": 153,
+            "expanded_url": "http://joinrepo.com",
+            "start": 130,
+            "url": "https://t.co/8qPMrCs6BM"
+          },
+          {
+            "display_url": "dmx.to",
+            "end": 179,
+            "expanded_url": "http://dmx.to",
+            "start": 156,
+            "url": "https://t.co/TgJjahJRbR"
+          },
+          {
+            "display_url": "sotto.to",
+            "end": 204,
+            "expanded_url": "http://sotto.to",
+            "start": 181,
+            "url": "https://t.co/8nztYWTcsC"
+          },
+          {
+            "display_url": "justwrite.ink",
+            "end": 230,
+            "expanded_url": "http://justwrite.ink",
+            "start": 207,
+            "url": "https://t.co/rbFIE4fTwf"
+          },
+          {
+            "display_url": "spellbook.to",
+            "end": 256,
+            "expanded_url": "http://spellbook.to",
+            "start": 233,
+            "url": "https://t.co/V55LRtPFTK"
+          },
+          {
+            "display_url": "tubely.cc",
+            "end": 282,
+            "expanded_url": "http://tubely.cc",
+            "start": 259,
+            "url": "https://t.co/gidyKG3hgS"
+          },
+          {
+            "display_url": "slopcraft.ai",
+            "end": 308,
+            "expanded_url": "http://slopcraft.ai",
+            "start": 285,
+            "url": "https://t.co/KUanHVy8GM"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "kitze.io",
+            "end": 23,
+            "expanded_url": "http://kitze.io",
+            "start": 0,
+            "url": "https://t.co/Hw38uRgyZu"
+          }
+        ]
+      }
+    },
+    "id": "50339173",
+    "location": "shipyard \ud83d\udea2",
+    "name": "kitze \ud83d\udee0\ufe0f tinkerer.club",
+    "pinned_tweet_id": "2035099641952575963",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2012440537760923649/DCZrPq_f_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 97761,
+      "following_count": 871,
+      "like_count": 88595,
+      "listed_count": 1291,
+      "media_count": 12550,
+      "tweet_count": 65014
+    },
+    "url": "https://t.co/Hw38uRgyZu",
+    "username": "thekitze",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Interior Designer",
+    "tweet_id": "1905325164247625987",
+    "tweet_url": "https://x.com/thekitze/status/1905325164247625987?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_1905325159428284416"
+      ]
+    },
+    "author_id": "50339173",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+          "id": "1557696986668707842",
+          "name": "Household Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1228032306784305152",
+          "name": "Interior design"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278016095144665089",
+          "name": "At home"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278093262406815744",
+          "name": "Fields of study"
+        }
+      }
+    ],
+    "conversation_id": "1905325164247625987",
+    "created_at": "2025-03-27T18:24:53.000Z",
+    "edit_controls": {
+      "editable_until": "2025-03-27T19:24:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1905325164247625987"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/oURMb8dnCN",
+          "end": 94,
+          "expanded_url": "https://x.com/thekitze/status/1905325164247625987/photo/1",
+          "media_key": "3_1905325159428284416",
+          "start": 71,
+          "url": "https://t.co/oURMb8dnCN"
+        }
+      ]
+    },
+    "id": "1905325164247625987",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 23152,
+      "impression_count": 10321379,
+      "like_count": 69556,
+      "quote_count": 2018,
+      "reply_count": 1178,
+      "retweet_count": 3957
+    },
+    "reply_settings": "everyone",
+    "text": "I\u2019m sad to announce that interior designer is not a profession anymore https://t.co/oURMb8dnCN"
+  }
+}

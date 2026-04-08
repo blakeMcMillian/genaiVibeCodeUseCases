@@ -1,0 +1,236 @@
+{
+  "attached_media": [
+    {
+      "height": 2108,
+      "media_key": "3_2010438425111879680",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G-aDGIuW4AAwALq.jpg",
+      "width": 2636
+    }
+  ],
+  "author": {
+    "created_at": "2007-01-21T20:23:15.000Z",
+    "description": "Shopify CEO by day, Dad in evening, hacker at night, Aspiring comprehensivist. \n+ qmd !",
+    "entities": {
+      "url": {
+        "urls": [
+          {
+            "display_url": "changelog.shopify.com",
+            "end": 23,
+            "expanded_url": "https://changelog.shopify.com/",
+            "start": 0,
+            "url": "https://t.co/kOfIOuNdwf"
+          }
+        ]
+      }
+    },
+    "id": "676573",
+    "location": "Canada",
+    "name": "tobi lutke",
+    "pinned_tweet_id": "2013449759365755101",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1999293930936909824/_HWYanot_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 458380,
+      "following_count": 2166,
+      "like_count": 7589,
+      "listed_count": 4458,
+      "media_count": 495,
+      "tweet_count": 8508
+    },
+    "url": "https://t.co/kOfIOuNdwf",
+    "username": "tobi",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Medical Software Generator",
+    "tweet_id": "2010438500609663110",
+    "tweet_url": "https://x.com/tobi/status/2010438500609663110?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_2010438425111879680"
+      ]
+    },
+    "author_id": "676573",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10027232467",
+          "name": "Microsoft"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10027604610",
+          "name": "Microsoft Windows"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Web Development",
+          "id": "898673391980261376",
+          "name": "Web development"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10027604610",
+          "name": "Microsoft Windows"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Web Development",
+          "id": "898673391980261376",
+          "name": "Web development"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1838998617064878080",
+          "name": "developers"
+        }
+      }
+    ],
+    "conversation_id": "2010438500609663110",
+    "created_at": "2026-01-11T19:47:45.000Z",
+    "edit_controls": {
+      "editable_until": "2026-01-11T20:47:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2010438500609663110"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 12,
+          "normalized_text": "MRI",
+          "probability": 0.5136,
+          "start": 10,
+          "type": "Other"
+        },
+        {
+          "end": 32,
+          "normalized_text": "USB",
+          "probability": 0.309,
+          "start": 30,
+          "type": "Product"
+        },
+        {
+          "end": 125,
+          "normalized_text": "Claude",
+          "probability": 0.3617,
+          "start": 120,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6bAR7N4Vt6",
+          "end": 239,
+          "expanded_url": "https://x.com/tobi/status/2010438500609663110/photo/1",
+          "media_key": "3_2010438425111879680",
+          "start": 216,
+          "url": "https://t.co/6bAR7N4Vt6"
+        }
+      ]
+    },
+    "id": "2010438500609663110",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 10778,
+      "impression_count": 7524557,
+      "like_count": 33390,
+      "quote_count": 645,
+      "reply_count": 1024,
+      "retweet_count": 1794
+    },
+    "reply_settings": "everyone",
+    "text": "My annual MRI scan gives me a USB stick with the data, but you need this commercial windows software to open it.  \n\nRan Claude on the stick and asked it to make me a html based viewer tool. This looks... way better. https://t.co/6bAR7N4Vt6"
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 17414,
+      "height": 1076,
+      "media_key": "13_2002820093521121280",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2002820093521121280/img/7VWkSaDXsEy-OgZk.jpg",
+      "public_metrics": {
+        "view_count": 79283
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/388x360/si2exhyOUbD4pppX.mp4"
+        },
+        {
+          "bit_rate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/1160x1076/tgRgh50sIA-KXfZn.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/776x720/jliHRemzHtEgkAiX.mp4"
+        },
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/290x270/XlWIfgynSUrEiLbu.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2002820093521121280/pl/j-dUxW1dXg-jzqnQ.m3u8?v=cfc"
+        }
+      ],
+      "width": 1160
+    }
+  ],
+  "author": {
+    "created_at": "2009-05-10T22:33:52.000Z",
+    "description": "Professor @Wharton studying AI, innovation & startups. Democratizing education using tech\nBook: https://t.co/CSmipbJ2jV\nSubstack: https://t.co/UIBhxu4bgq",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 18,
+            "start": 10,
+            "username": "Wharton"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "a.co/d/4VguzZz",
+            "end": 119,
+            "expanded_url": "https://a.co/d/4VguzZz",
+            "start": 96,
+            "url": "https://t.co/CSmipbJ2jV"
+          },
+          {
+            "display_url": "oneusefulthing.org",
+            "end": 153,
+            "expanded_url": "https://www.oneusefulthing.org/",
+            "start": 130,
+            "url": "https://t.co/UIBhxu4bgq"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "mgmt.wharton.upenn.edu/profile/emolli\u2026",
+            "end": 23,
+            "expanded_url": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+            "start": 0,
+            "url": "https://t.co/uItckI9ujc"
+          }
+        ]
+      }
+    },
+    "id": "39125788",
+    "location": "Philadelphia, PA",
+    "name": "Ethan Mollick",
+    "pinned_tweet_id": "1980069106855584157",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 339564,
+      "following_count": 585,
+      "like_count": 7103,
+      "listed_count": 7963,
+      "media_count": 14102,
+      "tweet_count": 34864
+    },
+    "url": "https://t.co/uItckI9ujc",
+    "username": "emollick",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2001735604649017344"
+        ]
+      },
+      "author_id": "86626845",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        },
+        {
+          "domain": {
+            "description": "News Categories like Entertainment or Technology",
+            "id": "69",
+            "name": "News Vertical"
+          },
+          "entity": {
+            "description": "Science News",
+            "id": "1003939054914715648",
+            "name": "Science news"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Science News",
+            "id": "1003939054914715648",
+            "name": "Science news"
+          }
+        },
+        {
+          "domain": {
+            "description": "for all fields of study, e.g., futurology, microbiology ",
+            "id": "164",
+            "name": "Fields of study"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        },
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "id": "1451358585376575499",
+            "name": "NZ roadmap"
+          }
+        }
+      ],
+      "conversation_id": "2001739078920998992",
+      "created_at": "2025-12-18T19:39:21.000Z",
+      "edit_controls": {
+        "editable_until": "2025-12-18T20:39:21.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2001739078920998992"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 129,
+            "id": "32372834",
+            "start": 113,
+            "username": "ScienceMagazine"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Scientists have long debated the origins of exceptional human achievements. This literature review summarizes recent evidence from multiple domains on the acquisition of world-class performance. We review published papers and synthesize developmental ...",
+            "display_url": "science.org/doi/10.1126/sc\u2026",
+            "end": 154,
+            "expanded_url": "https://www.science.org/doi/10.1126/science.adt7790",
+            "images": [
+              {
+                "height": 550,
+                "url": "https://pbs.twimg.com/news_img/2033103455980761090/pxSluaKP?format=jpg&name=orig",
+                "width": 715
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2033103455980761090/pxSluaKP?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 131,
+            "status": 200,
+            "title": "Recent discoveries on the acquisition of the highest levels of human performance",
+            "unwound_url": "https://www.science.org/doi/10.1126/science.adt7790",
+            "url": "https://t.co/e9EFbJyXQ5"
+          },
+          {
+            "display_url": "pic.x.com/Lg3aEYcKFu",
+            "end": 178,
+            "expanded_url": "https://x.com/EricTopol/status/2001739078920998992/photo/1",
+            "media_key": "3_2001735604649017344",
+            "start": 155,
+            "url": "https://t.co/Lg3aEYcKFu"
+          }
+        ]
+      },
+      "id": "2001739078920998992",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2579,
+        "impression_count": 846145,
+        "like_count": 2962,
+        "quote_count": 87,
+        "reply_count": 53,
+        "retweet_count": 541
+      },
+      "reply_settings": "everyone",
+      "text": "What does it take to achieve the highest level of human performance? Across athletics, science, chess, and music\n@ScienceMagazine \nhttps://t.co/e9EFbJyXQ5 https://t.co/Lg3aEYcKFu"
+    }
+  ],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Learning Simulator",
+    "tweet_id": "2002820278733386227",
+    "tweet_url": "https://x.com/emollick/status/2002820278733386227?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_2002820093521121280"
+      ]
+    },
+    "author_id": "39125788",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      },
+      {
+        "domain": {
+          "description": "News Categories like Entertainment or Technology",
+          "id": "69",
+          "name": "News Vertical"
+        },
+        "entity": {
+          "description": "Science News",
+          "id": "1003939054914715648",
+          "name": "Science news"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science News",
+          "id": "1003939054914715648",
+          "name": "Science news"
+        }
+      },
+      {
+        "domain": {
+          "description": "for all fields of study, e.g., futurology, microbiology ",
+          "id": "164",
+          "name": "Fields of study"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2002820278733386227",
+    "created_at": "2025-12-21T19:15:39.000Z",
+    "edit_controls": {
+      "editable_until": "2025-12-21T20:15:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2002820278733386227"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 1,
+          "normalized_text": "AI",
+          "probability": 0.8272,
+          "start": 0,
+          "type": "Organization"
+        },
+        {
+          "end": 84,
+          "normalized_text": "Eric",
+          "probability": 0.6,
+          "start": 81,
+          "type": "Person"
+        },
+        {
+          "end": 229,
+          "normalized_text": "Gemini",
+          "probability": 0.6084,
+          "start": 224,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Created with Gemini",
+          "display_url": "gemini.google.com/share/d8c33648\u2026",
+          "end": 280,
+          "expanded_url": "https://gemini.google.com/share/d8c33648317f",
+          "images": [
+            {
+              "height": 1080,
+              "url": "https://pbs.twimg.com/news_img/2002820322807156736/-PXZaRlo?format=jpg&name=orig",
+              "width": 1920
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2002820322807156736/-PXZaRlo?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 257,
+          "status": 200,
+          "title": "\u200eGemini - Explaining Collider Bias With Simulation",
+          "unwound_url": "https://gemini.google.com/share/d8c33648317f",
+          "url": "https://t.co/bYyCLldfcL"
+        },
+        {
+          "display_url": "pic.x.com/8XRMdTcEDl",
+          "end": 304,
+          "expanded_url": "https://x.com/emollick/status/2002820278733386227/video/1",
+          "media_key": "13_2002820093521121280",
+          "start": 281,
+          "url": "https://t.co/8XRMdTcEDl"
+        },
+        {
+          "display_url": "x.com/EricTopol/stat\u2026",
+          "end": 328,
+          "expanded_url": "https://twitter.com/EricTopol/status/2001739078920998992",
+          "start": 305,
+          "url": "https://t.co/xJwPQuCoOF"
+        }
+      ]
+    },
+    "id": "2002820278733386227",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 1246,
+      "impression_count": 326461,
+      "like_count": 1296,
+      "quote_count": 14,
+      "reply_count": 47,
+      "retweet_count": 150
+    },
+    "referenced_tweets": [
+      {
+        "id": "2001739078920998992",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "AI can help explain complex topics easily by throwing together a simulation.\n\nAs Eric says later in the thread, a newer paper argues that this pattern is actually collider bias (the authors disagree). What is collider bias? Gemini one-shots an explanation: https://t.co/bYyCLldfcL https://t.co/8XRMdTcEDl https://t.co/xJwPQuCoOF"
+  }
+}

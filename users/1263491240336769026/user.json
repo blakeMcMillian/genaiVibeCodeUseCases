@@ -1,0 +1,35 @@
+{
+  "created_at": "2020-05-21T15:26:16.000Z",
+  "description": "\ud83e\udd16 \ud83d\ude97 \ud83e\udd16 \ud83d\ude95",
+  "entities": {
+    "url": {
+      "urls": [
+        {
+          "display_url": "sponsor.wholemars.com",
+          "end": 23,
+          "expanded_url": "http://sponsor.wholemars.com",
+          "start": 0,
+          "url": "https://t.co/QmsKvMsFxC"
+        }
+      ]
+    }
+  },
+  "id": "1263491240336769026",
+  "location": "San Francisco + Los Angeles",
+  "name": "Whole Mars Catalog",
+  "pinned_tweet_id": "2035892552759738558",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1593688242771017728/1Ocz0cvu_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 836326,
+    "following_count": 29393,
+    "like_count": 736967,
+    "listed_count": 3766,
+    "media_count": 35342,
+    "tweet_count": 379041
+  },
+  "url": "https://t.co/QmsKvMsFxC",
+  "username": "wholemars",
+  "verified": true,
+  "verified_type": "blue"
+}

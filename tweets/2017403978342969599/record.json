@@ -1,0 +1,196 @@
+{
+  "attached_media": [],
+  "author": {
+    "created_at": "2009-05-10T22:33:52.000Z",
+    "description": "Professor @Wharton studying AI, innovation & startups. Democratizing education using tech\nBook: https://t.co/CSmipbJ2jV\nSubstack: https://t.co/UIBhxu4bgq",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 18,
+            "start": 10,
+            "username": "Wharton"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "a.co/d/4VguzZz",
+            "end": 119,
+            "expanded_url": "https://a.co/d/4VguzZz",
+            "start": 96,
+            "url": "https://t.co/CSmipbJ2jV"
+          },
+          {
+            "display_url": "oneusefulthing.org",
+            "end": 153,
+            "expanded_url": "https://www.oneusefulthing.org/",
+            "start": 130,
+            "url": "https://t.co/UIBhxu4bgq"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "mgmt.wharton.upenn.edu/profile/emolli…",
+            "end": 23,
+            "expanded_url": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+            "start": 0,
+            "url": "https://t.co/uItckI9ujc"
+          }
+        ]
+      }
+    },
+    "id": "39125788",
+    "location": "Philadelphia, PA",
+    "name": "Ethan Mollick",
+    "pinned_tweet_id": "1980069106855584157",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 339564,
+      "following_count": 585,
+      "like_count": 7103,
+      "listed_count": 7963,
+      "media_count": 14102,
+      "tweet_count": 34864
+    },
+    "url": "https://t.co/uItckI9ujc",
+    "username": "emollick",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2017388672329613312"
+        ]
+      },
+      "author_id": "1552580106257928192",
+      "conversation_id": "2017388851564843155",
+      "created_at": "2026-01-31T00:05:58.000Z",
+      "edit_controls": {
+        "editable_until": "2026-01-31T01:05:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2017388851564843155"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/VPMQpXzZfG",
+            "end": 52,
+            "expanded_url": "https://x.com/fofrAI/status/2017388851564843155/video/1",
+            "media_key": "13_2017388672329613312",
+            "start": 29,
+            "url": "https://t.co/VPMQpXzZfG"
+          },
+          {
+            "display_url": "x.com/richa_lq/statu…",
+            "end": 76,
+            "expanded_url": "https://twitter.com/richa_lq/status/2017387575636595050",
+            "start": 53,
+            "url": "https://t.co/Qs7qdlcaTF"
+          }
+        ]
+      },
+      "id": "2017388851564843155",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 178,
+        "impression_count": 150428,
+        "like_count": 1177,
+        "quote_count": 12,
+        "reply_count": 24,
+        "retweet_count": 38
+      },
+      "referenced_tweets": [
+        {
+          "id": "2017387575636595050",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "This one was hard to control https://t.co/VPMQpXzZfG https://t.co/Qs7qdlcaTF"
+    }
+  ],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Gene 3 Red Blood Cell Simulator",
+    "tweet_id": "2017403978342969599",
+    "tweet_url": "https://x.com/emollick/status/2017403978342969599?s=20"
+  },
+  "tweet": {
+    "author_id": "39125788",
+    "conversation_id": "2017403978342969599",
+    "created_at": "2026-01-31T01:06:04.000Z",
+    "edit_controls": {
+      "editable_until": "2026-01-31T02:06:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2017403978342969599"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 3,
+          "normalized_text": "fofr",
+          "probability": 0.6726,
+          "start": 0,
+          "type": "Other"
+        },
+        {
+          "end": 54,
+          "normalized_text": "Genie 3",
+          "probability": 0.9641,
+          "start": 48,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/fofrai/status/…",
+          "end": 144,
+          "expanded_url": "https://twitter.com/fofrai/status/2017388851564843155",
+          "start": 121,
+          "url": "https://t.co/gEwvGyguUE"
+        }
+      ]
+    },
+    "id": "2017403978342969599",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 62,
+      "impression_count": 32414,
+      "like_count": 372,
+      "quote_count": 1,
+      "reply_count": 10,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2017388851564843155",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "fofr keeps showing off amazing examples of what Genie 3 can do. I think the capabilities are a lot deeper than we think. https://t.co/gEwvGyguUE"
+  },
+  "referenced_media_assets": [
+    {
+      "file": "data/x-downloads/20260322-bookmark-tweets-api/tweets/2017403978342969599/referenced_13_2017388672329613312.mp4",
+      "media_key": "13_2017388672329613312",
+      "type": "video",
+      "source": "referenced_tweet",
+      "source_tweet_id": "2017388851564843155",
+      "preview_file": "data/x-downloads/20260322-bookmark-tweets-api/tweets/2017403978342969599/referenced_13_2017388672329613312_preview.jpg"
+    }
+  ]
+}

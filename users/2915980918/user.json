@@ -1,0 +1,44 @@
+{
+  "created_at": "2014-12-11T18:10:28.000Z",
+  "description": "McAfee Professor of Engineering @MIT; Co-Founder & CTO at Unreasonable Labs; AI-Driven Scientific Discovery",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 36,
+          "start": 32,
+          "username": "MIT"
+        }
+      ]
+    },
+    "url": {
+      "urls": [
+        {
+          "display_url": "meche.mit.edu/people/faculty\u2026",
+          "end": 23,
+          "expanded_url": "https://meche.mit.edu/people/faculty/mbuehler@mit.edu",
+          "start": 0,
+          "url": "https://t.co/YY10ChEC0W"
+        }
+      ]
+    }
+  },
+  "id": "2915980918",
+  "location": "Cambridge, MA",
+  "name": "Markus J. Buehler",
+  "pinned_tweet_id": "2035311851563565551",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1133792154181021696/vn_-rmPd_normal.png",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 17795,
+    "following_count": 2345,
+    "like_count": 18215,
+    "listed_count": 221,
+    "media_count": 1216,
+    "tweet_count": 6293
+  },
+  "url": "https://t.co/YY10ChEC0W",
+  "username": "ProfBuehlerMIT",
+  "verified": true,
+  "verified_type": "blue"
+}

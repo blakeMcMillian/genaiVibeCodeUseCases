@@ -1,0 +1,5622 @@
+{
+  "data": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1905325159428284416"
+        ]
+      },
+      "author_id": "50339173",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+            "id": "1557696986668707842",
+            "name": "Household Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1228032306784305152",
+            "name": "Interior design"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1265660441822281728",
+            "name": "Art"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1278016095144665089",
+            "name": "At home"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1278093262406815744",
+            "name": "Fields of study"
+          }
+        }
+      ],
+      "conversation_id": "1905325164247625987",
+      "created_at": "2025-03-27T18:24:53.000Z",
+      "edit_controls": {
+        "editable_until": "2025-03-27T19:24:53.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1905325164247625987"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/oURMb8dnCN",
+            "end": 94,
+            "expanded_url": "https://x.com/thekitze/status/1905325164247625987/photo/1",
+            "media_key": "3_1905325159428284416",
+            "start": 71,
+            "url": "https://t.co/oURMb8dnCN"
+          }
+        ]
+      },
+      "id": "1905325164247625987",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 23152,
+        "impression_count": 10321379,
+        "like_count": 69556,
+        "quote_count": 2018,
+        "reply_count": 1178,
+        "retweet_count": 3957
+      },
+      "reply_settings": "everyone",
+      "text": "I\u2019m sad to announce that interior designer is not a profession anymore https://t.co/oURMb8dnCN"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1991522554713096192"
+        ]
+      },
+      "author_id": "14130366",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Named people in the world like Nelson Mandela",
+            "id": "10",
+            "name": "Person"
+          },
+          "entity": {
+            "description": "Chief Executive Officer of Google",
+            "id": "827096360121819136",
+            "name": "Sundar Pichai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Chief Executive Officer of Google",
+            "id": "827096360121819136",
+            "name": "Sundar Pichai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Tech Professionals",
+            "id": "1091420346660470784",
+            "name": "Tech personalities"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1166406108623163392",
+            "name": "Business personalities"
+          }
+        }
+      ],
+      "conversation_id": "1991522556642488811",
+      "created_at": "2025-11-20T15:02:32.000Z",
+      "edit_controls": {
+        "editable_until": "2025-11-20T16:02:32.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "1991522556642488811"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 26,
+            "normalized_text": "Nano Banana",
+            "probability": 0.8888,
+            "start": 16,
+            "type": "Other"
+          },
+          {
+            "end": 53,
+            "normalized_text": "Nano Banana Pro",
+            "probability": 0.9019,
+            "start": 39,
+            "type": "Other"
+          },
+          {
+            "end": 189,
+            "normalized_text": "Gemini 3",
+            "probability": 0.9535,
+            "start": 182,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/iJgs3LthPP",
+            "end": 298,
+            "expanded_url": "https://x.com/sundarpichai/status/1991522556642488811/photo/1",
+            "media_key": "3_1991522554713096192",
+            "start": 275,
+            "url": "https://t.co/iJgs3LthPP"
+          }
+        ]
+      },
+      "id": "1991522556642488811",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 5497,
+        "impression_count": 4533145,
+        "like_count": 23774,
+        "quote_count": 612,
+        "reply_count": 821,
+        "retweet_count": 2009
+      },
+      "reply_settings": "everyone",
+      "text": "You went \ud83c\udf4c\ud83c\udf4c for Nano Banana. Now, meet Nano Banana Pro.\u00a0\n\nIt\u2019s SOTA for image generation + editing with more advanced world knowledge, text rendering, precision + controls. Built on Gemini 3, it\u2019s really good at complex infographics - much like how engineers see the world:) https://t.co/iJgs3LthPP"
+    },
+    {
+      "author_id": "1703957937364824064",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "A section of a government, like The Supreme Court",
+            "id": "88",
+            "name": "Political Body"
+          },
+          "entity": {
+            "description": "US Central Intelligence Agency",
+            "id": "954105882161307648",
+            "name": "US Central Intelligence Agency"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Politics",
+            "id": "847878884917886977",
+            "name": "Politics"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "US Central Intelligence Agency",
+            "id": "954105882161307648",
+            "name": "US Central Intelligence Agency"
+          }
+        }
+      ],
+      "conversation_id": "1912677574238421043",
+      "created_at": "2025-04-17T01:20:44.000Z",
+      "edit_controls": {
+        "editable_until": "2025-04-17T02:20:44.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1912677574238421043"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 20,
+            "normalized_text": "CIA",
+            "probability": 0.9894,
+            "start": 18,
+            "type": "Organization"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/arithmoquine/s\u2026",
+            "end": 184,
+            "expanded_url": "https://twitter.com/arithmoquine/status/1912676051857056208",
+            "start": 161,
+            "url": "https://t.co/oYXkBs8zMi"
+          }
+        ]
+      },
+      "id": "1912677574238421043",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 989,
+        "impression_count": 379157,
+        "like_count": 3984,
+        "quote_count": 28,
+        "reply_count": 49,
+        "retweet_count": 215
+      },
+      "referenced_tweets": [
+        {
+          "id": "1912676051857056208",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "ten years ago the CIA would have gotten on their knees for this. every single human has just been handed an intelligence superweapon. it's only getting stranger https://t.co/oYXkBs8zMi"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1937199156860452864",
+          "3_1937199161604210693",
+          "3_1937199184324792321",
+          "3_1937199222031622144"
+        ]
+      },
+      "author_id": "2588345408",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+            "id": "1557696420500541440",
+            "name": "Automotive, Aircraft & Boat Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1631434932688920576",
+            "name": "OpenAI"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1620189216029163524",
+            "name": "ChatGPT"
+          }
+        },
+        {
+          "domain": {
+            "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+            "id": "67",
+            "name": "Interests and Hobbies"
+          },
+          "entity": {
+            "description": "GPS & Maps",
+            "id": "1037076248877395968",
+            "name": "GPS and maps"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "description": "Artificial Intelligence",
+            "id": "898262889378619392",
+            "name": "Artificial intelligence"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level interests and hobbies groupings, like Food or Travel",
+            "id": "65",
+            "name": "Interests and Hobbies Vertical"
+          },
+          "entity": {
+            "description": "Car culture",
+            "id": "847528391163092993",
+            "name": "Automotive"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Offroad vehicles",
+            "id": "847528966525145089",
+            "name": "Offroad vehicles"
+          }
+        }
+      ],
+      "conversation_id": "1937199835318485177",
+      "created_at": "2025-06-23T17:23:26.000Z",
+      "edit_controls": {
+        "editable_until": "2025-06-23T18:23:26.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1937199835318485177"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 6,
+            "normalized_text": "ChatGPT",
+            "probability": 0.8391,
+            "start": 0,
+            "type": "Other"
+          },
+          {
+            "end": 129,
+            "normalized_text": "ATV",
+            "probability": 0.3998,
+            "start": 127,
+            "type": "Organization"
+          },
+          {
+            "end": 163,
+            "normalized_text": "GPS",
+            "probability": 0.353,
+            "start": 161,
+            "type": "Organization"
+          },
+          {
+            "end": 181,
+            "normalized_text": "ChatGPT",
+            "probability": 0.8803,
+            "start": 175,
+            "type": "Other"
+          },
+          {
+            "end": 208,
+            "normalized_text": "ChatGPT",
+            "probability": 0.8096,
+            "start": 202,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/p0eBZSXAQI",
+            "end": 297,
+            "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+            "media_key": "3_1937199156860452864",
+            "start": 274,
+            "url": "https://t.co/p0eBZSXAQI"
+          },
+          {
+            "display_url": "pic.x.com/p0eBZSXAQI",
+            "end": 297,
+            "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+            "media_key": "3_1937199161604210693",
+            "start": 274,
+            "url": "https://t.co/p0eBZSXAQI"
+          },
+          {
+            "display_url": "pic.x.com/p0eBZSXAQI",
+            "end": 297,
+            "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+            "media_key": "3_1937199184324792321",
+            "start": 274,
+            "url": "https://t.co/p0eBZSXAQI"
+          },
+          {
+            "display_url": "pic.x.com/p0eBZSXAQI",
+            "end": 297,
+            "expanded_url": "https://x.com/rohanpaul_ai/status/1937199835318485177/photo/1",
+            "media_key": "3_1937199222031622144",
+            "start": 274,
+            "url": "https://t.co/p0eBZSXAQI"
+          }
+        ]
+      },
+      "id": "1937199835318485177",
+      "lang": "en",
+      "note_tweet": {
+        "text": "ChatGPT literally saved this guy\u2019s life after he got lost in the woods.\n\nThe groupd got lost for 5 hrs in unmapped woods on an ATV ride, then one guy sent phone GPS coords to ChatGPT every few minutes. ChatGPT replied with clear compass cues, road names, and terrain notes, guiding them back to town unharmed.\n\nFrom r/ChatGPT/Own_Analyst3795"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1852,
+        "impression_count": 1533640,
+        "like_count": 5302,
+        "quote_count": 235,
+        "reply_count": 352,
+        "retweet_count": 404
+      },
+      "reply_settings": "everyone",
+      "text": "ChatGPT literally saved this guy\u2019s life after he got lost in the woods.\n\nThe groupd got lost for 5 hrs in unmapped woods on an ATV ride, then one guy sent phone GPS coords to ChatGPT every few minutes. ChatGPT replied with clear compass cues, road names, and terrain notes, https://t.co/p0eBZSXAQI"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_1941896792590667776"
+        ]
+      },
+      "author_id": "1448072633841553411",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1559921267322433536",
+            "name": "Midjourney"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1462809879609950219",
+            "name": "Digital artwork"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1537182142450372608",
+            "name": "AI image generation"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1559921267322433536",
+            "name": "Midjourney"
+          }
+        }
+      ],
+      "conversation_id": "1941896987793850720",
+      "created_at": "2025-07-06T16:28:15.000Z",
+      "edit_controls": {
+        "editable_until": "2025-07-06T17:28:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1941896987793850720"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 116,
+            "normalized_text": "Midjourney",
+            "probability": 0.9422,
+            "start": 107,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/hMd1dOdoXR",
+            "end": 299,
+            "expanded_url": "https://x.com/Ror_Fly/status/1941896987793850720/video/1",
+            "media_key": "13_1941896792590667776",
+            "start": 276,
+            "url": "https://t.co/hMd1dOdoXR"
+          }
+        ]
+      },
+      "id": "1941896987793850720",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "hashtags": [
+            {
+              "end": 356,
+              "start": 345,
+              "tag": "midjourney"
+            }
+          ]
+        },
+        "text": "My mom sent me a 30-year-old drawing...\n\nThat I made for her when I was a kid.\n\nNaturally, I animated with Midjourney..\n\n+ It's not perfect\n+ But it's awesome\n+ And it captures the innocent chaos \n+ Of my childhood imagination.\n\nYes, my mother is fighting a dragon...\n\nWith a rainbow wooden spoon.\n\nMoral of the story - Do this with your kids.\n\n#midjourney"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3826,
+        "impression_count": 626124,
+        "like_count": 7124,
+        "quote_count": 93,
+        "reply_count": 220,
+        "retweet_count": 597
+      },
+      "reply_settings": "everyone",
+      "text": "My mom sent me a 30-year-old drawing...\n\nThat I made for her when I was a kid.\n\nNaturally, I animated with Midjourney..\n\n+ It's not perfect\n+ But it's awesome\n+ And it captures the innocent chaos \n+ Of my childhood imagination.\n\nYes, my mother is fighting a dragon...\n\nWith a https://t.co/hMd1dOdoXR"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1992335942191923200",
+          "3_1992335967970082816"
+        ]
+      },
+      "author_id": "716933677",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "for types of exercises& fitness and moves, e.g., yoga, crunches, squats ",
+            "id": "162",
+            "name": "Exercise & fitness"
+          },
+          "entity": {
+            "description": "Exercises",
+            "id": "872554146750017536",
+            "name": "Exercises"
+          }
+        }
+      ],
+      "conversation_id": "1992335982709055658",
+      "created_at": "2025-11-22T20:54:48.000Z",
+      "edit_controls": {
+        "editable_until": "2025-11-22T21:54:48.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "1992335982709055658"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 25,
+            "normalized_text": "Nano Banana Pro",
+            "probability": 0.7774,
+            "start": 11,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/hZ1TKI1vCv",
+            "end": 160,
+            "expanded_url": "https://x.com/adamwathan/status/1992335982709055658/photo/1",
+            "media_key": "3_1992335942191923200",
+            "start": 137,
+            "url": "https://t.co/hZ1TKI1vCv"
+          },
+          {
+            "display_url": "pic.x.com/hZ1TKI1vCv",
+            "end": 160,
+            "expanded_url": "https://x.com/adamwathan/status/1992335982709055658/photo/1",
+            "media_key": "3_1992335967970082816",
+            "start": 137,
+            "url": "https://t.co/hZ1TKI1vCv"
+          }
+        ]
+      },
+      "id": "1992335982709055658",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2381,
+        "impression_count": 654598,
+        "like_count": 7764,
+        "quote_count": 44,
+        "reply_count": 143,
+        "retweet_count": 224
+      },
+      "reply_settings": "everyone",
+      "text": "Impressive Nano Banana Pro moment, gave it this wide angle photo of my basement gym and asked it to give me an overhead floor plan view: https://t.co/hZ1TKI1vCv"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1994457379589820416",
+          "3_1994457379581341696",
+          "3_1994457379568848901",
+          "3_1994457379577221120"
+        ]
+      },
+      "author_id": "1263491240336769026",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+            "id": "1310591085282910210",
+            "name": "Thanksgiving Day "
+          }
+        },
+        {
+          "domain": {
+            "description": "Holidays like Christmas or Halloween",
+            "id": "119",
+            "name": "Holiday"
+          },
+          "entity": {
+            "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+            "id": "1310591085282910210",
+            "name": "Thanksgiving Day "
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+            "id": "1310591085282910210",
+            "name": "Thanksgiving Day "
+          }
+        }
+      ],
+      "conversation_id": "1994457383259590660",
+      "created_at": "2025-11-28T17:24:30.000Z",
+      "edit_controls": {
+        "editable_until": "2025-11-28T18:24:30.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1994457383259590660"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 87,
+            "normalized_text": "Nano Banana Pro",
+            "probability": 0.8764,
+            "start": 73,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/qnZWOK4n70",
+            "end": 239,
+            "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+            "media_key": "3_1994457379589820416",
+            "start": 216,
+            "url": "https://t.co/qnZWOK4n70"
+          },
+          {
+            "display_url": "pic.x.com/qnZWOK4n70",
+            "end": 239,
+            "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+            "media_key": "3_1994457379581341696",
+            "start": 216,
+            "url": "https://t.co/qnZWOK4n70"
+          },
+          {
+            "display_url": "pic.x.com/qnZWOK4n70",
+            "end": 239,
+            "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+            "media_key": "3_1994457379568848901",
+            "start": 216,
+            "url": "https://t.co/qnZWOK4n70"
+          },
+          {
+            "display_url": "pic.x.com/qnZWOK4n70",
+            "end": 239,
+            "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+            "media_key": "3_1994457379577221120",
+            "start": 216,
+            "url": "https://t.co/qnZWOK4n70"
+          },
+          {
+            "display_url": "x.com/johncoogan/sta\u2026",
+            "end": 263,
+            "expanded_url": "https://twitter.com/johncoogan/status/1994277461912375330",
+            "start": 240,
+            "url": "https://t.co/s2rR8Pwmur"
+          }
+        ]
+      },
+      "id": "1994457383259590660",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2433,
+        "impression_count": 599101,
+        "like_count": 3712,
+        "quote_count": 24,
+        "reply_count": 114,
+        "retweet_count": 291
+      },
+      "referenced_tweets": [
+        {
+          "id": "1994277461912375330",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "My uncle is a contractor. Last night at Thanksgiving dinner I showed him Nano Banana Pro. \n\nHe gave me a prompt for a house for he was working on, and it spit out plans within a minute. He was absolutely blown away. https://t.co/qnZWOK4n70 https://t.co/s2rR8Pwmur"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_1995420500231868417"
+        ]
+      },
+      "author_id": "1785732339626356736",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+            "id": "1557696986668707842",
+            "name": "Household Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+            "id": "1557697289971322880",
+            "name": "Sports & Fitness Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026378521",
+            "name": "Google "
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "description": "Google - AI",
+            "id": "10050907858",
+            "name": "Google - AI"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "description": "Google Maps",
+            "id": "1006154112021377024",
+            "name": "Google Maps"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1395474411180892160",
+            "name": "Google brand conversation"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level interests and hobbies groupings, like Food or Travel",
+            "id": "65",
+            "name": "Interests and Hobbies Vertical"
+          },
+          "entity": {
+            "description": "Home and garden",
+            "id": "864911475436957696",
+            "name": "Home and garden"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Gardening",
+            "id": "864913136821784576",
+            "name": "Gardening"
+          }
+        },
+        {
+          "domain": {
+            "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+            "id": "67",
+            "name": "Interests and Hobbies"
+          },
+          "entity": {
+            "description": "GPS & Maps",
+            "id": "1037076248877395968",
+            "name": "GPS and maps"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "10026378521",
+            "name": "Google "
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gardening",
+            "id": "864913136821784576",
+            "name": "Gardening"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1278016095144665089",
+            "name": "At home"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026378521",
+            "name": "Google "
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "10043701926",
+            "name": "Google Maps"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Landscaping",
+            "id": "864913493580857344",
+            "name": "Landscaping"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "id": "1277995430236680192",
+            "name": "Outdoors"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Landscaping",
+            "id": "864913493580857344",
+            "name": "Landscaping"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1277995430236680192",
+            "name": "Outdoors"
+          }
+        }
+      ],
+      "conversation_id": "1995420755832758568",
+      "created_at": "2025-12-01T09:12:35.000Z",
+      "edit_controls": {
+        "editable_until": "2025-12-01T10:12:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "1995420755832758568"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 25,
+            "normalized_text": "Nano Banana  Pro",
+            "probability": 0.83,
+            "start": 10,
+            "type": "Other"
+          },
+          {
+            "end": 100,
+            "normalized_text": "Google  Maps",
+            "probability": 0.9307,
+            "start": 89,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/zhwsGbaJam",
+            "end": 298,
+            "expanded_url": "https://x.com/ReflctWillie/status/1995420755832758568/video/1",
+            "media_key": "13_1995420500231868417",
+            "start": 275,
+            "url": "https://t.co/zhwsGbaJam"
+          }
+        ]
+      },
+      "id": "1995420755832758568",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 7068,
+        "impression_count": 638121,
+        "like_count": 7234,
+        "quote_count": 54,
+        "reply_count": 84,
+        "retweet_count": 344
+      },
+      "reply_settings": "everyone",
+      "text": "Turns out Nano Banana  Pro is great at landscaping plans... Just get an ugly cutout from Google  Maps with \"Here is my property, create a landscape  architecture style map\".\n\nThen just annotate the image and throw it in until you land on the design.\n\nIs this vibe gardening? https://t.co/zhwsGbaJam"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "7_1905996991718391808"
+        ]
+      },
+      "author_id": "1699900097084207105",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10040692468",
+            "name": "GitHub"
+          }
+        }
+      ],
+      "conversation_id": "1905998185962643767",
+      "created_at": "2025-03-29T14:59:13.000Z",
+      "edit_controls": {
+        "editable_until": "2025-03-29T15:59:13.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1905998185962643767"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 9,
+            "normalized_text": "Gemini 2.5",
+            "probability": 0.5958,
+            "start": 0,
+            "type": "Other"
+          },
+          {
+            "end": 127,
+            "normalized_text": "Gemini",
+            "probability": 0.7672,
+            "start": 122,
+            "type": "Other"
+          },
+          {
+            "end": 167,
+            "normalized_text": "GitHub",
+            "probability": 0.7298,
+            "start": 162,
+            "type": "Other"
+          }
+        ],
+        "hashtags": [
+          {
+            "end": 186,
+            "start": 178,
+            "tag": "threejs"
+          },
+          {
+            "end": 195,
+            "start": 187,
+            "tag": "Physics"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/M7OrFodfIv",
+            "end": 219,
+            "expanded_url": "https://x.com/renderfiction/status/1905998185962643767/video/1",
+            "media_key": "7_1905996991718391808",
+            "start": 196,
+            "url": "https://t.co/M7OrFodfIv"
+          }
+        ]
+      },
+      "id": "1905998185962643767",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1926,
+        "impression_count": 513391,
+        "like_count": 2685,
+        "quote_count": 60,
+        "reply_count": 57,
+        "retweet_count": 343
+      },
+      "reply_settings": "everyone",
+      "text": "Gemini 2.5 Pro physics simulations in Three.js! \n\nAll of these started out as \"one-shot prompts\" but I continued to query Gemini for better results. \n\nClone with GitHub below \ud83d\udc47\n\n#threejs #Physics https://t.co/M7OrFodfIv"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_1921210371391844355"
+        ]
+      },
+      "author_id": "1275333333724000257",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1196446161223028736",
+            "name": "Social media"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "id": "1196446161223028736",
+            "name": "Social media"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10029382357",
+            "name": "YouTube"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "10029382357",
+            "name": "YouTube"
+          }
+        }
+      ],
+      "conversation_id": "1921210422742626449",
+      "created_at": "2025-05-10T14:27:13.000Z",
+      "edit_controls": {
+        "editable_until": "2025-05-10T15:27:13.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1921210422742626449"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 13,
+            "normalized_text": "Gemini 2.5 Pro",
+            "probability": 0.946,
+            "start": 0,
+            "type": "Other"
+          },
+          {
+            "end": 40,
+            "normalized_text": "YouTube",
+            "probability": 0.9788,
+            "start": 34,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/FTIXXtZsWa",
+            "end": 105,
+            "expanded_url": "https://x.com/Saboo_Shubham_/status/1921210422742626449/video/1",
+            "media_key": "13_1921210371391844355",
+            "start": 82,
+            "url": "https://t.co/FTIXXtZsWa"
+          }
+        ]
+      },
+      "id": "1921210422742626449",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 848,
+        "impression_count": 101065,
+        "like_count": 1116,
+        "quote_count": 5,
+        "reply_count": 19,
+        "retweet_count": 126
+      },
+      "reply_settings": "everyone",
+      "text": "Gemini 2.5 Pro literally turned a YouTube video into an interactive learning app. https://t.co/FTIXXtZsWa"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "7_1990814547532288000"
+        ]
+      },
+      "author_id": "2228640597",
+      "conversation_id": "1990814567820058641",
+      "created_at": "2025-11-18T16:09:15.000Z",
+      "edit_controls": {
+        "editable_until": "2025-11-18T17:09:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "1990814567820058641"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 7,
+            "normalized_text": "Gemini 3",
+            "probability": 0.9847,
+            "start": 0,
+            "type": "Other"
+          },
+          {
+            "end": 169,
+            "normalized_text": "Genie",
+            "probability": 0.8137,
+            "start": 165,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/orkhHIy3qg",
+            "end": 200,
+            "expanded_url": "https://x.com/sebkrier/status/1990814567820058641/video/1",
+            "media_key": "7_1990814547532288000",
+            "start": 177,
+            "url": "https://t.co/orkhHIy3qg"
+          }
+        ]
+      },
+      "id": "1990814567820058641",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1259,
+        "impression_count": 469154,
+        "like_count": 3033,
+        "quote_count": 48,
+        "reply_count": 57,
+        "retweet_count": 194
+      },
+      "reply_settings": "everyone",
+      "text": "Gemini 3 is ridiculously good. Two-shot working simulation of a nuclear power plant. Imagine walking through a photorealistic version of this in the next version of Genie! \ud83e\uddec\ud83d\udc7d\u2622\ufe0f https://t.co/orkhHIy3qg"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2002820093521121280"
+        ]
+      },
+      "author_id": "39125788",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        },
+        {
+          "domain": {
+            "description": "News Categories like Entertainment or Technology",
+            "id": "69",
+            "name": "News Vertical"
+          },
+          "entity": {
+            "description": "Science News",
+            "id": "1003939054914715648",
+            "name": "Science news"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Science News",
+            "id": "1003939054914715648",
+            "name": "Science news"
+          }
+        },
+        {
+          "domain": {
+            "description": "for all fields of study, e.g., futurology, microbiology ",
+            "id": "164",
+            "name": "Fields of study"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        }
+      ],
+      "conversation_id": "2002820278733386227",
+      "created_at": "2025-12-21T19:15:39.000Z",
+      "edit_controls": {
+        "editable_until": "2025-12-21T20:15:39.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2002820278733386227"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 1,
+            "normalized_text": "AI",
+            "probability": 0.8272,
+            "start": 0,
+            "type": "Organization"
+          },
+          {
+            "end": 84,
+            "normalized_text": "Eric",
+            "probability": 0.6,
+            "start": 81,
+            "type": "Person"
+          },
+          {
+            "end": 229,
+            "normalized_text": "Gemini",
+            "probability": 0.6084,
+            "start": 224,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Created with Gemini",
+            "display_url": "gemini.google.com/share/d8c33648\u2026",
+            "end": 280,
+            "expanded_url": "https://gemini.google.com/share/d8c33648317f",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2002820322807156736/-PXZaRlo?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2002820322807156736/-PXZaRlo?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 257,
+            "status": 200,
+            "title": "\u200eGemini - Explaining Collider Bias With Simulation",
+            "unwound_url": "https://gemini.google.com/share/d8c33648317f",
+            "url": "https://t.co/bYyCLldfcL"
+          },
+          {
+            "display_url": "pic.x.com/8XRMdTcEDl",
+            "end": 304,
+            "expanded_url": "https://x.com/emollick/status/2002820278733386227/video/1",
+            "media_key": "13_2002820093521121280",
+            "start": 281,
+            "url": "https://t.co/8XRMdTcEDl"
+          },
+          {
+            "display_url": "x.com/EricTopol/stat\u2026",
+            "end": 328,
+            "expanded_url": "https://twitter.com/EricTopol/status/2001739078920998992",
+            "start": 305,
+            "url": "https://t.co/xJwPQuCoOF"
+          }
+        ]
+      },
+      "id": "2002820278733386227",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1246,
+        "impression_count": 326461,
+        "like_count": 1296,
+        "quote_count": 14,
+        "reply_count": 47,
+        "retweet_count": 150
+      },
+      "referenced_tweets": [
+        {
+          "id": "2001739078920998992",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "AI can help explain complex topics easily by throwing together a simulation.\n\nAs Eric says later in the thread, a newer paper argues that this pattern is actually collider bias (the authors disagree). What is collider bias? Gemini one-shots an explanation: https://t.co/bYyCLldfcL https://t.co/8XRMdTcEDl https://t.co/xJwPQuCoOF"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2007987628004827136"
+        ]
+      },
+      "author_id": "1935745376969195520",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+            "id": "1557696888568045569",
+            "name": "Food & Beverage Business"
+          }
+        }
+      ],
+      "conversation_id": "2007987682681782457",
+      "created_at": "2026-01-05T01:29:04.000Z",
+      "edit_controls": {
+        "editable_until": "2026-01-05T02:29:04.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2007987682681782457"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 28,
+            "normalized_text": "Nano Banana",
+            "probability": 0.4318,
+            "start": 18,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/RUhuaLNU88",
+            "end": 301,
+            "expanded_url": "https://x.com/recap_david/status/2007987682681782457/video/1",
+            "media_key": "13_2007987628004827136",
+            "start": 278,
+            "url": "https://t.co/RUhuaLNU88"
+          }
+        ]
+      },
+      "id": "2007987682681782457",
+      "lang": "en",
+      "note_tweet": {
+        "text": "Kling 2.5 Turbo + Nano Banana Pro\n\nPerfect for food-based ads.\nGet this video template for free in Fabric AI (link below)\n\nImage Prompt 1:\n\n[Overhead, top-down food photography of a vibrant, healthy steak salad bowl on a light beige stone surface. A shallow ceramic bowl filled with finely chopped curly kale as the base. Medium-rare sliced steak arranged neatly across the center, pink interior with seared edges and visible seasoning. On one side, fanned avocado slices with cracked black pepper. Bright red diced bell peppers, crumbled white cheese (feta-style), and finely chopped greens distributed evenly around the bowl. A lemon wedge tucked against the edge of the bowl. A blue-handled fork resting inside the bowl, angled slightly toward the center. Natural soft daylight from above, minimal shadows, clean editorial food styling. Sharp focus, high detail, realistic textures, fresh and appetizing. Modern cookbook / Instagram food photography aesthetic. No hands, no text, no branding, no clutter.]\n\nImage Prompt 2:\n\n[Using the original steak salad image as the sole ingredient reference, create a clean, vertically stacked exploded-view visualization of the same salad.\nThe ingredients are arranged in a strict bottom-to-top order, evenly spaced along a single centered vertical axis, with symmetry, alignment, and visual balance.\nBottom layer (base of the salad):\nFinely chopped curly kale and mixed leafy greens, forming a soft, natural pile that anchors the composition.\nMiddle layers (core ingredients), stacked upward in this order:\n\u2013 Diced red bell peppers and chopped greens, evenly distributed\n\u2013 Crumbled white cheese (feta-style), centered and proportionally scaled\n\u2013 Medium-rare sliced steak, laid flat and neatly fanned, pink interior visible\n\u2013 Avocado slices, evenly cut and symmetrically fanned\nTop layer (finishing elements):\nLemon wedge and light vinaigrette droplets, placed delicately at the top of the image to signal freshness and completion.\nAll ingredient layers are parallel, evenly spaced, and centered, with no rotation, tilt, or perspective distortion.\nIngredients appear to float gently while maintaining realistic proportions, textures, and color accuracy.\nAdd short, minimal annotations with thin leader lines.\nAlternate caption placement from left to right as you move up the stack to create visual balance and avoid crowding.\nExample annotations:\n\u2013 Leafy greens: \u201cFresh base, rich in nutrients\u201d\n\u2013 Steak: \u201cHigh-quality protein\u201d\n\u2013 Avocado: \u201cHealthy fats, creamy balance\u201d\n\u2013 Red pepper: \u201cNatural sweetness & antioxidants\u201d\n\u2013 Lemon & vinaigrette: \u201cLight finish enhancing natural flavors\u201d\nBackground is pure white or very light neutral, matte and distraction-free.\nLighting is soft, even, and shadow-minimized with a clean editorial food-photography feel.\nStyle is premium food photography combined with a technical exploded diagram, suitable for marketing, nutrition education, or app UI.\nNo hands, no bowl, no clutter, no branding, no dramatic shadows.]\n\nKling 2.5 Turbo Prompt:\n\nA high-angle, cinematic studio shot of a fresh steak salad in a white ceramic bowl, centered on a clean white background. The salad is fully assembled: finely chopped curly kale and leafy greens, medium-rare sliced steak, avocado slices, diced red bell peppers, crumbled white cheese, and a lemon wedge.\nAfter a brief moment of stillness, the salad bursts upward in a controlled, elegant explosion, with each ingredient separating cleanly and moving upward along a vertical axis. The motion is smooth, slow, and weightless\u2014no chaos, no spinning\u2014creating a precise, visually satisfying deconstruction.\nThe ingredients settle into a perfectly aligned exploded-view composition, hovering in mid-air in distinct horizontal layers, evenly spaced and centered:\n\u2013 Leafy greens at the bottom\n\u2013 Red bell peppers and crumbled cheese above\n\u2013 Medium-rare sliced steak laid flat and neatly fanned\n\u2013 Avocado slices symmetrically arranged\n\u2013 Lemon wedge and light vinaigrette droplets at the top\nOnce the ingredients are fully separated and stable, minimal technical annotation lines and labels fade in, alternating left and right for balance. Text is clean, modern, and readable, connected with thin leader lines, never overlapping the ingredients.\nLighting is soft and diffuse, studio-style, with minimal shadows.\nMotion is slow-motion and cinematic, emphasizing clarity and elegance.\nUltra-realistic food textures, high detail, premium editorial aesthetic.\nCamera remains locked and steady throughout.\nNo hands, no people, no clutter, no branding, no background movement.\nEnd on the fully exploded, clearly labeled ingredient view.]"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1334,
+        "impression_count": 75395,
+        "like_count": 1077,
+        "quote_count": 11,
+        "reply_count": 43,
+        "retweet_count": 136
+      },
+      "reply_settings": "everyone",
+      "text": "Kling 2.5 Turbo + Nano Banana Pro\n\nPerfect for food-based ads.\nGet this video template for free in Fabric AI (link below)\n\nImage Prompt 1:\n\n[Overhead, top-down food photography of a vibrant, healthy steak salad bowl on a light beige stone surface. A shallow ceramic bowl filled https://t.co/RUhuaLNU88"
+    },
+    {
+      "author_id": "39125788",
+      "conversation_id": "2017403978342969599",
+      "created_at": "2026-01-31T01:06:04.000Z",
+      "edit_controls": {
+        "editable_until": "2026-01-31T02:06:04.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2017403978342969599"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 3,
+            "normalized_text": "fofr",
+            "probability": 0.6726,
+            "start": 0,
+            "type": "Other"
+          },
+          {
+            "end": 54,
+            "normalized_text": "Genie 3",
+            "probability": 0.9641,
+            "start": 48,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/fofrai/status/\u2026",
+            "end": 144,
+            "expanded_url": "https://twitter.com/fofrai/status/2017388851564843155",
+            "start": 121,
+            "url": "https://t.co/gEwvGyguUE"
+          }
+        ]
+      },
+      "id": "2017403978342969599",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 62,
+        "impression_count": 32414,
+        "like_count": 372,
+        "quote_count": 1,
+        "reply_count": 10,
+        "retweet_count": 14
+      },
+      "referenced_tweets": [
+        {
+          "id": "2017388851564843155",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "fofr keeps showing off amazing examples of what Genie 3 can do. I think the capabilities are a lot deeper than we think. https://t.co/gEwvGyguUE"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2017824545135091712"
+        ]
+      },
+      "author_id": "1613004034096381952",
+      "conversation_id": "2017824595819032832",
+      "created_at": "2026-02-01T04:57:27.000Z",
+      "edit_controls": {
+        "editable_until": "2026-02-01T05:57:27.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2017824595819032832"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 58,
+            "normalized_text": "genie 3",
+            "probability": 0.5732,
+            "start": 52,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/EfjT3u5rEU",
+            "end": 155,
+            "expanded_url": "https://x.com/chatgpt21/status/2017824595819032832/video/1",
+            "media_key": "13_2017824545135091712",
+            "start": 132,
+            "url": "https://t.co/EfjT3u5rEU"
+          }
+        ]
+      },
+      "id": "2017824595819032832",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 509,
+        "impression_count": 217715,
+        "like_count": 1700,
+        "quote_count": 41,
+        "reply_count": 198,
+        "retweet_count": 69
+      },
+      "reply_settings": "everyone",
+      "text": "This is genuinely a mind blowing blowing example of genie 3, im so blessed to have an IQ above 95 to understand why this is so cool https://t.co/EfjT3u5rEU"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2018196926479405056"
+        ]
+      },
+      "author_id": "39125788",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1412579054855671809",
+            "name": "Google Innovation"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1462809963009503234",
+            "name": "Watercraft"
+          }
+        },
+        {
+          "domain": {
+            "description": "A product taxonomy for labeling categories of products. ",
+            "id": "173",
+            "name": "Product Taxonomy"
+          },
+          "entity": {
+            "id": "1462809963009503234",
+            "name": "Watercraft"
+          }
+        }
+      ],
+      "conversation_id": "2018198584508760108",
+      "created_at": "2026-02-02T05:43:33.000Z",
+      "edit_controls": {
+        "editable_until": "2026-02-02T06:38:47.000Z",
+        "edits_remaining": 4,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2018197383117463957",
+        "2018198584508760108"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 25,
+            "normalized_text": "WWI",
+            "probability": 0.8526,
+            "start": 23,
+            "type": "Other"
+          },
+          {
+            "end": 59,
+            "normalized_text": "Genie 3",
+            "probability": 0.8857,
+            "start": 53,
+            "type": "Other"
+          },
+          {
+            "end": 134,
+            "normalized_text": "Battle of Jutland",
+            "probability": 0.5949,
+            "start": 118,
+            "type": "Other"
+          },
+          {
+            "end": 218,
+            "normalized_text": "AI",
+            "probability": 0.4549,
+            "start": 217,
+            "type": "Organization"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/tl7Iz0YkOM",
+            "end": 299,
+            "expanded_url": "https://x.com/emollick/status/2018198584508760108/video/1",
+            "media_key": "13_2018196926479405056",
+            "start": 276,
+            "url": "https://t.co/tl7Iz0YkOM"
+          }
+        ]
+      },
+      "id": "2018198584508760108",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 62,
+        "impression_count": 30205,
+        "like_count": 374,
+        "quote_count": 5,
+        "reply_count": 16,
+        "retweet_count": 21
+      },
+      "reply_settings": "everyone",
+      "text": "Took an old photo of a WWI battlecruiser, gave it to Genie 3, and prompted it to let me play as a torpedo boat at the Battle of Jutland.\n\nConsidering this is a research preview, astonishing how fast this has come. An AI dynamically generating the world with no game engine... https://t.co/tl7Iz0YkOM"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_1952844501950836736"
+        ]
+      },
+      "author_id": "922955517030408192",
+      "conversation_id": "1952845984784105688",
+      "created_at": "2025-08-05T21:35:39.000Z",
+      "edit_controls": {
+        "editable_until": "2025-08-05T22:35:39.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "1952845984784105688"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 37,
+            "normalized_text": "Genie 3",
+            "probability": 0.9689,
+            "start": 31,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/mlGkHmsjGp",
+            "end": 291,
+            "expanded_url": "https://x.com/venturetwins/status/1952845984784105688/video/1",
+            "media_key": "13_1952844501950836736",
+            "start": 268,
+            "url": "https://t.co/mlGkHmsjGp"
+          }
+        ]
+      },
+      "id": "1952845984784105688",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 160,
+        "impression_count": 75022,
+        "like_count": 504,
+        "quote_count": 9,
+        "reply_count": 24,
+        "retweet_count": 39
+      },
+      "reply_settings": "everyone",
+      "text": "Blown away by the outputs from Genie 3. \n\nThis is a huge moment for world models - we now have real-time, playable simulations that you can generate from a text prompt.\n\nI pulled together some of my favorite outputs that showcase how you can interact with the scenes\ud83d\udc47 https://t.co/mlGkHmsjGp"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2022634286243835905"
+        ]
+      },
+      "author_id": "2915980918",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Web design",
+            "id": "849075668352499712",
+            "name": "Web design"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Web design",
+            "id": "849075668352499712",
+            "name": "Web design"
+          }
+        }
+      ],
+      "conversation_id": "2022635227609268480",
+      "created_at": "2026-02-14T11:33:11.000Z",
+      "edit_controls": {
+        "editable_until": "2026-02-14T12:33:11.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2022635227609268480"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 23,
+            "normalized_text": "Gemini 3 Deep Think",
+            "probability": 0.8922,
+            "start": 5,
+            "type": "Other"
+          },
+          {
+            "end": 182,
+            "normalized_text": "STL",
+            "probability": 0.5939,
+            "start": 180,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/fMrdCjuzMG",
+            "end": 299,
+            "expanded_url": "https://x.com/ProfBuehlerMIT/status/2022635227609268480/video/1",
+            "media_key": "13_2022634286243835905",
+            "start": 276,
+            "url": "https://t.co/fMrdCjuzMG"
+          }
+        ]
+      },
+      "id": "2022635227609268480",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 353,
+              "id": "61559439",
+              "start": 346,
+              "username": "nvidia"
+            },
+            {
+              "end": 501,
+              "id": "1806359170830172162",
+              "start": 491,
+              "username": "GeminiApp"
+            }
+          ]
+        },
+        "text": "Gave Gemini 3 Deep Think an image of a 3D spider web and asked for an interactive design tool. It generated a full design suite (procedural control, simulation, optimization) with STL export capability. I used it to engineer new metamaterials and a spider-web inspired bridge design, 3D printed it, then validated the structural integrity with a @nvidia DGX Spark load test.  A mind-blowing example of the future of material and architecture design - image in, fabrication-ready design out! @GeminiApp"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 269,
+        "impression_count": 95370,
+        "like_count": 666,
+        "quote_count": 17,
+        "reply_count": 41,
+        "retweet_count": 98
+      },
+      "reply_settings": "everyone",
+      "text": "Gave Gemini 3 Deep Think an image of a 3D spider web and asked for an interactive design tool. It generated a full design suite (procedural control, simulation, optimization) with STL export capability. I used it to engineer new metamaterials and a spider-web inspired bridge https://t.co/fMrdCjuzMG"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2032826121457381385",
+          "3_2032826121301958656",
+          "3_2032826121428008961",
+          "3_2032826121285140480"
+        ]
+      },
+      "author_id": "1025381906173583361",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026378521",
+            "name": "Google "
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1631434932688920576",
+            "name": "OpenAI"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1395474411180892160",
+            "name": "Google brand conversation"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1620189216029163524",
+            "name": "ChatGPT"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Artificial Intelligence",
+            "id": "898262889378619392",
+            "name": "Artificial intelligence"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "description": "Artificial Intelligence",
+            "id": "898262889378619392",
+            "name": "Artificial intelligence"
+          }
+        }
+      ],
+      "conversation_id": "2032826128306470987",
+      "created_at": "2026-03-14T14:28:11.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-14T15:28:11.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2032826128306470987"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 40,
+            "normalized_text": "AI",
+            "probability": 0.6953,
+            "start": 39,
+            "type": "Organization"
+          },
+          {
+            "end": 59,
+            "normalized_text": "cancer",
+            "probability": 0.4965,
+            "start": 54,
+            "type": "Other"
+          },
+          {
+            "end": 92,
+            "normalized_text": "DNA",
+            "probability": 0.7996,
+            "start": 90,
+            "type": "Other"
+          },
+          {
+            "end": 203,
+            "normalized_text": "google",
+            "probability": 0.4457,
+            "start": 198,
+            "type": "Other"
+          },
+          {
+            "end": 226,
+            "normalized_text": "CHATGPT",
+            "probability": 0.8223,
+            "start": 220,
+            "type": "Other"
+          },
+          {
+            "end": 247,
+            "normalized_text": "DNA",
+            "probability": 0.7191,
+            "start": 245,
+            "type": "Other"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 189,
+            "id": "1482581556",
+            "start": 175,
+            "username": "demishassabis"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/EiaG8bhTOB",
+            "end": 303,
+            "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+            "media_key": "3_2032826121457381385",
+            "start": 280,
+            "url": "https://t.co/EiaG8bhTOB"
+          },
+          {
+            "display_url": "pic.x.com/EiaG8bhTOB",
+            "end": 303,
+            "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+            "media_key": "3_2032826121301958656",
+            "start": 280,
+            "url": "https://t.co/EiaG8bhTOB"
+          },
+          {
+            "display_url": "pic.x.com/EiaG8bhTOB",
+            "end": 303,
+            "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+            "media_key": "3_2032826121428008961",
+            "start": 280,
+            "url": "https://t.co/EiaG8bhTOB"
+          },
+          {
+            "display_url": "pic.x.com/EiaG8bhTOB",
+            "end": 303,
+            "expanded_url": "https://x.com/cryptopunk7213/status/2032826128306470987/photo/1",
+            "media_key": "3_2032826121285140480",
+            "start": 280,
+            "url": "https://t.co/EiaG8bhTOB"
+          },
+          {
+            "display_url": "x.com/sebkrier/statu\u2026",
+            "end": 327,
+            "expanded_url": "https://twitter.com/sebkrier/status/2032696950630252586",
+            "start": 304,
+            "url": "https://t.co/nfQDdAjiBz"
+          }
+        ]
+      },
+      "id": "2032826128306470987",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 189,
+              "id": "1482581556",
+              "start": 175,
+              "username": "demishassabis"
+            }
+          ]
+        },
+        "text": "this is so fucking wholesome\n\nguy used AI to save his cancer-ridden dog by sequencing its DNA and creating a CUSTOM cure. \n\nthe tech behind this is fucking awesome (well done @demishassabis and the google team):\n\n- used CHATGPT to sequence dogs DNA discovers mutations\n\n- ran the mutations through Google\u2019s Alphafold (AI protein sequencer) which CREATED A CUSTOM VACCINE TO TREAT THEM.\n\n- treated dog and reduced tumour by 50% in WEEKS. dog is alive and well.\n\n- this is the 1st time AI has been used to create a custom vaccine for a dog (and it worked)\n\n- dude is now working on similar vaccines for humans using AI! \n\n2026 is definitely the year we see AI change personalised medicine in a HUGE way\n\nso sick"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 5388,
+        "impression_count": 1340347,
+        "like_count": 10210,
+        "quote_count": 316,
+        "reply_count": 287,
+        "retweet_count": 1386
+      },
+      "referenced_tweets": [
+        {
+          "id": "2032696950630252586",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "this is so fucking wholesome\n\nguy used AI to save his cancer-ridden dog by sequencing its DNA and creating a CUSTOM cure. \n\nthe tech behind this is fucking awesome (well done @demishassabis and the google team):\n\n- used CHATGPT to sequence dogs DNA discovers mutations\n\n- ran the https://t.co/EiaG8bhTOB https://t.co/nfQDdAjiBz"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2032863531385892869"
+        ]
+      },
+      "author_id": "1277585390254186496",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "SEO",
+            "id": "849075738321932288",
+            "name": "Search engine optimization"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Marketing",
+            "id": "857879016971186177",
+            "name": "Marketing"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "SEO",
+            "id": "849075738321932288",
+            "name": "Search engine optimization"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Marketing",
+            "id": "857879016971186177",
+            "name": "Marketing"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Digital marketing",
+            "id": "1088088915779579905",
+            "name": "Digital marketing"
+          }
+        }
+      ],
+      "conversation_id": "2032863625128587534",
+      "created_at": "2026-03-14T16:57:11.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-14T17:57:11.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2032863625128587534"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 24,
+            "normalized_text": "Anthropic",
+            "probability": 0.4382,
+            "start": 16,
+            "type": "Other"
+          },
+          {
+            "end": 81,
+            "normalized_text": "Austin lau",
+            "probability": 0.7406,
+            "start": 72,
+            "type": "Person"
+          },
+          {
+            "end": 231,
+            "normalized_text": "Claude Code",
+            "probability": 0.6503,
+            "start": 221,
+            "type": "Other"
+          },
+          {
+            "end": 239,
+            "normalized_text": "AI",
+            "probability": 0.623,
+            "start": 238,
+            "type": "Organization"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/Gzyt1166qo",
+            "end": 311,
+            "expanded_url": "https://x.com/cgtwts/status/2032863625128587534/video/1",
+            "media_key": "13_2032863531385892869",
+            "start": 288,
+            "url": "https://t.co/Gzyt1166qo"
+          }
+        ]
+      },
+      "id": "2032863625128587534",
+      "lang": "en",
+      "note_tweet": {
+        "text": "This is INSANE, Anthropic ran its marketing with basically one person.\n\nAustin lau, a non-technical growth lead, was running paid search, paid social, email, and seo solo.\n\nHere\u2019s the workflow: \n\n> export ad CSVs into Claude Code\n> AI flags underperforming ads\n> agents generate new headlines + descriptions\n> Figma auto-swaps copy across 100 ad templates\n> MCP server pulls live Meta data\n\nThe results: \n\n> ad creation went from 2 hours to 15 minutes.\n> total marketing output grew 10\u00d7.\n> conversion rates landed 41% above industry average.\n\nOne person doing what used to take an entire marketing team."
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 9720,
+        "impression_count": 1064093,
+        "like_count": 6542,
+        "quote_count": 95,
+        "reply_count": 193,
+        "retweet_count": 436
+      },
+      "reply_settings": "everyone",
+      "text": "This is INSANE, Anthropic ran its marketing with basically one person.\n\nAustin lau, a non-technical growth lead, was running paid search, paid social, email, and seo solo.\n\nHere\u2019s the workflow: \n\n&gt; export ad CSVs into Claude Code\n&gt; AI flags underperforming ads\n&gt; agents generate https://t.co/Gzyt1166qo"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2031855899447623680"
+        ]
+      },
+      "author_id": "1571796477542035456",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        }
+      ],
+      "conversation_id": "2031855986303254926",
+      "created_at": "2026-03-11T22:13:11.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-11T23:13:11.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2031855986303254926"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 41,
+            "normalized_text": "Halo ISO",
+            "probability": 0.5816,
+            "start": 34,
+            "type": "Other"
+          },
+          {
+            "end": 73,
+            "normalized_text": "Codex",
+            "probability": 0.755,
+            "start": 69,
+            "type": "Other"
+          },
+          {
+            "end": 100,
+            "normalized_text": "Mac",
+            "probability": 0.4025,
+            "start": 98,
+            "type": "Product"
+          },
+          {
+            "end": 170,
+            "normalized_text": "Halo",
+            "probability": 0.7333,
+            "start": 167,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/XpRZ78JqHk",
+            "end": 229,
+            "expanded_url": "https://x.com/JasonBotterill/status/2031855986303254926/photo/1",
+            "media_key": "3_2031855899447623680",
+            "start": 206,
+            "url": "https://t.co/XpRZ78JqHk"
+          }
+        ]
+      },
+      "id": "2031855986303254926",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2810,
+        "impression_count": 1709633,
+        "like_count": 11879,
+        "quote_count": 127,
+        "reply_count": 317,
+        "retweet_count": 495
+      },
+      "reply_settings": "everyone",
+      "text": "Dude I am fucking crying. I put a Halo ISO file in a folder and told Codex to make it playable on Mac.\n\nI left it running and I got jumpscared by suddenly hearing the Halo music theme blast out my speakers https://t.co/XpRZ78JqHk"
+    },
+    {
+      "author_id": "1228098150012981249",
+      "conversation_id": "2033935291573035063",
+      "created_at": "2026-03-17T15:55:36.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-17T16:55:36.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2033935291573035063"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 33,
+            "normalized_text": "AI",
+            "probability": 0.6419,
+            "start": 32,
+            "type": "Organization"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 95,
+            "id": "866142922458247168",
+            "start": 80,
+            "username": "AlphaSchoolATX"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/austina_way/st\u2026",
+            "end": 149,
+            "expanded_url": "https://twitter.com/austina_way/status/2032956287168675945",
+            "start": 126,
+            "url": "https://t.co/Cjvg03XOin"
+          }
+        ]
+      },
+      "id": "2033935291573035063",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 210,
+        "impression_count": 38995,
+        "like_count": 220,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 26
+      },
+      "referenced_tweets": [
+        {
+          "id": "2032956287168675945",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "One of the coolest use cases of AI agents I've seen, from a 17-year-old student @AlphaSchoolATX! It\u2019s mind boggling actually! https://t.co/Cjvg03XOin"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2009002327114698759",
+          "3_2009002407502712832"
+        ]
+      },
+      "author_id": "823506858",
+      "conversation_id": "2009003003630735616",
+      "created_at": "2026-01-07T20:43:36.000Z",
+      "edit_controls": {
+        "editable_until": "2026-01-07T21:43:36.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2009003003630735616"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 10,
+            "normalized_text": "Claude Code",
+            "probability": 0.5546,
+            "start": 0,
+            "type": "Person"
+          },
+          {
+            "end": 68,
+            "normalized_text": "Amazon",
+            "probability": 0.9015,
+            "start": 63,
+            "type": "Organization"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/qw3AGr7fbc",
+            "end": 264,
+            "expanded_url": "https://x.com/corbtt/status/2009003003630735616/photo/1",
+            "media_key": "3_2009002327114698759",
+            "start": 241,
+            "url": "https://t.co/qw3AGr7fbc"
+          },
+          {
+            "display_url": "pic.x.com/qw3AGr7fbc",
+            "end": 264,
+            "expanded_url": "https://x.com/corbtt/status/2009003003630735616/photo/1",
+            "media_key": "3_2009002407502712832",
+            "start": 241,
+            "url": "https://t.co/qw3AGr7fbc"
+          }
+        ]
+      },
+      "id": "2009003003630735616",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2024,
+        "impression_count": 335424,
+        "like_count": 3714,
+        "quote_count": 53,
+        "reply_count": 213,
+        "retweet_count": 137
+      },
+      "reply_settings": "everyone",
+      "text": "Claude Code just processed a return for the shoes I ordered on Amazon and ordered the next size up for me.\n\nCompletely autonomously, from a 2-sentence task description.\n\nHAVE YOU UPDATED YOUR WORLDVIEW THAT BROWSER AGENTS ACTUALLY WORK YET? https://t.co/qw3AGr7fbc"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2019789478764720128"
+        ]
+      },
+      "author_id": "144529492",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Web Development",
+            "id": "898673391980261376",
+            "name": "Web development"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Web Development",
+            "id": "898673391980261376",
+            "name": "Web development"
+          }
+        },
+        {
+          "domain": {
+            "description": "Cities around the world",
+            "id": "156",
+            "name": "Cities"
+          },
+          "entity": {
+            "description": "Fort Worth",
+            "id": "1016389346591571969",
+            "name": "Fort Worth"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "JavaScript",
+            "id": "898659750950207489",
+            "name": "JavaScript"
+          }
+        }
+      ],
+      "conversation_id": "2019789596586881499",
+      "created_at": "2026-02-06T15:05:40.000Z",
+      "edit_controls": {
+        "editable_until": "2026-02-06T16:05:40.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2019789596586881499"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 42,
+            "normalized_text": "Claude Code",
+            "probability": 0.819,
+            "start": 32,
+            "type": "Other"
+          },
+          {
+            "end": 154,
+            "normalized_text": "zoom",
+            "probability": 0.7747,
+            "start": 151,
+            "type": "Other"
+          },
+          {
+            "end": 172,
+            "normalized_text": "ArcGIS",
+            "probability": 0.7292,
+            "start": 167,
+            "type": "Other"
+          },
+          {
+            "end": 191,
+            "normalized_text": "JavaScript",
+            "probability": 0.9072,
+            "start": 182,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/zIDNOxJNkw",
+            "end": 295,
+            "expanded_url": "https://x.com/kyle_e_walker/status/2019789596586881499/video/1",
+            "media_key": "13_2019789478764720128",
+            "start": 272,
+            "url": "https://t.co/zIDNOxJNkw"
+          }
+        ]
+      },
+      "id": "2019789596586881499",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1396,
+        "impression_count": 176856,
+        "like_count": 2016,
+        "quote_count": 11,
+        "reply_count": 61,
+        "retweet_count": 126
+      },
+      "reply_settings": "everyone",
+      "text": "Showed my Advanced GIS students Claude Code this week.\n\nWe built this map of code compliance violations in Fort Worth; heatmap giving way to points on zoom.\n\nUsed the ArcGIS SDK for JavaScript.\n\nTook 10 minutes.\n\nFaculty need to be teaching skills for 2026, not for 2016. https://t.co/zIDNOxJNkw"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2010438425111879680"
+        ]
+      },
+      "author_id": "676573",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10027232467",
+            "name": "Microsoft"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "10027604610",
+            "name": "Microsoft Windows"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Web Development",
+            "id": "898673391980261376",
+            "name": "Web development"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "10027604610",
+            "name": "Microsoft Windows"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Web Development",
+            "id": "898673391980261376",
+            "name": "Web development"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        }
+      ],
+      "conversation_id": "2010438500609663110",
+      "created_at": "2026-01-11T19:47:45.000Z",
+      "edit_controls": {
+        "editable_until": "2026-01-11T20:47:45.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2010438500609663110"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 12,
+            "normalized_text": "MRI",
+            "probability": 0.5136,
+            "start": 10,
+            "type": "Other"
+          },
+          {
+            "end": 32,
+            "normalized_text": "USB",
+            "probability": 0.309,
+            "start": 30,
+            "type": "Product"
+          },
+          {
+            "end": 125,
+            "normalized_text": "Claude",
+            "probability": 0.3617,
+            "start": 120,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/6bAR7N4Vt6",
+            "end": 239,
+            "expanded_url": "https://x.com/tobi/status/2010438500609663110/photo/1",
+            "media_key": "3_2010438425111879680",
+            "start": 216,
+            "url": "https://t.co/6bAR7N4Vt6"
+          }
+        ]
+      },
+      "id": "2010438500609663110",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 10778,
+        "impression_count": 7524557,
+        "like_count": 33390,
+        "quote_count": 645,
+        "reply_count": 1024,
+        "retweet_count": 1794
+      },
+      "reply_settings": "everyone",
+      "text": "My annual MRI scan gives me a USB stick with the data, but you need this commercial windows software to open it.  \n\nRan Claude on the stick and asked it to make me a html based viewer tool. This looks... way better. https://t.co/6bAR7N4Vt6"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2029261898575945728"
+        ]
+      },
+      "author_id": "1277585390254186496",
+      "conversation_id": "2029261904716415146",
+      "created_at": "2026-03-04T18:25:14.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-04T19:25:14.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2029261904716415146"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 9,
+            "normalized_text": "NotebookLM",
+            "probability": 0.8283,
+            "start": 0,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/EKpTAklH7U",
+            "end": 104,
+            "expanded_url": "https://x.com/cgtwts/status/2029261904716415146/photo/1",
+            "media_key": "3_2029261898575945728",
+            "start": 81,
+            "url": "https://t.co/EKpTAklH7U"
+          },
+          {
+            "display_url": "x.com/NotebookLM/sta\u2026",
+            "end": 128,
+            "expanded_url": "https://twitter.com/NotebookLM/status/2029240601334436080",
+            "start": 105,
+            "url": "https://t.co/z5DfLGBPoj"
+          }
+        ]
+      },
+      "id": "2029261904716415146",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1247,
+        "impression_count": 414892,
+        "like_count": 2514,
+        "quote_count": 2,
+        "reply_count": 32,
+        "retweet_count": 114
+      },
+      "referenced_tweets": [
+        {
+          "id": "2029240601334436080",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "NotebookLM just wiped out a whole bunch of video designers with a casual launch. https://t.co/EKpTAklH7U https://t.co/z5DfLGBPoj"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2796,
+        "media_key": "3_1905325159428284416",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GnETIz1WYAAIbbs.jpg",
+        "width": 1290
+      },
+      {
+        "height": 896,
+        "media_key": "3_1991522554713096192",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G6NPNkPaQAA1a41.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2336,
+        "media_key": "3_1937199156860452864",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GuJQXpPagAA2ALA.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2336,
+        "media_key": "3_1937199161604210693",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GuJQX66agAUaAeF.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2336,
+        "media_key": "3_1937199184324792321",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GuJQZPjbEAEXgug.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2336,
+        "media_key": "3_1937199222031622144",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GuJQbcBboAAhj7I.jpg",
+        "width": 1080
+      },
+      {
+        "duration_ms": 11700,
+        "height": 1080,
+        "media_key": "13_1941896792590667776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1941896792590667776/img/ZI2Wzoo1u0p-ZdIy.jpg",
+        "public_metrics": {
+          "view_count": 456358
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/1600x1080/BvGQfClJwm5VRMpO.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/1066x720/2OjO8keE1-QDCk9a.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/400x270/3vRArXAY4JcJ70hb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1941896792590667776/pl/d9mi64hyV1xpFdc_.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/532x360/5VtA71HX__YaCaCf.mp4"
+          }
+        ],
+        "width": 1600
+      },
+      {
+        "height": 960,
+        "media_key": "3_1992335942191923200",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G6Yy-8uXwAAMVGo.jpg",
+        "width": 1280
+      },
+      {
+        "height": 896,
+        "media_key": "3_1992335967970082816",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G6YzAcwXQAAtgQt.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1118,
+        "media_key": "3_1994457379589820416",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G628a24bkAARhfM.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1118,
+        "media_key": "3_1994457379581341696",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G628a22aMAAtArP.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1118,
+        "media_key": "3_1994457379568848901",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G628a2zbkAU0Pdi.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1118,
+        "media_key": "3_1994457379577221120",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G628a21bUAAT98s.jpg",
+        "width": 2048
+      },
+      {
+        "duration_ms": 42048,
+        "height": 1080,
+        "media_key": "13_1995420500231868417",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1995420500231868417/img/6PiOULvI5Mt0Xdsd.jpg",
+        "public_metrics": {
+          "view_count": 277305
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/640x360/A8V_inFRQMG7G1_P.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/1920x1080/uZ_quwkfj7zztTw6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/1280x720/Hcz5sfkvMV4807yY.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1995420500231868417/vid/avc1/480x270/X9ZskzJE7K5kuINL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1995420500231868417/pl/1HI7pAhPjr4bZois.m3u8?v=cfc"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 31068,
+        "height": 1080,
+        "media_key": "7_1905996991718391808",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1905996991718391808/pu/img/avRoeTwPMLXJIyYO.jpg",
+        "public_metrics": {
+          "view_count": 620857
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/pl/88lFb-fbqmZzQAEz.m3u8?tag=14&v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/640x360/wA3tSyD2U4zCDYAR.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/1280x720/Oup3HTLnx8XmnTAS.mp4?tag=14"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/480x270/p4axMwr04dgM0Y6D.mp4?tag=14"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1905996991718391808/pu/vid/avc1/1920x1080/BQJDJ6Xp847CTB6O.mp4?tag=14"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 23470,
+        "height": 720,
+        "media_key": "13_1921210371391844355",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1921210371391844355/img/oUbAbX3sjgMI-ZN0.jpg",
+        "public_metrics": {
+          "view_count": 47498
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1921210371391844355/vid/avc1/480x270/zV1UscGCtwbrKmF9.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1921210371391844355/vid/avc1/640x360/mv7WgalCYKCA8FRb.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1921210371391844355/vid/avc1/1280x720/_DkUTigD9DxbfEsy.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1921210371391844355/pl/1Pzps9Vo23VFwiYL.m3u8?tag=14&v=c33"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 22033,
+        "height": 1080,
+        "media_key": "7_1990814547532288000",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1990814547532288000/pu/img/aprwl-W-q3H-Ra77.jpg",
+        "public_metrics": {
+          "view_count": 217768
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1990814547532288000/pu/vid/avc1/422x360/u77SVDs6-UFDimqn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1990814547532288000/pu/vid/avc1/844x720/DBuSbWt9EoXXE530.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1990814547532288000/pu/vid/avc1/1268x1080/XAKmITHNoi9BcreM.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1990814547532288000/pu/vid/avc1/316x270/htkKNL3JP1kQBpGo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1990814547532288000/pu/pl/Mj4wYM8GwE-TGNz1.m3u8"
+          }
+        ],
+        "width": 1268
+      },
+      {
+        "duration_ms": 17414,
+        "height": 1076,
+        "media_key": "13_2002820093521121280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2002820093521121280/img/7VWkSaDXsEy-OgZk.jpg",
+        "public_metrics": {
+          "view_count": 79283
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/388x360/si2exhyOUbD4pppX.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/1160x1076/tgRgh50sIA-KXfZn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/776x720/jliHRemzHtEgkAiX.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2002820093521121280/vid/avc1/290x270/XlWIfgynSUrEiLbu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2002820093521121280/pl/j-dUxW1dXg-jzqnQ.m3u8?v=cfc"
+          }
+        ],
+        "width": 1160
+      },
+      {
+        "duration_ms": 8033,
+        "height": 1080,
+        "media_key": "13_2007987628004827136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2007987628004827136/img/HZOOfcb9bI6Iav9Z.jpg",
+        "public_metrics": {
+          "view_count": 21079
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2007987628004827136/vid/avc1/480x270/IaQZgUD2OA1wzptG.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2007987628004827136/vid/avc1/640x360/ywGTSsiVs11cv7kb.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2007987628004827136/vid/avc1/1280x720/UKkrRpotrmXBFMIM.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2007987628004827136/pl/FtC1T4V4nqMxxRgT.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 20650,
+        "height": 704,
+        "media_key": "13_2017824545135091712",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2017824545135091712/img/ePFUOojwwny1kejQ.jpg",
+        "public_metrics": {
+          "view_count": 115164
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2017824545135091712/vid/avc1/490x270/3LGth4n_bEm3zp2W.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2017824545135091712/vid/avc1/654x360/nIhb_g-xSejEDs-p.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2017824545135091712/vid/avc1/1280x704/Av2ecg4k9P_z-I6k.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2017824545135091712/pl/9B5_E0ZNMKAFPtl6.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 34600,
+        "height": 720,
+        "media_key": "13_2018196926479405056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2018196926479405056/img/CmF2aw2RgNjooppG.jpg",
+        "public_metrics": {
+          "view_count": 16251
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2018196926479405056/vid/avc1/480x270/3gJLwz0JSp0WbFD6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2018196926479405056/vid/avc1/640x360/n-3I13KbCYjVAeIy.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2018196926479405056/vid/avc1/1280x720/aI6wvhTwEAAOFLm1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2018196926479405056/pl/NFepLXBJaRLmSO5B.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 35166,
+        "height": 704,
+        "media_key": "13_1952844501950836736",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1952844501950836736/img/a_XCwFlzBPqeAzzk.jpg",
+        "public_metrics": {
+          "view_count": 17114
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1952844501950836736/vid/avc1/490x270/FOtPb1ePaSLsoYSE.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1952844501950836736/vid/avc1/654x360/7srNyM9zF1cFZTJR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1952844501950836736/vid/avc1/1280x704/_4ZNNRWo_W-OGq61.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1952844501950836736/pl/gdTndcxcLaJxmilU.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 122200,
+        "height": 1080,
+        "media_key": "13_2022634286243835905",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2022634286243835905/img/_ScI0KjHVSyl9WOg.jpg",
+        "public_metrics": {
+          "view_count": 34291
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2022634286243835905/pl/sd59A68pDwLwnLZJ.m3u8?v=3b0"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/480x270/I0AT72SxdcBiNFWz.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/640x360/2YEhizq2D4-Qptiz.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/1920x1080/vqGv0iXsr94rNM6a.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2022634286243835905/vid/avc1/1280x720/Ue8qNDaDb0uamyB1.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "height": 937,
+        "media_key": "3_2032826121457381385",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDYMlkuaMAkl_eG.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1193,
+        "media_key": "3_2032826121301958656",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDYMlkJWoAASu6I.jpg",
+        "width": 1179
+      },
+      {
+        "height": 831,
+        "media_key": "3_2032826121428008961",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDYMlknaAAE6E7_.jpg",
+        "width": 1179
+      },
+      {
+        "height": 823,
+        "media_key": "3_2032826121285140480",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDYMlkFWAAA-HyI.jpg",
+        "width": 1179
+      },
+      {
+        "duration_ms": 162162,
+        "height": 720,
+        "media_key": "13_2032863531385892869",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2032863531385892869/img/rh2RvJJ06Slp-ZR-.jpg",
+        "public_metrics": {
+          "view_count": 308692
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2032863531385892869/vid/avc1/480x270/emAxNsQigzyHqRUh.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2032863531385892869/vid/avc1/640x360/8eImUQSn1IivKf9x.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2032863531385892869/vid/avc1/1280x720/UNkVdW13gJSP3Iud.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2032863531385892869/pl/JpUYohrHKNf7vOJk.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 1310,
+        "media_key": "3_2031855899447623680",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HDKaLOFbgAA_J_B.jpg",
+        "width": 2200
+      },
+      {
+        "height": 854,
+        "media_key": "3_2009002327114698759",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G-Fo-Oya0AcH9Bk.jpg",
+        "width": 1012
+      },
+      {
+        "height": 730,
+        "media_key": "3_2009002407502712832",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G-FpC6QakAAIL_c.jpg",
+        "width": 1014
+      },
+      {
+        "duration_ms": 58850,
+        "height": 1322,
+        "media_key": "13_2019789478764720128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2019789478764720128/img/OoExVnZACXTw1yns.jpg",
+        "public_metrics": {
+          "view_count": 84631
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2019789478764720128/vid/avc1/520x270/fbXSqe9_VwD6tShd.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2019789478764720128/vid/avc1/692x360/yKkGZ5YjQaRbtcxU.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2019789478764720128/vid/avc1/1386x720/ZD2_ettONXfiAlx9.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2019789478764720128/pl/MYgJwlCkHvOUcwNT.m3u8?tag=14"
+          }
+        ],
+        "width": 2548
+      },
+      {
+        "height": 2108,
+        "media_key": "3_2010438425111879680",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G-aDGIuW4AAwALq.jpg",
+        "width": 2636
+      },
+      {
+        "height": 645,
+        "media_key": "3_2029261898575945728",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HCli8fzaoAAwd2s.jpg",
+        "width": 968
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1912675957367885824"
+          ]
+        },
+        "author_id": "1703957937364824064",
+        "conversation_id": "1912671688874926575",
+        "created_at": "2025-04-17T01:14:41.000Z",
+        "edit_controls": {
+          "editable_until": "2025-04-17T02:14:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1912676051857056208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "278624951",
+              "start": 0,
+              "username": "GrantSlatton"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0dprAZBlsZ",
+              "end": 92,
+              "expanded_url": "https://x.com/arithmoquine/status/1912676051857056208/photo/1",
+              "media_key": "3_1912675957367885824",
+              "start": 69,
+              "url": "https://t.co/0dprAZBlsZ"
+            }
+          ]
+        },
+        "id": "1912676051857056208",
+        "in_reply_to_user_id": "1703957937364824064",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 98,
+          "impression_count": 434373,
+          "like_count": 377,
+          "quote_count": 21,
+          "reply_count": 18,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "1912675659765239914",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GrantSlatton dude it's legit. i just took a screenshot of your post https://t.co/0dprAZBlsZ"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1994277456115806208"
+          ]
+        },
+        "author_id": "30736937",
+        "conversation_id": "1994277461912375330",
+        "created_at": "2025-11-28T05:29:33.000Z",
+        "edit_controls": {
+          "editable_until": "2025-11-28T06:29:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1994277461912375330"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "end": 60,
+              "normalized_text": "Anduril Fury",
+              "probability": 0.6051,
+              "start": 49,
+              "type": "Person"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YRG3kH2AY3",
+              "end": 92,
+              "expanded_url": "https://x.com/johncoogan/status/1994277461912375330/photo/1",
+              "media_key": "3_1994277456115806208",
+              "start": 69,
+              "url": "https://t.co/YRG3kH2AY3"
+            }
+          ]
+        },
+        "id": "1994277461912375330",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 457,
+          "impression_count": 710761,
+          "like_count": 1159,
+          "quote_count": 22,
+          "reply_count": 70,
+          "retweet_count": 64
+        },
+        "reply_settings": "everyone",
+        "text": "Prompt: Make an \u201cincredible cross section\u201d of an Anduril Fury drone. https://t.co/YRG3kH2AY3"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2001735604649017344"
+          ]
+        },
+        "author_id": "86626845",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "description": "Science News",
+              "id": "1003939054914715648",
+              "name": "Science news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science News",
+              "id": "1003939054914715648",
+              "name": "Science news"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1451358585376575499",
+              "name": "NZ roadmap"
+            }
+          }
+        ],
+        "conversation_id": "2001739078920998992",
+        "created_at": "2025-12-18T19:39:21.000Z",
+        "edit_controls": {
+          "editable_until": "2025-12-18T20:39:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2001739078920998992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 129,
+              "id": "32372834",
+              "start": 113,
+              "username": "ScienceMagazine"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Scientists have long debated the origins of exceptional human achievements. This literature review summarizes recent evidence from multiple domains on the acquisition of world-class performance. We review published papers and synthesize developmental ...",
+              "display_url": "science.org/doi/10.1126/sc\u2026",
+              "end": 154,
+              "expanded_url": "https://www.science.org/doi/10.1126/science.adt7790",
+              "images": [
+                {
+                  "height": 550,
+                  "url": "https://pbs.twimg.com/news_img/2033103455980761090/pxSluaKP?format=jpg&name=orig",
+                  "width": 715
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2033103455980761090/pxSluaKP?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 131,
+              "status": 200,
+              "title": "Recent discoveries on the acquisition of the highest levels of human performance",
+              "unwound_url": "https://www.science.org/doi/10.1126/science.adt7790",
+              "url": "https://t.co/e9EFbJyXQ5"
+            },
+            {
+              "display_url": "pic.x.com/Lg3aEYcKFu",
+              "end": 178,
+              "expanded_url": "https://x.com/EricTopol/status/2001739078920998992/photo/1",
+              "media_key": "3_2001735604649017344",
+              "start": 155,
+              "url": "https://t.co/Lg3aEYcKFu"
+            }
+          ]
+        },
+        "id": "2001739078920998992",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2579,
+          "impression_count": 846145,
+          "like_count": 2962,
+          "quote_count": 87,
+          "reply_count": 53,
+          "retweet_count": 541
+        },
+        "reply_settings": "everyone",
+        "text": "What does it take to achieve the highest level of human performance? Across athletics, science, chess, and music\n@ScienceMagazine \nhttps://t.co/e9EFbJyXQ5 https://t.co/Lg3aEYcKFu"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2017388672329613312"
+          ]
+        },
+        "author_id": "1552580106257928192",
+        "conversation_id": "2017388851564843155",
+        "created_at": "2026-01-31T00:05:58.000Z",
+        "edit_controls": {
+          "editable_until": "2026-01-31T01:05:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2017388851564843155"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VPMQpXzZfG",
+              "end": 52,
+              "expanded_url": "https://x.com/fofrAI/status/2017388851564843155/video/1",
+              "media_key": "13_2017388672329613312",
+              "start": 29,
+              "url": "https://t.co/VPMQpXzZfG"
+            },
+            {
+              "display_url": "x.com/richa_lq/statu\u2026",
+              "end": 76,
+              "expanded_url": "https://twitter.com/richa_lq/status/2017387575636595050",
+              "start": 53,
+              "url": "https://t.co/Qs7qdlcaTF"
+            }
+          ]
+        },
+        "id": "2017388851564843155",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 178,
+          "impression_count": 150428,
+          "like_count": 1177,
+          "quote_count": 12,
+          "reply_count": 24,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2017387575636595050",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "This one was hard to control https://t.co/VPMQpXzZfG https://t.co/Qs7qdlcaTF"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2032696932771180544",
+            "3_2032696939087536128",
+            "3_2032696942816276480",
+            "3_2032696946725629956"
+          ]
+        },
+        "author_id": "2228640597",
+        "conversation_id": "2032696950630252586",
+        "created_at": "2026-03-14T05:54:53.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-14T06:54:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2032696950630252586"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "theaustralian.com.au/business/techn\u2026",
+              "end": 37,
+              "expanded_url": "https://www.theaustralian.com.au/business/technology/tech-boss-uses-ai-and-chatgpt-to-create-cancer-vaccine-for-his-dying-dog/news-story/292a21bcbe93efa17810bfcfcdfadbf7",
+              "start": 14,
+              "status": 403,
+              "unwound_url": "https://www.theaustralian.com.au/business/technology/tech-boss-uses-ai-and-chatgpt-to-create-cancer-vaccine-for-his-dying-dog/news-story/292a21bcbe93efa17810bfcfcdfadbf7",
+              "url": "https://t.co/fA4oTX8fB9"
+            },
+            {
+              "display_url": "pic.x.com/A4LtSnMnYJ",
+              "end": 61,
+              "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+              "media_key": "3_2032696932771180544",
+              "start": 38,
+              "url": "https://t.co/A4LtSnMnYJ"
+            },
+            {
+              "display_url": "pic.x.com/A4LtSnMnYJ",
+              "end": 61,
+              "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+              "media_key": "3_2032696939087536128",
+              "start": 38,
+              "url": "https://t.co/A4LtSnMnYJ"
+            },
+            {
+              "display_url": "pic.x.com/A4LtSnMnYJ",
+              "end": 61,
+              "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+              "media_key": "3_2032696942816276480",
+              "start": 38,
+              "url": "https://t.co/A4LtSnMnYJ"
+            },
+            {
+              "display_url": "pic.x.com/A4LtSnMnYJ",
+              "end": 61,
+              "expanded_url": "https://x.com/sebkrier/status/2032696950630252586/photo/1",
+              "media_key": "3_2032696946725629956",
+              "start": 38,
+              "url": "https://t.co/A4LtSnMnYJ"
+            }
+          ]
+        },
+        "id": "2032696950630252586",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6381,
+          "impression_count": 13005642,
+          "like_count": 12850,
+          "quote_count": 731,
+          "reply_count": 225,
+          "retweet_count": 1763
+        },
+        "reply_settings": "everyone",
+        "text": "This is wild. https://t.co/fA4oTX8fB9 https://t.co/A4LtSnMnYJ"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2032956225038725120"
+          ]
+        },
+        "author_id": "1694417458931658753",
+        "conversation_id": "2032956287168675945",
+        "created_at": "2026-03-14T23:05:24.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-15T00:05:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2032956287168675945"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "end": 127,
+              "normalized_text": "Qwen",
+              "probability": 0.7424,
+              "start": 124,
+              "type": "Other"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7GHIQ7n6l3",
+              "end": 301,
+              "expanded_url": "https://x.com/AustinA_Way/status/2032956287168675945/video/1",
+              "media_key": "13_2032956225038725120",
+              "start": 278,
+              "url": "https://t.co/7GHIQ7n6l3"
+            }
+          ]
+        },
+        "id": "2032956287168675945",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 1024,
+                "id": "1910206604928286720",
+                "start": 1016,
+                "username": "clawcon"
+              },
+              {
+                "end": 1033,
+                "id": "784304",
+                "start": 1028,
+                "username": "sxsw"
+              }
+            ]
+          },
+          "text": "I've been teaching 100,000 fake students for 2 weeks.\n\nand used them to build the best AP prep system in the world.\n\nI took Qwen 3 8B models and gave them simulated human memory.\n\nNow every night thousands of simulated students start with zero knowledge of the social sciences. Their only training is our adaptive curriculum. They work through it, then take a full AP (advanced placement) practice exam.\n\nThe first batch averaged a 3 on their exam. (~45th percentile) \n\nThen the agents looked at where they failed, and improved the algorithm. Again, and again, and again.\n\nTwo weeks later, the average is 4.43 (~80th percentile)\n\nThis is such an insane number because the curriculum they worked through is ONLY basic knowledge and comprehension. \n\nThey were never taught how to build an argument, contextualize evidence, or even shown the exam rubric.\n...And yet they're averaging 80th percentile on an exam that requires all of it.\n\nBasically built a machine learning feedback loop for edtech.\n\nSpoke about this at @clawcon  & @sxsw  last week. This is just the beginning."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1552,
+          "impression_count": 274330,
+          "like_count": 1323,
+          "quote_count": 29,
+          "reply_count": 58,
+          "retweet_count": 111
+        },
+        "reply_settings": "everyone",
+        "text": "I've been teaching 100,000 fake students for 2 weeks.\n\nand used them to build the best AP prep system in the world.\n\nI took Qwen 3 8B models and gave them simulated human memory.\n\nNow every night thousands of simulated students start with zero knowledge of the social sciences. https://t.co/7GHIQ7n6l3"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2029240549643804672"
+          ]
+        },
+        "author_id": "1846671939437252609",
+        "conversation_id": "2029240601334436080",
+        "created_at": "2026-03-04T17:00:35.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-04T18:00:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2029240601334436080"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "end": 81,
+              "normalized_text": "NotebookLM Studio",
+              "probability": 0.8592,
+              "start": 65,
+              "type": "Other"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eHR1YqpxRN",
+              "end": 304,
+              "expanded_url": "https://x.com/NotebookLM/status/2029240601334436080/video/1",
+              "media_key": "13_2029240549643804672",
+              "start": 281,
+              "url": "https://t.co/eHR1YqpxRN"
+            }
+          ]
+        },
+        "id": "2029240601334436080",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9703,
+          "impression_count": 3480984,
+          "like_count": 15019,
+          "quote_count": 610,
+          "reply_count": 498,
+          "retweet_count": 1711
+        },
+        "reply_settings": "everyone",
+        "text": "Introducing Cinematic Video Overviews, the next evolution of the NotebookLM Studio. Unlike standard templates, these are powered by a novel combination of our most advanced models to create bespoke, immersive videos from your sources. \n\nRolling out now for Ultra users in English! https://t.co/eHR1YqpxRN"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2009-06-24T15:41:08.000Z",
+        "description": "https://t.co/xtPXkQL3aC \u22c5 https://t.co/JcBILXzQnp \u22c5 https://t.co/enDskNftvG \u22c5 https://t.co/Iw4TIuqTtK \u22c5 https://t.co/4YoOCTlCDz \u22c5 https://t.co/8qPMrCs6BM \u22c5 https://t.co/TgJjahJRbR \u22c5https://t.co/8nztYWTcsC \u22c5 https://t.co/rbFIE4fTwf \u22c5 https://t.co/V55LRtPFTK \u22c5 https://t.co/gidyKG3hgS \u22c5 https://t.co/KUanHVy8GM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tinkerer.club",
+                "end": 23,
+                "expanded_url": "http://tinkerer.club",
+                "start": 0,
+                "url": "https://t.co/xtPXkQL3aC"
+              },
+              {
+                "display_url": "benji.so",
+                "end": 49,
+                "expanded_url": "http://benji.so",
+                "start": 26,
+                "url": "https://t.co/JcBILXzQnp"
+              },
+              {
+                "display_url": "sizzy.co",
+                "end": 75,
+                "expanded_url": "http://sizzy.co",
+                "start": 52,
+                "url": "https://t.co/enDskNftvG"
+              },
+              {
+                "display_url": "zerotoshipped.com",
+                "end": 101,
+                "expanded_url": "http://zerotoshipped.com",
+                "start": 78,
+                "url": "https://t.co/Iw4TIuqTtK"
+              },
+              {
+                "display_url": "glink.so",
+                "end": 127,
+                "expanded_url": "http://glink.so",
+                "start": 104,
+                "url": "https://t.co/4YoOCTlCDz"
+              },
+              {
+                "display_url": "joinrepo.com",
+                "end": 153,
+                "expanded_url": "http://joinrepo.com",
+                "start": 130,
+                "url": "https://t.co/8qPMrCs6BM"
+              },
+              {
+                "display_url": "dmx.to",
+                "end": 179,
+                "expanded_url": "http://dmx.to",
+                "start": 156,
+                "url": "https://t.co/TgJjahJRbR"
+              },
+              {
+                "display_url": "sotto.to",
+                "end": 204,
+                "expanded_url": "http://sotto.to",
+                "start": 181,
+                "url": "https://t.co/8nztYWTcsC"
+              },
+              {
+                "display_url": "justwrite.ink",
+                "end": 230,
+                "expanded_url": "http://justwrite.ink",
+                "start": 207,
+                "url": "https://t.co/rbFIE4fTwf"
+              },
+              {
+                "display_url": "spellbook.to",
+                "end": 256,
+                "expanded_url": "http://spellbook.to",
+                "start": 233,
+                "url": "https://t.co/V55LRtPFTK"
+              },
+              {
+                "display_url": "tubely.cc",
+                "end": 282,
+                "expanded_url": "http://tubely.cc",
+                "start": 259,
+                "url": "https://t.co/gidyKG3hgS"
+              },
+              {
+                "display_url": "slopcraft.ai",
+                "end": 308,
+                "expanded_url": "http://slopcraft.ai",
+                "start": 285,
+                "url": "https://t.co/KUanHVy8GM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kitze.io",
+                "end": 23,
+                "expanded_url": "http://kitze.io",
+                "start": 0,
+                "url": "https://t.co/Hw38uRgyZu"
+              }
+            ]
+          }
+        },
+        "id": "50339173",
+        "location": "shipyard \ud83d\udea2",
+        "name": "kitze \ud83d\udee0\ufe0f tinkerer.club",
+        "pinned_tweet_id": "2035099641952575963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012440537760923649/DCZrPq_f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97761,
+          "following_count": 871,
+          "like_count": 88595,
+          "listed_count": 1291,
+          "media_count": 12550,
+          "tweet_count": 65014
+        },
+        "url": "https://t.co/Hw38uRgyZu",
+        "username": "thekitze",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-03-12T05:51:53.000Z",
+        "description": "CEO,  Google and Alphabet",
+        "id": "14130366",
+        "name": "Sundar Pichai",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1710036756731510784/FyfFgM-B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6066086,
+          "following_count": 190,
+          "like_count": 1150,
+          "listed_count": 11416,
+          "media_count": 348,
+          "tweet_count": 2652
+        },
+        "username": "sundarpichai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-09-19T02:23:40.000Z",
+        "description": "mendicants, all is burning",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "outsidetext.substack.com",
+                "end": 23,
+                "expanded_url": "http://outsidetext.substack.com",
+                "start": 0,
+                "url": "https://t.co/rciha06nzP"
+              }
+            ]
+          }
+        },
+        "id": "1703957937364824064",
+        "location": "station to station",
+        "name": "henry",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948781392428478474/SnSngXu__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22373,
+          "following_count": 1163,
+          "like_count": 86302,
+          "listed_count": 199,
+          "media_count": 2017,
+          "tweet_count": 16527
+        },
+        "url": "https://t.co/rciha06nzP",
+        "username": "arithmoquine",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2014-06-25T22:38:54.000Z",
+        "description": "Compiling in real-time, the race towards AGI.\n\nThe Largest Show on X for AI.\n\n\ud83d\uddde\ufe0f Get my daily AI analysis newsletter to your email  \ud83d\udc49 https://t.co/6LBxO8215l",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "rohan-paul.com",
+                "end": 157,
+                "expanded_url": "https://www.rohan-paul.com",
+                "start": 134,
+                "url": "https://t.co/6LBxO8215l"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rohan-paul.com",
+                "end": 23,
+                "expanded_url": "http://www.rohan-paul.com",
+                "start": 0,
+                "url": "https://t.co/2NKnK0wIil"
+              }
+            ]
+          }
+        },
+        "id": "2588345408",
+        "location": "Ex Inv Banking (Deutsche)",
+        "name": "Rohan Paul",
+        "pinned_tweet_id": "1965551636082032917",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142263,
+          "following_count": 7469,
+          "like_count": 63159,
+          "listed_count": 2449,
+          "media_count": 28365,
+          "tweet_count": 69928
+        },
+        "url": "https://t.co/2NKnK0wIil",
+        "username": "rohanpaul_ai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2021-10-12T23:46:44.000Z",
+        "description": "Doing Weird Stuff | Building Ai Workflows w. @Weavy_ai | Ai Keynote Speaker | \ud83c\udf99\ufe0f Co-host of the Midjourney @FastHours podcast | YOUTUBE \ud83d\udc47",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 45,
+                "username": "Weavy_ai"
+              },
+              {
+                "end": 117,
+                "start": 107,
+                "username": "FastHours"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@MidjourneyFas\u2026",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@MidjourneyFastHours",
+                "start": 0,
+                "url": "https://t.co/rruJuEHVr2"
+              }
+            ]
+          }
+        },
+        "id": "1448072633841553411",
+        "location": "Brooklyn, NY",
+        "name": "Rory Flynn",
+        "pinned_tweet_id": "1889119107015979015",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1738602364263682048/nVXzG8nQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28165,
+          "following_count": 688,
+          "like_count": 5031,
+          "listed_count": 482,
+          "media_count": 1367,
+          "tweet_count": 3996
+        },
+        "url": "https://t.co/rruJuEHVr2",
+        "username": "Ror_Fly",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-07-25T22:59:42.000Z",
+        "description": "Markdown engineer. Creator of @tailwindcss. Listener of Slayer. Austin 3:16.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 30,
+                "username": "tailwindcss"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tailwindcss.com",
+                "end": 23,
+                "expanded_url": "https://tailwindcss.com",
+                "start": 0,
+                "url": "https://t.co/Sb9XawrHZ8"
+              }
+            ]
+          }
+        },
+        "id": "716933677",
+        "name": "Adam Wathan",
+        "pinned_tweet_id": "1941162664652411106",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1677042510839857154/Kq4tpySA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 285959,
+          "following_count": 819,
+          "like_count": 13714,
+          "listed_count": 2757,
+          "media_count": 5042,
+          "tweet_count": 42401
+        },
+        "url": "https://t.co/Sb9XawrHZ8",
+        "username": "adamwathan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-05-21T15:26:16.000Z",
+        "description": "\ud83e\udd16 \ud83d\ude97 \ud83e\udd16 \ud83d\ude95",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sponsor.wholemars.com",
+                "end": 23,
+                "expanded_url": "http://sponsor.wholemars.com",
+                "start": 0,
+                "url": "https://t.co/QmsKvMsFxC"
+              }
+            ]
+          }
+        },
+        "id": "1263491240336769026",
+        "location": "San Francisco + Los Angeles",
+        "name": "Whole Mars Catalog",
+        "pinned_tweet_id": "2035892552759738558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1593688242771017728/1Ocz0cvu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 836326,
+          "following_count": 29393,
+          "like_count": 736967,
+          "listed_count": 3766,
+          "media_count": 35342,
+          "tweet_count": 379041
+        },
+        "url": "https://t.co/QmsKvMsFxC",
+        "username": "wholemars",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-04-12T22:25:56.000Z",
+        "description": "Host @TBPN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 5,
+                "username": "TBPN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tbpn.com",
+                "end": 23,
+                "expanded_url": "https://tbpn.com/",
+                "start": 0,
+                "url": "https://t.co/5YZ2U6P613"
+              }
+            ]
+          }
+        },
+        "id": "30736937",
+        "location": "Pasadena, CA",
+        "name": "John Coogan",
+        "pinned_tweet_id": "1977403654320914561",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1969828026042257409/1W3Ddyfu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70072,
+          "following_count": 2755,
+          "like_count": 42193,
+          "listed_count": 850,
+          "media_count": 2231,
+          "tweet_count": 13218
+        },
+        "url": "https://t.co/5YZ2U6P613",
+        "username": "johncoogan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-05-01T18:05:55.000Z",
+        "description": "3DGS, AI, web, good UX. Day job doing innovation in ad land, working on https://t.co/slQ8mZ9Rvj, https://t.co/SHm2JeuMFl, Node Banana, easypeasyease\nLnkdn: https://t.co/K7yxmCakMe",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "reflct.app",
+                "end": 95,
+                "expanded_url": "http://reflct.app",
+                "start": 72,
+                "url": "https://t.co/slQ8mZ9Rvj"
+              },
+              {
+                "display_url": "flipperstudio.com",
+                "end": 120,
+                "expanded_url": "http://flipperstudio.com",
+                "start": 97,
+                "url": "https://t.co/SHm2JeuMFl"
+              },
+              {
+                "display_url": "bit.ly/4s1sYkj",
+                "end": 179,
+                "expanded_url": "http://bit.ly/4s1sYkj",
+                "start": 156,
+                "url": "https://t.co/K7yxmCakMe"
+              }
+            ]
+          }
+        },
+        "id": "1785732339626356736",
+        "location": "Auckland, NZ",
+        "name": "willie",
+        "pinned_tweet_id": "1997819640874205685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1873296328027262976/6wO0LP7D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6111,
+          "following_count": 208,
+          "like_count": 905,
+          "listed_count": 81,
+          "media_count": 116,
+          "tweet_count": 911
+        },
+        "username": "ReflctWillie",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-09-07T21:39:09.000Z",
+        "description": "Three.js dev shipping frictionless AAA experiences\nCommunity feedback drives the roadmap \u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\nDrop demo \u2192 get your feedback \u2192 ship upgrades fast \ud83d\ude80",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "renderfiction.com",
+                "end": 23,
+                "expanded_url": "https://www.renderfiction.com/",
+                "start": 0,
+                "url": "https://t.co/wL0fCGkrlt"
+              }
+            ]
+          }
+        },
+        "id": "1699900097084207105",
+        "location": "North Carolina, USA",
+        "name": "renderfiction",
+        "pinned_tweet_id": "2030043673648357397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1791121998610857984/bGDxmpxU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2176,
+          "following_count": 194,
+          "like_count": 5114,
+          "listed_count": 53,
+          "media_count": 771,
+          "tweet_count": 3169
+        },
+        "url": "https://t.co/wL0fCGkrlt",
+        "username": "renderfiction",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-06-23T07:42:25.000Z",
+        "description": "Senior AI Product Manager @google | Open Source Awesome LLM Apps Repo (#1 GitHub with 103k+ stars) | Author of books on GPT-3 & Neural Search | My views",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 26,
+                "username": "google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "theunwindai.com",
+                "end": 23,
+                "expanded_url": "https://www.theunwindai.com",
+                "start": 0,
+                "url": "https://t.co/zHhtqDg7Xw"
+              }
+            ]
+          }
+        },
+        "id": "1275333333724000257",
+        "location": "AI Agents & RAG Tutorials \u2192",
+        "name": "Shubham Saboo",
+        "pinned_tweet_id": "2022014147450614038",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011150989668270080/wQ4NP39W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111987,
+          "following_count": 421,
+          "like_count": 56387,
+          "listed_count": 2263,
+          "media_count": 3443,
+          "tweet_count": 19402
+        },
+        "url": "https://t.co/zHhtqDg7Xw",
+        "username": "Saboo_Shubham_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2013-12-16T14:18:24.000Z",
+        "description": "\ud83e\udebc AGI policy dev lead @GoogleDeepMind | rekkid junkie, dimensional glider, deep ArXiv dweller, interstellar fugitive, uncertain   \ud83d\udef8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 22,
+                "username": "GoogleDeepMind"
+              }
+            ]
+          }
+        },
+        "id": "2228640597",
+        "name": "S\u00e9b Krier",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21271,
+          "following_count": 7504,
+          "like_count": 107100,
+          "listed_count": 402,
+          "media_count": 3394,
+          "tweet_count": 33379
+        },
+        "username": "sebkrier",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-05-10T22:33:52.000Z",
+        "description": "Professor @Wharton studying AI, innovation & startups. Democratizing education using tech\nBook: https://t.co/CSmipbJ2jV\nSubstack: https://t.co/UIBhxu4bgq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 10,
+                "username": "Wharton"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "a.co/d/4VguzZz",
+                "end": 119,
+                "expanded_url": "https://a.co/d/4VguzZz",
+                "start": 96,
+                "url": "https://t.co/CSmipbJ2jV"
+              },
+              {
+                "display_url": "oneusefulthing.org",
+                "end": 153,
+                "expanded_url": "https://www.oneusefulthing.org/",
+                "start": 130,
+                "url": "https://t.co/UIBhxu4bgq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mgmt.wharton.upenn.edu/profile/emolli\u2026",
+                "end": 23,
+                "expanded_url": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+                "start": 0,
+                "url": "https://t.co/uItckI9ujc"
+              }
+            ]
+          }
+        },
+        "id": "39125788",
+        "location": "Philadelphia, PA",
+        "name": "Ethan Mollick",
+        "pinned_tweet_id": "1980069106855584157",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 339564,
+          "following_count": 585,
+          "like_count": 7103,
+          "listed_count": 7963,
+          "media_count": 14102,
+          "tweet_count": 34864
+        },
+        "url": "https://t.co/uItckI9ujc",
+        "username": "emollick",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-11-01T00:02:55.000Z",
+        "description": "physician-scientist, author of SUPER AGERS https://t.co/ZEdooyyJpP\nand Ground Truths: https://t.co/YhatcBT0hA",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tinyurl.com/3w76us9a",
+                "end": 66,
+                "expanded_url": "https://tinyurl.com/3w76us9a",
+                "start": 43,
+                "url": "https://t.co/ZEdooyyJpP"
+              },
+              {
+                "display_url": "erictopol.substack.com",
+                "end": 109,
+                "expanded_url": "http://erictopol.substack.com",
+                "start": 86,
+                "url": "https://t.co/YhatcBT0hA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "scripps.edu/translational",
+                "end": 23,
+                "expanded_url": "http://www.scripps.edu/translational",
+                "start": 0,
+                "url": "https://t.co/Z53npaOqS2"
+              }
+            ]
+          }
+        },
+        "id": "86626845",
+        "location": "La Jolla, CA",
+        "name": "Eric Topol",
+        "pinned_tweet_id": "1927470895343296519",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1589325138960318464/2OwvQAWC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 728704,
+          "following_count": 654,
+          "like_count": 44083,
+          "listed_count": 11928,
+          "media_count": 32449,
+          "tweet_count": 52669
+        },
+        "url": "https://t.co/Z53npaOqS2",
+        "username": "EricTopol",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2025-06-19T17:04:11.000Z",
+        "description": "Building AI systems that print winning videos. Founder of Calico AI. \nMy YouTube: https://t.co/NcllB7i8r3",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@davidroberts-\u2026",
+                "end": 105,
+                "expanded_url": "http://youtube.com/@davidroberts-ai",
+                "start": 82,
+                "url": "https://t.co/NcllB7i8r3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "heycalico.ai",
+                "end": 23,
+                "expanded_url": "http://heycalico.ai",
+                "start": 0,
+                "url": "https://t.co/cu5JWiQi19"
+              }
+            ]
+          }
+        },
+        "id": "1935745376969195520",
+        "location": "Create your first AI Video \ud83d\udc49",
+        "name": "David Roberts",
+        "pinned_tweet_id": "2033526409541636100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935745579960696832/B7dByvKW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33360,
+          "following_count": 179,
+          "like_count": 3096,
+          "listed_count": 209,
+          "media_count": 161,
+          "tweet_count": 1065
+        },
+        "url": "https://t.co/cu5JWiQi19",
+        "username": "recap_david",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-07-28T09:02:50.000Z",
+        "description": "Experimenting with AI at Google DeepMind",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fofr.ai",
+                "end": 23,
+                "expanded_url": "http://fofr.ai",
+                "start": 0,
+                "url": "https://t.co/CMheaIvtnD"
+              }
+            ]
+          }
+        },
+        "id": "1552580106257928192",
+        "location": "\ud83e\udeb4",
+        "name": "fofr",
+        "pinned_tweet_id": "2017543881735172525",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1732174612178350080/X1uR3MvQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53911,
+          "following_count": 1490,
+          "like_count": 30914,
+          "listed_count": 1215,
+          "media_count": 5048,
+          "tweet_count": 12205
+        },
+        "url": "https://t.co/CMheaIvtnD",
+        "username": "fofrAI",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-01-11T02:45:16.000Z",
+        "description": "Agi 2029 - Applied in RL, CL, and generalization | Program Manager | Investing in early startups \ud83d\udcc8 E/CC \ud83e\uddbe\ud83e\udd16",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asciibench.com",
+                "end": 23,
+                "expanded_url": "https://www.asciibench.com/",
+                "start": 0,
+                "url": "https://t.co/x7yNJRLtTu"
+              }
+            ]
+          }
+        },
+        "id": "1613004034096381952",
+        "name": "Chris",
+        "pinned_tweet_id": "2035078082433020144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001137569275256832/bO_iEVnF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36669,
+          "following_count": 1187,
+          "like_count": 45606,
+          "listed_count": 539,
+          "media_count": 4142,
+          "tweet_count": 28014
+        },
+        "url": "https://t.co/x7yNJRLtTu",
+        "username": "chatgpt21",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-10-24T22:38:37.000Z",
+        "description": "Partner @a16z AI \ud83e\udd16 and twin to @omooretweets | Investor in @elevenlabs, @bfl_ml, @hedra_labs, @krea_ai, @MireloAI, @ShizukuAILabs, @wabi, @WaveFormsAI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 8,
+                "username": "a16z"
+              },
+              {
+                "end": 44,
+                "start": 31,
+                "username": "omooretweets"
+              },
+              {
+                "end": 70,
+                "start": 59,
+                "username": "elevenlabs"
+              },
+              {
+                "end": 79,
+                "start": 72,
+                "username": "bfl_ml"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "hedra_labs"
+              },
+              {
+                "end": 102,
+                "start": 94,
+                "username": "krea_ai"
+              },
+              {
+                "end": 113,
+                "start": 104,
+                "username": "MireloAI"
+              },
+              {
+                "end": 129,
+                "start": 115,
+                "username": "ShizukuAILabs"
+              },
+              {
+                "end": 136,
+                "start": 131,
+                "username": "wabi"
+              },
+              {
+                "end": 150,
+                "start": 138,
+                "username": "WaveFormsAI"
+              }
+            ]
+          }
+        },
+        "id": "922955517030408192",
+        "location": "San Francisco, CA",
+        "name": "Justine Moore",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987694712883691520/gK8yLQrE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161557,
+          "following_count": 957,
+          "like_count": 48194,
+          "listed_count": 2182,
+          "media_count": 3743,
+          "tweet_count": 11583
+        },
+        "username": "venturetwins",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2014-12-11T18:10:28.000Z",
+        "description": "McAfee Professor of Engineering @MIT; Co-Founder & CTO at Unreasonable Labs; AI-Driven Scientific Discovery",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 32,
+                "username": "MIT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "meche.mit.edu/people/faculty\u2026",
+                "end": 23,
+                "expanded_url": "https://meche.mit.edu/people/faculty/mbuehler@mit.edu",
+                "start": 0,
+                "url": "https://t.co/YY10ChEC0W"
+              }
+            ]
+          }
+        },
+        "id": "2915980918",
+        "location": "Cambridge, MA",
+        "name": "Markus J. Buehler",
+        "pinned_tweet_id": "2035311851563565551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1133792154181021696/vn_-rmPd_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17795,
+          "following_count": 2345,
+          "like_count": 18215,
+          "listed_count": 221,
+          "media_count": 1216,
+          "tweet_count": 6293
+        },
+        "url": "https://t.co/YY10ChEC0W",
+        "username": "ProfBuehlerMIT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2018-08-03T14:04:31.000Z",
+        "description": "searching for patterns | AI @limitlessFT | @26cryptocapital | Prev. @coinbase @consensys",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "limitlessFT"
+              },
+              {
+                "end": 59,
+                "start": 43,
+                "username": "26cryptocapital"
+              },
+              {
+                "end": 77,
+                "start": 68,
+                "username": "coinbase"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "consensys"
+              }
+            ]
+          }
+        },
+        "id": "1025381906173583361",
+        "location": "Metaverse",
+        "name": "Ejaaz",
+        "pinned_tweet_id": "2028990731747049785",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028549983431987200/A0a062o__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50474,
+          "following_count": 694,
+          "like_count": 56314,
+          "listed_count": 1605,
+          "media_count": 315,
+          "tweet_count": 4573
+        },
+        "username": "cryptopunk7213",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-06-29T12:51:14.000Z",
+        "description": "shitposting & building.",
+        "id": "1277585390254186496",
+        "name": "CG",
+        "pinned_tweet_id": "1950524713241071993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955738644528160769/cgVyKTcs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17572,
+          "following_count": 856,
+          "like_count": 144122,
+          "listed_count": 174,
+          "media_count": 2971,
+          "tweet_count": 82941
+        },
+        "username": "cgtwts",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-09-19T09:41:12.000Z",
+        "description": "Follow Me.\n\nAs mentioned in Codex\nAs mentioned in @theinformation\nand @DaphneB76234\n\nhttps://t.co/WmRvQs4DAZ \nhttps://t.co/0pUPZy2C8j \nhttps://t.co/kR8Q677Nwg",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 50,
+                "username": "theinformation"
+              },
+              {
+                "end": 83,
+                "start": 70,
+                "username": "DaphneB76234"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tpot.live",
+                "end": 108,
+                "expanded_url": "http://tpot.live",
+                "start": 85,
+                "url": "https://t.co/WmRvQs4DAZ"
+              },
+              {
+                "display_url": "jasonbotterill.com",
+                "end": 133,
+                "expanded_url": "http://jasonbotterill.com",
+                "start": 110,
+                "url": "https://t.co/0pUPZy2C8j"
+              },
+              {
+                "display_url": "asciibench.com",
+                "end": 158,
+                "expanded_url": "http://asciibench.com",
+                "start": 135,
+                "url": "https://t.co/kR8Q677Nwg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "asciibench.com",
+                "end": 23,
+                "expanded_url": "http://asciibench.com",
+                "start": 0,
+                "url": "https://t.co/kR8Q677Nwg"
+              }
+            ]
+          }
+        },
+        "id": "1571796477542035456",
+        "location": "Blood Gulch",
+        "name": "JB",
+        "pinned_tweet_id": "2033023757925888398",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004874708161101829/GAwOd1wv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5476,
+          "following_count": 601,
+          "like_count": 100755,
+          "listed_count": 52,
+          "media_count": 8776,
+          "tweet_count": 25603
+        },
+        "url": "https://t.co/kR8Q677Nwg",
+        "username": "JasonBotterill",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-02-13T23:26:42.000Z",
+        "description": "Professor scientist, immunologist, biomedical engineer & Biohacker. ALL IN ON AI ! Interests: longevity, BioAI, AI coding, robotics, Space, Scifi, Singularity",
+        "id": "1228098150012981249",
+        "location": "Connecticut, USA",
+        "name": "Derya Unutmaz, MD",
+        "pinned_tweet_id": "1929313857970807227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973918300947046400/Ez8Latw2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 337641,
+          "following_count": 7832,
+          "like_count": 90908,
+          "listed_count": 1196,
+          "media_count": 3622,
+          "tweet_count": 35445
+        },
+        "username": "DeryaTR_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-08-23T18:33:15.000Z",
+        "description": "17y/o  @AlphaSchoolATX  Building the next generation of Ed-tech that will reach 1 billion kids.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 7,
+                "username": "AlphaSchoolATX"
+              }
+            ]
+          }
+        },
+        "id": "1694417458931658753",
+        "name": "Austin Way",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030331896014757888/ECH2xGgK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4913,
+          "following_count": 150,
+          "like_count": 434,
+          "listed_count": 32,
+          "media_count": 12,
+          "tweet_count": 647
+        },
+        "username": "AustinA_Way",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-09-14T15:44:30.000Z",
+        "description": "Currently building @OpenPipeAI (acquired by @CoreWeave). Formerly @ycombinator, @google.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 19,
+                "username": "OpenPipeAI"
+              },
+              {
+                "end": 54,
+                "start": 44,
+                "username": "CoreWeave"
+              },
+              {
+                "end": 78,
+                "start": 66,
+                "username": "ycombinator"
+              },
+              {
+                "end": 87,
+                "start": 80,
+                "username": "google"
+              }
+            ]
+          }
+        },
+        "id": "823506858",
+        "location": "Seattle",
+        "name": "Kyle Corbitt",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991638137173688320/cAEpKRUy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19930,
+          "following_count": 275,
+          "like_count": 6735,
+          "listed_count": 404,
+          "media_count": 259,
+          "tweet_count": 2911
+        },
+        "username": "corbtt",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-05-16T15:23:25.000Z",
+        "description": "Geospatial, AI, open source.\n\nBuilding: https://t.co/LK0sd3EBsx",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "clearforkintelligence.com",
+                "end": 63,
+                "expanded_url": "https://clearforkintelligence.com",
+                "start": 40,
+                "url": "https://t.co/LK0sd3EBsx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "walker-data.com",
+                "end": 23,
+                "expanded_url": "https://walker-data.com/",
+                "start": 0,
+                "url": "https://t.co/VNbiFL7s32"
+              }
+            ]
+          }
+        },
+        "id": "144529492",
+        "location": "Fort Worth, TX",
+        "name": "Kyle Walker",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1816195008493498368/QBhVZ1l__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18573,
+          "following_count": 352,
+          "like_count": 6328,
+          "listed_count": 374,
+          "media_count": 1926,
+          "tweet_count": 8187
+        },
+        "url": "https://t.co/VNbiFL7s32",
+        "username": "kyle_e_walker",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2007-01-21T20:23:15.000Z",
+        "description": "Shopify CEO by day, Dad in evening, hacker at night, Aspiring comprehensivist. \n+ qmd !",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "changelog.shopify.com",
+                "end": 23,
+                "expanded_url": "https://changelog.shopify.com/",
+                "start": 0,
+                "url": "https://t.co/kOfIOuNdwf"
+              }
+            ]
+          }
+        },
+        "id": "676573",
+        "location": "Canada",
+        "name": "tobi lutke",
+        "pinned_tweet_id": "2013449759365755101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999293930936909824/_HWYanot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 458380,
+          "following_count": 2166,
+          "like_count": 7589,
+          "listed_count": 4458,
+          "media_count": 495,
+          "tweet_count": 8508
+        },
+        "url": "https://t.co/kOfIOuNdwf",
+        "username": "tobi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-10-16T21:59:01.000Z",
+        "description": "Think smarter, not harder. Meet your brain's new best friend \ud83d\udcd2",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "notebooklm.google",
+                "end": 23,
+                "expanded_url": "http://notebooklm.google",
+                "start": 0,
+                "url": "https://t.co/a6CqJGzmAz"
+              }
+            ]
+          }
+        },
+        "id": "1846671939437252609",
+        "name": "NotebookLM",
+        "pinned_tweet_id": "2034688795652816948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1861084152054849547/uKBhfKBo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 215441,
+          "following_count": 16,
+          "like_count": 5028,
+          "listed_count": 1945,
+          "media_count": 139,
+          "tweet_count": 1379
+        },
+        "url": "https://t.co/a6CqJGzmAz",
+        "username": "NotebookLM",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

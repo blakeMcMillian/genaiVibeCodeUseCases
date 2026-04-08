@@ -1,0 +1,164 @@
+{
+  "attached_media": [
+    {
+      "height": 896,
+      "media_key": "3_1991522554713096192",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G6NPNkPaQAA1a41.jpg",
+      "width": 1200
+    }
+  ],
+  "author": {
+    "created_at": "2008-03-12T05:51:53.000Z",
+    "description": "CEO,  Google and Alphabet",
+    "id": "14130366",
+    "name": "Sundar Pichai",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1710036756731510784/FyfFgM-B_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 6066086,
+      "following_count": 190,
+      "like_count": 1150,
+      "listed_count": 11416,
+      "media_count": 348,
+      "tweet_count": 2652
+    },
+    "username": "sundarpichai",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "OCR Based, Image Annotation",
+    "tweet_id": "1991522556642488811",
+    "tweet_url": "https://x.com/sundarpichai/status/1991522556642488811?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_1991522554713096192"
+      ]
+    },
+    "author_id": "14130366",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Chief Executive Officer of Google",
+          "id": "827096360121819136",
+          "name": "Sundar Pichai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Chief Executive Officer of Google",
+          "id": "827096360121819136",
+          "name": "Sundar Pichai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Tech Professionals",
+          "id": "1091420346660470784",
+          "name": "Tech personalities"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1166406108623163392",
+          "name": "Business personalities"
+        }
+      }
+    ],
+    "conversation_id": "1991522556642488811",
+    "created_at": "2025-11-20T15:02:32.000Z",
+    "edit_controls": {
+      "editable_until": "2025-11-20T16:02:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "1991522556642488811"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 26,
+          "normalized_text": "Nano Banana",
+          "probability": 0.8888,
+          "start": 16,
+          "type": "Other"
+        },
+        {
+          "end": 53,
+          "normalized_text": "Nano Banana Pro",
+          "probability": 0.9019,
+          "start": 39,
+          "type": "Other"
+        },
+        {
+          "end": 189,
+          "normalized_text": "Gemini 3",
+          "probability": 0.9535,
+          "start": 182,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/iJgs3LthPP",
+          "end": 298,
+          "expanded_url": "https://x.com/sundarpichai/status/1991522556642488811/photo/1",
+          "media_key": "3_1991522554713096192",
+          "start": 275,
+          "url": "https://t.co/iJgs3LthPP"
+        }
+      ]
+    },
+    "id": "1991522556642488811",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 5497,
+      "impression_count": 4533145,
+      "like_count": 23774,
+      "quote_count": 612,
+      "reply_count": 821,
+      "retweet_count": 2009
+    },
+    "reply_settings": "everyone",
+    "text": "You went \ud83c\udf4c\ud83c\udf4c for Nano Banana. Now, meet Nano Banana Pro.\u00a0\n\nIt\u2019s SOTA for image generation + editing with more advanced world knowledge, text rendering, precision + controls. Built on Gemini 3, it\u2019s really good at complex infographics - much like how engineers see the world:) https://t.co/iJgs3LthPP"
+  }
+}

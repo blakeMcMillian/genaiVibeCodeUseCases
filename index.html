@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X API Content Deck — Bookmark Export Viewer</title>
+  <meta name="description" content="Interactive slide-deck viewer for exported X (Twitter) bookmark tweets with rich media, metrics, and metadata." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── Design Tokens ─── */
+    :root {
+      --bg-page:       #f7f7f8;
+      --bg-surface:    #ffffff;
+      --bg-elevated:   #ffffff;
+      --bg-subtle:     #f0f0f2;
+      --text-primary:  #1d1d1f;
+      --text-secondary:#6e6e73;
+      --text-tertiary: #aeaeb2;
+      --accent:        #0071e3;
+      --accent-light:  #e8f2fd;
+      --accent-green:  #34c759;
+      --border:        rgba(0, 0, 0, 0.06);
+      --border-hover:  rgba(0, 0, 0, 0.12);
+      --radius-sm:     12px;
+      --radius-md:     16px;
+      --radius-lg:     20px;
+      --radius-xl:     28px;
+      --shadow-xs:     0 1px 2px rgba(0,0,0,0.04);
+      --shadow-sm:     0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md:     0 4px 12px rgba(0,0,0,0.06), 0 1px 4px rgba(0,0,0,0.04);
+      --shadow-lg:     0 8px 30px rgba(0,0,0,0.08), 0 2px 8px rgba(0,0,0,0.04);
+      --shadow-xl:     0 20px 60px rgba(0,0,0,0.10), 0 4px 16px rgba(0,0,0,0.04);
+      --transition:    200ms cubic-bezier(.25,.1,.25,1);
+    }
+
+    /* ─── Reset & Base ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      min-height: 100%;
+      background: var(--bg-page);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, sans-serif;
+      font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    /* ─── Shell ─── */
+    .shell {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 16px 24px;
+      gap: 14px;
+      max-width: 1600px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    /* ─── Top Bar ─── */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 24px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .title-block h1 {
+      font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+      font-weight: 650;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+    }
+
+    .title-block p {
+      margin-top: 2px;
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: -0.005em;
+    }
+
+    /* ─── Deck Layout ─── */
+    .deck {
+      position: relative;
+      display: grid;
+      grid-template-columns: 48px 1fr 48px;
+      gap: 12px;
+      align-items: stretch;
+      flex: 1;
+      min-height: 0;
+    }
+
+    /* ─── Navigation Buttons ─── */
+    .nav {
+      align-self: center;
+      justify-self: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all var(--transition);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav:hover:not(:disabled) {
+      background: var(--bg-subtle);
+      border-color: var(--border-hover);
+      color: var(--text-primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nav:active:not(:disabled) {
+      transform: scale(0.92);
+    }
+
+    .nav:disabled {
+      opacity: 0.25;
+      cursor: default;
+    }
+
+    /* ─── Stage ─── */
+    .stage {
+      min-height: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: var(--bg-surface);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ─── Slides ─── */
+    .slide {
+      display: none;
+      height: 100%;
+      min-height: 0;
+      padding: 28px;
+      gap: 24px;
+      animation: slideIn 0.35s cubic-bezier(.25,.1,.25,1) both;
+    }
+
+    @keyframes slideIn {
+      0%   { opacity: 0; transform: translateX(10px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    .slide.active {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+    }
+
+    .left-col, .right-col {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(0,0,0,0.08) transparent;
+    }
+
+    .left-col::-webkit-scrollbar,
+    .right-col::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .left-col::-webkit-scrollbar-thumb,
+    .right-col::-webkit-scrollbar-thumb {
+      background: rgba(0,0,0,0.1);
+      border-radius: 999px;
+    }
+
+    /* ─── Glass Panel Base ─── */
+    .glass-panel {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      padding: 22px;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .glass-panel:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* ─── Hero Card ─── */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-height: 0;
+      position: relative;
+      overflow: hidden;
+      flex: 1;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -1px;
+      left: -1px;
+      right: -1px;
+      height: 3px;
+      border-radius: var(--radius-md) var(--radius-md) 0 0;
+      background: linear-gradient(90deg, var(--accent), rgba(0,113,227,0.2), transparent);
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.68rem;
+      font-weight: 650;
+      color: var(--accent);
+    }
+
+    .hero h2 {
+      font-size: clamp(1.5rem, 2.5vw, 2.4rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+      color: var(--text-primary);
+    }
+
+    .tweet-text {
+      white-space: pre-wrap;
+      font-size: 0.92rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      font-weight: 400;
+      letter-spacing: -0.005em;
+    }
+
+    /* ─── Media Card ─── */
+    .media-card {
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+      background: var(--bg-subtle) !important;
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 8px;
+      overflow: auto;
+      padding-right: 4px;
+      flex: 1;
+    }
+
+    .media-item {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      min-height: 280px;
+      transition: all var(--transition);
+    }
+
+    .media-item:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-md);
+    }
+
+    .media-item img,
+    .media-item video {
+      display: block;
+      width: 100%;
+      height: clamp(280px, 50vh, 560px);
+      object-fit: contain;
+      object-position: center;
+      background: #f2f2f4;
+    }
+
+    .media-caption {
+      padding: 10px 14px;
+      color: var(--text-tertiary);
+      font-size: 0.78rem;
+      line-height: 1.45;
+    }
+
+    /* ─── Footer ─── */
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-top: 1px solid var(--border);
+      padding: 12px 24px 14px;
+      color: var(--text-secondary);
+      background: var(--bg-surface);
+      border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    #counter {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    #footerMeta {
+      color: var(--text-tertiary);
+      font-size: 0.78rem;
+      max-width: 300px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .progress {
+      flex: 1;
+      height: 3px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+      margin: 0 16px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--accent);
+      transition: width 300ms cubic-bezier(.25,.1,.25,1);
+    }
+
+    /* ─── Loading & Error States ─── */
+    .error, .loading {
+      margin: auto;
+      max-width: 480px;
+      text-align: center;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      background: var(--bg-surface);
+      padding: 44px 36px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .error h2, .loading h2 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .error p, .loading p {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      font-size: 0.88rem;
+    }
+
+    .error code, .loading code {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .loading-spinner {
+      width: 32px;
+      height: 32px;
+      border: 2.5px solid var(--border);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      margin: 0 auto 20px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* ─── Keyboard Hint ─── */
+    .kbd {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 600;
+      margin: 0 2px;
+      box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+    }
+
+    /* ─── Slide Counter ─── */
+    .slide-counter {
+      margin-top: auto;
+      padding-top: 16px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-tertiary);
+      letter-spacing: 0.08em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ─── Responsive ─── */
+    @media (max-width: 1180px) {
+      .deck {
+        grid-template-columns: 1fr;
+      }
+      .nav { display: none; }
+      .slide.active {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .shell { padding: 10px; }
+      .topbar, .slide, .footer { padding-left: 14px; padding-right: 14px; }
+      .hero h2 { font-size: 1.35rem; }
+      .title-block h1 { font-size: 1rem; }
+      .slide { padding: 16px; }
+    }
+
+    /* ─── Scrollbar Global ─── */
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.08); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.15); }
+  </style>
+</head>
+<body>
+  <div class="shell">
+
+    <div class="deck">
+      <button class="nav" id="prevBtn" aria-label="Previous slide">‹</button>
+      <div class="stage" id="stage">
+        <div class="loading" id="loading">
+          <div class="loading-spinner"></div>
+          <h2>Loading Deck</h2>
+          <p>Reading the exported tweet records from this folder.</p>
+          <p style="margin-top:10px;">If this page shows a load error when opened directly from Finder, serve the folder with a simple local server.</p>
+        </div>
+      </div>
+      <button class="nav" id="nextBtn" aria-label="Next slide">›</button>
+    </div>
+
+    <div class="footer">
+      <div id="counter">0 / 0</div>
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <div id="footerMeta">Awaiting data</div>
+    </div>
+  </div>
+
+  <script>
+    const ROOT_PREFIX = "data/x-downloads/20260322-bookmark-tweets-api/";
+    const stage = document.getElementById("stage");
+    const counter = document.getElementById("counter");
+    const footerMeta = document.getElementById("footerMeta");
+    const progressBar = document.getElementById("progressBar");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    let slides = [];
+    let currentIndex = 0;
+
+    function normalizePath(path) {
+      if (!path) return "";
+      return path.startsWith(ROOT_PREFIX) ? path.slice(ROOT_PREFIX.length) : path;
+    }
+
+    function formatNumber(value) {
+      return new Intl.NumberFormat("en-US").format(value || 0);
+    }
+
+    /* ─── Professional Use-Case Descriptions ─── */
+
+    function safe(value, fallback = "—") {
+      if (value === null || value === undefined || value === "") return fallback;
+      return value;
+    }
+
+    function renderMedia(item) {
+      if (!item.downloaded_media || !item.downloaded_media.length) {
+        return `<div class="media-item"><div class="media-caption">No media available.</div></div>`;
+      }
+      return item.downloaded_media.map((media) => {
+        const file = normalizePath(media.file);
+        const preview = normalizePath(media.preview_file);
+        const isVideo = media.type === "video" || media.type === "animated_gif" || (file && file.endsWith(".mp4"));
+        const body = isVideo
+          ? `<video controls preload="metadata" ${preview ? `poster="${preview}"` : ""}><source src="${file}" /></video>`
+          : `<img src="${file}" alt="media" />`;
+        return `<div class="media-item">${body}</div>`;
+      }).join("");
+    }
+
+    const useCaseDescriptions = {
+      "1905325164247625987": {
+        category: "Creative Automation",
+        summary: "AI-powered interior design replaces traditional designer workflows. Users prompt a model with room photos and receive redesigned interiors instantly — eliminating the need for manual consultation and iteration."
+      },
+      "1991522556642488811": {
+        category: "Computer Vision",
+        summary: "OCR-based image annotation enables automated extraction and labeling of visual content. This capability supports large-scale document processing, accessibility tooling, and structured data generation from unstructured imagery."
+      },
+      "1912677574238421043": {
+        category: "Geospatial Intelligence",
+        summary: "Combining OCR with GPS triangulation to determine geographic location from visual cues in images. Applicable to reconnaissance, logistics planning, and field intelligence operations."
+      },
+      "1937199835318485177": {
+        category: "Emergency Response",
+        summary: "Using OCR-based navigation for emergency scenarios where traditional GPS may fail. Visual recognition of signage, landmarks, and environmental cues enables autonomous navigation in disaster and crisis contexts."
+      },
+      "1941896987793850720": {
+        category: "Generative Media",
+        summary: "Children's hand-drawn sketches are transformed into polished artwork and animated video sequences using generative AI — demonstrating accessible creative tools that bridge imagination and production-quality output."
+      },
+      "1992335982709055658": {
+        category: "Architectural Intelligence",
+        summary: "Generating accurate floor plans directly from photographs of physical spaces. Enables rapid digitization of existing structures for renovation planning, real estate documentation, and facility management."
+      },
+      "1994457383259590660": {
+        category: "Architectural Intelligence",
+        summary: "Image-to-floor-plan generation demonstrating AI's ability to interpret spatial layouts from visual input, producing structured architectural documents from real-world photographs at scale."
+      },
+      "1995420755832758568": {
+        category: "Architectural Intelligence",
+        summary: "Automated generation of detailed architectural plans from single images. Streamlines the design pipeline from site documentation to CAD-ready output, reducing manual drafting effort significantly."
+      },
+      "1905998185962643767": {
+        category: "Scientific Simulation",
+        summary: "Real-time sub-atomic particle simulation generated through AI models. Enables interactive exploration of quantum-scale physics for education, research visualization, and scientific communication."
+      },
+      "1921210422742626449": {
+        category: "EdTech",
+        summary: "Transforming YouTube video content into structured interactive learning applications. AI extracts key concepts, generates quizzes, and builds navigable lesson formats — automating course development pipelines."
+      },
+      "1990814567820058641": {
+        category: "Industrial Training",
+        summary: "AI-generated learning simulator for nuclear power plant operations. Creates immersive, scenario-based training environments without physical infrastructure, enabling safe and scalable operator education."
+      },
+      "2002820278733386227": {
+        category: "EdTech",
+        summary: "AI-powered learning simulator that generates interactive educational experiences. Demonstrates the capability to create dynamic, context-aware training modules from minimal input descriptions."
+      },
+      "2007987682681782457": {
+        category: "Consumer AI",
+        summary: "Automated recipe creation using AI to analyze ingredients and generate step-by-step cooking instructions. Applicable to meal planning apps, dietary management tools, and food-service automation."
+      },
+      "2017403978342969599": {
+        category: "World Simulation",
+        summary: "Google DeepMind's Genie 3 model demonstrates advanced world-simulation capabilities — generating interactive, explorable environments from static images. Suggests deep potential for gaming, training, and spatial reasoning."
+      },
+      "2017824595819032832": {
+        category: "World Simulation",
+        summary: "Genie 3's nostalgia simulation generates interactive, navigable 3D environments from historical photographs. Enables immersive re-creation of past eras for education, cultural preservation, and entertainment."
+      },
+      "2018198584508760108": {
+        category: "World Simulation",
+        summary: "Using a historical WWI photograph as input, Genie 3 generates a playable naval battle simulation — no traditional game engine required. AI dynamically constructs the entire interactive world in real time."
+      },
+      "1952845984784105688": {
+        category: "World Simulation",
+        summary: "Genie 3 enables open-ended world exploration and generative game experiences. Users can navigate AI-constructed environments interactively — demonstrating a paradigm shift in procedural content generation."
+      },
+      "2022635227609268480": {
+        category: "Advanced Manufacturing",
+        summary: "End-to-end pipeline from image input to 3D-printed structural design. AI generates an interactive design suite with simulation, optimization, and STL export — validated via physical load testing. A breakthrough in AI-assisted materials engineering."
+      },
+      "2032826128306470987": {
+        category: "Biotech & Precision Medicine",
+        summary: "AI-driven DNA sequencing and protein modeling used to design a custom cancer vaccine for a canine patient. Combined ChatGPT for mutation analysis with AlphaFold for protein structure prediction — resulting in 50% tumor reduction within weeks."
+      },
+      "2032863625128587534": {
+        category: "Marketing Operations",
+        summary: "Anthropic scaled its entire marketing operation through a single non-technical operator using Claude Code. AI agents automated ad optimization, creative generation, and performance analysis — achieving 10× output increase and 41% above-average conversion rates."
+      },
+      "2031855986303254926": {
+        category: "Legacy Software Engineering",
+        summary: "AI reverse-engineered a legacy game ISO to run natively on an unsupported platform. Codex autonomously analyzed binary formats, implemented compatibility layers, and produced a working cross-platform build from a single instruction."
+      },
+      "2033935291573035063": {
+        category: "Autonomous Agents",
+        summary: "AI-driven persona simulation for service testing and feedback. Agentic personas — each with distinct behaviors, goals, and preferences — interact with a live service autonomously, generating structured feedback that would traditionally require human user testing. Enables rapid iteration without recruiting real users."
+      },
+      "2009003003630735616": {
+        category: "Autonomous Agents",
+        summary: "An AI agent autonomously completed an end-to-end e-commerce workflow: processing a return, selecting the correct replacement size, and placing a new order — all from a two-sentence natural language instruction."
+      },
+      "2019789596586881499": {
+        category: "Civic Technology",
+        summary: "AI-assisted geospatial visualization of code compliance violations. Built interactively in 10 minutes using Claude Code with the ArcGIS SDK — demonstrating how AI accelerates GIS application development for government and urban planning."
+      },
+      "2010438500609663110": {
+        category: "Healthcare Technology",
+        summary: "AI generated a custom HTML-based medical image viewer from raw MRI scan data, replacing proprietary commercial software. Demonstrates how AI can democratize access to medical visualization tools."
+      },
+      "2029261904716415146": {
+        category: "Content Production",
+        summary: "NotebookLM's automated explainer video generation replaces traditional video design workflows. A single product launch disrupts an entire content production category — enabling anyone to create polished educational videos from source material."
+      }
+    };
+
+    function cleanText(text) {
+      if (!text) return "";
+      return text
+        .replace(/https?:\/\/t\.co\/\S+/g, "")
+        .replace(/https?:\/\/\S+/g, "")
+        .replace(/\b(fucking|fuck)\b/gi, "")
+        .replace(/\n{3,}/g, "\n\n")
+        .replace(/\s{2,}/g, " ")
+        .trim();
+    }
+
+    function buildSlide(item, index, total) {
+      const tweet = item.tweet || {};
+      const useCase = useCaseDescriptions[item.tweet_id];
+      const category = useCase?.category || "Use Case";
+      const description = useCase?.summary || cleanText(safe(tweet.note_tweet?.text || tweet.text, ""));
+
+      return `
+        <section class="slide ${index === 0 ? "active" : ""}" data-index="${index}">
+          <div class="left-col">
+            <div class="hero glass-panel">
+              <div class="eyebrow">${category}</div>
+              <h2>${safe(item.title)}</h2>
+              <p class="tweet-text">${description}</p>
+              <div class="slide-counter">${index + 1} / ${total}</div>
+            </div>
+          </div>
+
+          <div class="right-col">
+            <div class="media-card glass-panel">
+              <div class="media-grid">${renderMedia(item)}</div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function updateDeck() {
+      slides.forEach((slide, idx) => slide.classList.toggle("active", idx === currentIndex));
+      const total = slides.length || 1;
+      counter.textContent = `${currentIndex + 1} / ${slides.length}`;
+      footerMeta.textContent = slides.length ? slides[currentIndex].dataset.title || "Loaded" : "Awaiting data";
+      progressBar.style.width = `${((currentIndex + 1) / total) * 100}%`;
+      prevBtn.disabled = currentIndex === 0;
+      nextBtn.disabled = currentIndex === slides.length - 1;
+    }
+
+    function move(delta) {
+      const next = currentIndex + delta;
+      if (next < 0 || next >= slides.length) return;
+      currentIndex = next;
+      updateDeck();
+    }
+
+    async function loadDeck() {
+      const cb = `?_=${Date.now()}`;
+      try {
+        const manifestResp = await fetch(`./manifest.json${cb}`);
+        if (!manifestResp.ok) throw new Error(`manifest.json returned ${manifestResp.status}`);
+        const manifest = await manifestResp.json();
+
+        const records = await Promise.all(
+          manifest.items.map(async (item) => {
+            const recResp = await fetch(`./tweets/${item.tweet_id}/record.json${cb}`);
+            const record = recResp.ok ? await recResp.json() : {};
+            return {
+              ...item,
+              tweet: record.tweet || null,
+              author: record.author || null,
+              downloaded_media: [...(item.downloaded_media || []), ...(record.referenced_media_assets || [])],
+              attached_media: record.attached_media || [],
+              referenced_tweets: record.referenced_tweets || [],
+            };
+          })
+        );
+
+        /* stats removed — clean presentation mode */
+
+        stage.innerHTML = records.map((item, index) => buildSlide(item, index, records.length)).join("");
+        slides = Array.from(stage.querySelectorAll(".slide"));
+        slides.forEach((slide, idx) => {
+          slide.dataset.title = records[idx].title || records[idx].tweet_id;
+        });
+        currentIndex = 0;
+        updateDeck();
+      } catch (error) {
+        stage.innerHTML = `
+          <div class="error">
+            <h2>Deck load failed</h2>
+            <p>${String(error)}</p>
+            <p style="margin-top:10px;">Open this folder with a local static server if your browser blocks local <code>fetch()</code> calls.</p>
+            <p style="margin-top:6px;">Example: <code>cd data/x-downloads/20260322-bookmark-tweets-api && python3 -m http.server 8000</code></p>
+          </div>
+        `;
+      }
+    }
+
+    prevBtn.addEventListener("click", () => move(-1));
+    nextBtn.addEventListener("click", () => move(1));
+
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") move(-1);
+      if (event.key === "ArrowRight" || event.key === " ") move(1);
+    });
+
+    loadDeck();
+  </script>
+</body>
+</html>

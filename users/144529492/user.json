@@ -1,0 +1,45 @@
+{
+  "created_at": "2010-05-16T15:23:25.000Z",
+  "description": "Geospatial, AI, open source.\n\nBuilding: https://t.co/LK0sd3EBsx",
+  "entities": {
+    "description": {
+      "urls": [
+        {
+          "display_url": "clearforkintelligence.com",
+          "end": 63,
+          "expanded_url": "https://clearforkintelligence.com",
+          "start": 40,
+          "url": "https://t.co/LK0sd3EBsx"
+        }
+      ]
+    },
+    "url": {
+      "urls": [
+        {
+          "display_url": "walker-data.com",
+          "end": 23,
+          "expanded_url": "https://walker-data.com/",
+          "start": 0,
+          "url": "https://t.co/VNbiFL7s32"
+        }
+      ]
+    }
+  },
+  "id": "144529492",
+  "location": "Fort Worth, TX",
+  "name": "Kyle Walker",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1816195008493498368/QBhVZ1l__normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 18573,
+    "following_count": 352,
+    "like_count": 6328,
+    "listed_count": 374,
+    "media_count": 1926,
+    "tweet_count": 8187
+  },
+  "url": "https://t.co/VNbiFL7s32",
+  "username": "kyle_e_walker",
+  "verified": false,
+  "verified_type": "none"
+}

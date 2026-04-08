@@ -1,0 +1,19 @@
+{
+  "created_at": "2008-03-12T05:51:53.000Z",
+  "description": "CEO,  Google and Alphabet",
+  "id": "14130366",
+  "name": "Sundar Pichai",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1710036756731510784/FyfFgM-B_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 6066086,
+    "following_count": 190,
+    "like_count": 1150,
+    "listed_count": 11416,
+    "media_count": 348,
+    "tweet_count": 2652
+  },
+  "username": "sundarpichai",
+  "verified": true,
+  "verified_type": "blue"
+}

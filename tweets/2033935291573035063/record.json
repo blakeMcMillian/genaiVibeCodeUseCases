@@ -1,0 +1,173 @@
+{
+  "attached_media": [],
+  "author": {
+    "created_at": "2020-02-13T23:26:42.000Z",
+    "description": "Professor scientist, immunologist, biomedical engineer & Biohacker. ALL IN ON AI ! Interests: longevity, BioAI, AI coding, robotics, Space, Scifi, Singularity",
+    "id": "1228098150012981249",
+    "location": "Connecticut, USA",
+    "name": "Derya Unutmaz, MD",
+    "pinned_tweet_id": "1929313857970807227",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1973918300947046400/Ez8Latw2_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 337641,
+      "following_count": 7832,
+      "like_count": 90908,
+      "listed_count": 1196,
+      "media_count": 3622,
+      "tweet_count": 35445
+    },
+    "username": "DeryaTR_",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2032956225038725120"
+        ]
+      },
+      "author_id": "1694417458931658753",
+      "conversation_id": "2032956287168675945",
+      "created_at": "2026-03-14T23:05:24.000Z",
+      "edit_controls": {
+        "editable_until": "2026-03-15T00:05:24.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2032956287168675945"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 127,
+            "normalized_text": "Qwen",
+            "probability": 0.7424,
+            "start": 124,
+            "type": "Other"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/7GHIQ7n6l3",
+            "end": 301,
+            "expanded_url": "https://x.com/AustinA_Way/status/2032956287168675945/video/1",
+            "media_key": "13_2032956225038725120",
+            "start": 278,
+            "url": "https://t.co/7GHIQ7n6l3"
+          }
+        ]
+      },
+      "id": "2032956287168675945",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 1024,
+              "id": "1910206604928286720",
+              "start": 1016,
+              "username": "clawcon"
+            },
+            {
+              "end": 1033,
+              "id": "784304",
+              "start": 1028,
+              "username": "sxsw"
+            }
+          ]
+        },
+        "text": "I've been teaching 100,000 fake students for 2 weeks.\n\nand used them to build the best AP prep system in the world.\n\nI took Qwen 3 8B models and gave them simulated human memory.\n\nNow every night thousands of simulated students start with zero knowledge of the social sciences. Their only training is our adaptive curriculum. They work through it, then take a full AP (advanced placement) practice exam.\n\nThe first batch averaged a 3 on their exam. (~45th percentile) \n\nThen the agents looked at where they failed, and improved the algorithm. Again, and again, and again.\n\nTwo weeks later, the average is 4.43 (~80th percentile)\n\nThis is such an insane number because the curriculum they worked through is ONLY basic knowledge and comprehension. \n\nThey were never taught how to build an argument, contextualize evidence, or even shown the exam rubric.\n...And yet they're averaging 80th percentile on an exam that requires all of it.\n\nBasically built a machine learning feedback loop for edtech.\n\nSpoke about this at @clawcon  & @sxsw  last week. This is just the beginning."
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1552,
+        "impression_count": 274330,
+        "like_count": 1323,
+        "quote_count": 29,
+        "reply_count": 58,
+        "retweet_count": 111
+      },
+      "reply_settings": "everyone",
+      "text": "I've been teaching 100,000 fake students for 2 weeks.\n\nand used them to build the best AP prep system in the world.\n\nI took Qwen 3 8B models and gave them simulated human memory.\n\nNow every night thousands of simulated students start with zero knowledge of the social sciences. https://t.co/7GHIQ7n6l3"
+    }
+  ],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/2008343473775407149",
+    "title": "Agentic Service Simulator",
+    "tweet_id": "2033935291573035063",
+    "tweet_url": "https://x.com/DeryaTR_/status/2033935291573035063?s=20"
+  },
+  "tweet": {
+    "author_id": "1228098150012981249",
+    "conversation_id": "2033935291573035063",
+    "created_at": "2026-03-17T15:55:36.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-17T16:55:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2033935291573035063"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 33,
+          "normalized_text": "AI",
+          "probability": 0.6419,
+          "start": 32,
+          "type": "Organization"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 95,
+          "id": "866142922458247168",
+          "start": 80,
+          "username": "AlphaSchoolATX"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/austina_way/st…",
+          "end": 149,
+          "expanded_url": "https://twitter.com/austina_way/status/2032956287168675945",
+          "start": 126,
+          "url": "https://t.co/Cjvg03XOin"
+        }
+      ]
+    },
+    "id": "2033935291573035063",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 210,
+      "impression_count": 38995,
+      "like_count": 220,
+      "quote_count": 1,
+      "reply_count": 6,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2032956287168675945",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "One of the coolest use cases of AI agents I've seen, from a 17-year-old student @AlphaSchoolATX! It’s mind boggling actually! https://t.co/Cjvg03XOin"
+  },
+  "referenced_media_assets": [
+    {
+      "file": "data/x-downloads/20260322-bookmark-tweets-api/tweets/2033935291573035063/referenced_13_2032956225038725120.mp4",
+      "media_key": "13_2032956225038725120",
+      "type": "video",
+      "source": "referenced_tweet",
+      "source_tweet_id": "2032956287168675945",
+      "preview_file": "data/x-downloads/20260322-bookmark-tweets-api/tweets/2033935291573035063/referenced_13_2032956225038725120_preview.jpg"
+    }
+  ]
+}

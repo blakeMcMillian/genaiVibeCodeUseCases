@@ -1,0 +1,207 @@
+{
+  "attached_media": [
+    {
+      "duration_ms": 11700,
+      "height": 1080,
+      "media_key": "13_1941896792590667776",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1941896792590667776/img/ZI2Wzoo1u0p-ZdIy.jpg",
+      "public_metrics": {
+        "view_count": 456358
+      },
+      "type": "video",
+      "variants": [
+        {
+          "bit_rate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/1600x1080/BvGQfClJwm5VRMpO.mp4"
+        },
+        {
+          "bit_rate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/1066x720/2OjO8keE1-QDCk9a.mp4"
+        },
+        {
+          "bit_rate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/400x270/3vRArXAY4JcJ70hb.mp4"
+        },
+        {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/1941896792590667776/pl/d9mi64hyV1xpFdc_.m3u8"
+        },
+        {
+          "bit_rate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/1941896792590667776/vid/avc1/532x360/5VtA71HX__YaCaCf.mp4"
+        }
+      ],
+      "width": 1600
+    }
+  ],
+  "author": {
+    "created_at": "2021-10-12T23:46:44.000Z",
+    "description": "Doing Weird Stuff | Building Ai Workflows w. @Weavy_ai | Ai Keynote Speaker | \ud83c\udf99\ufe0f Co-host of the Midjourney @FastHours podcast | YOUTUBE \ud83d\udc47",
+    "entities": {
+      "description": {
+        "mentions": [
+          {
+            "end": 54,
+            "start": 45,
+            "username": "Weavy_ai"
+          },
+          {
+            "end": 117,
+            "start": 107,
+            "username": "FastHours"
+          }
+        ]
+      },
+      "url": {
+        "urls": [
+          {
+            "display_url": "youtube.com/@MidjourneyFas\u2026",
+            "end": 23,
+            "expanded_url": "https://www.youtube.com/@MidjourneyFastHours",
+            "start": 0,
+            "url": "https://t.co/rruJuEHVr2"
+          }
+        ]
+      }
+    },
+    "id": "1448072633841553411",
+    "location": "Brooklyn, NY",
+    "name": "Rory Flynn",
+    "pinned_tweet_id": "1889119107015979015",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1738602364263682048/nVXzG8nQ_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 28165,
+      "following_count": 688,
+      "like_count": 5031,
+      "listed_count": 482,
+      "media_count": 1367,
+      "tweet_count": 3996
+    },
+    "url": "https://t.co/rruJuEHVr2",
+    "username": "Ror_Fly",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Children drawing into Art and Videos",
+    "tweet_id": "1941896987793850720",
+    "tweet_url": "https://x.com/Ror_Fly/status/1941896987793850720?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "13_1941896792590667776"
+      ]
+    },
+    "author_id": "1448072633841553411",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1559921267322433536",
+          "name": "Midjourney"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1462809879609950219",
+          "name": "Digital artwork"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1537182142450372608",
+          "name": "AI image generation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1559921267322433536",
+          "name": "Midjourney"
+        }
+      }
+    ],
+    "conversation_id": "1941896987793850720",
+    "created_at": "2025-07-06T16:28:15.000Z",
+    "edit_controls": {
+      "editable_until": "2025-07-06T17:28:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1941896987793850720"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 116,
+          "normalized_text": "Midjourney",
+          "probability": 0.9422,
+          "start": 107,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hMd1dOdoXR",
+          "end": 299,
+          "expanded_url": "https://x.com/Ror_Fly/status/1941896987793850720/video/1",
+          "media_key": "13_1941896792590667776",
+          "start": 276,
+          "url": "https://t.co/hMd1dOdoXR"
+        }
+      ]
+    },
+    "id": "1941896987793850720",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {
+        "hashtags": [
+          {
+            "end": 356,
+            "start": 345,
+            "tag": "midjourney"
+          }
+        ]
+      },
+      "text": "My mom sent me a 30-year-old drawing...\n\nThat I made for her when I was a kid.\n\nNaturally, I animated with Midjourney..\n\n+ It's not perfect\n+ But it's awesome\n+ And it captures the innocent chaos \n+ Of my childhood imagination.\n\nYes, my mother is fighting a dragon...\n\nWith a rainbow wooden spoon.\n\nMoral of the story - Do this with your kids.\n\n#midjourney"
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 3826,
+      "impression_count": 626124,
+      "like_count": 7124,
+      "quote_count": 93,
+      "reply_count": 220,
+      "retweet_count": 597
+    },
+    "reply_settings": "everyone",
+    "text": "My mom sent me a 30-year-old drawing...\n\nThat I made for her when I was a kid.\n\nNaturally, I animated with Midjourney..\n\n+ It's not perfect\n+ But it's awesome\n+ And it captures the innocent chaos \n+ Of my childhood imagination.\n\nYes, my mother is fighting a dragon...\n\nWith a https://t.co/hMd1dOdoXR"
+  }
+}

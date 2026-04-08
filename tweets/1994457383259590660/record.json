@@ -1,0 +1,257 @@
+{
+  "attached_media": [
+    {
+      "height": 1118,
+      "media_key": "3_1994457379589820416",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G628a24bkAARhfM.jpg",
+      "width": 2048
+    },
+    {
+      "height": 1118,
+      "media_key": "3_1994457379581341696",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G628a22aMAAtArP.jpg",
+      "width": 2048
+    },
+    {
+      "height": 1118,
+      "media_key": "3_1994457379568848901",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G628a2zbkAU0Pdi.jpg",
+      "width": 2048
+    },
+    {
+      "height": 1118,
+      "media_key": "3_1994457379577221120",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G628a21bUAAT98s.jpg",
+      "width": 2048
+    }
+  ],
+  "author": {
+    "created_at": "2020-05-21T15:26:16.000Z",
+    "description": "\ud83e\udd16 \ud83d\ude97 \ud83e\udd16 \ud83d\ude95",
+    "entities": {
+      "url": {
+        "urls": [
+          {
+            "display_url": "sponsor.wholemars.com",
+            "end": 23,
+            "expanded_url": "http://sponsor.wholemars.com",
+            "start": 0,
+            "url": "https://t.co/QmsKvMsFxC"
+          }
+        ]
+      }
+    },
+    "id": "1263491240336769026",
+    "location": "San Francisco + Los Angeles",
+    "name": "Whole Mars Catalog",
+    "pinned_tweet_id": "2035892552759738558",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1593688242771017728/1Ocz0cvu_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 836326,
+      "following_count": 29393,
+      "like_count": 736967,
+      "listed_count": 3766,
+      "media_count": 35342,
+      "tweet_count": 379041
+    },
+    "url": "https://t.co/QmsKvMsFxC",
+    "username": "wholemars",
+    "verified": true,
+    "verified_type": "blue"
+  },
+  "referenced_tweets": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1994277456115806208"
+        ]
+      },
+      "author_id": "30736937",
+      "conversation_id": "1994277461912375330",
+      "created_at": "2025-11-28T05:29:33.000Z",
+      "edit_controls": {
+        "editable_until": "2025-11-28T06:29:33.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "1994277461912375330"
+      ],
+      "entities": {
+        "annotations": [
+          {
+            "end": 60,
+            "normalized_text": "Anduril Fury",
+            "probability": 0.6051,
+            "start": 49,
+            "type": "Person"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/YRG3kH2AY3",
+            "end": 92,
+            "expanded_url": "https://x.com/johncoogan/status/1994277461912375330/photo/1",
+            "media_key": "3_1994277456115806208",
+            "start": 69,
+            "url": "https://t.co/YRG3kH2AY3"
+          }
+        ]
+      },
+      "id": "1994277461912375330",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 457,
+        "impression_count": 710761,
+        "like_count": 1159,
+        "quote_count": 22,
+        "reply_count": 70,
+        "retweet_count": 64
+      },
+      "reply_settings": "everyone",
+      "text": "Prompt: Make an \u201cincredible cross section\u201d of an Anduril Fury drone. https://t.co/YRG3kH2AY3"
+    }
+  ],
+  "source": {
+    "source_url": "https://x.com/i/bookmarks/1899297590291898622",
+    "title": "Floor Plan, from images",
+    "tweet_id": "1994457383259590660",
+    "tweet_url": "https://x.com/wholemars/status/1994457383259590660?s=20"
+  },
+  "tweet": {
+    "attachments": {
+      "media_keys": [
+        "3_1994457379589820416",
+        "3_1994457379581341696",
+        "3_1994457379568848901",
+        "3_1994457379577221120"
+      ]
+    },
+    "author_id": "1263491240336769026",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+          "id": "1310591085282910210",
+          "name": "Thanksgiving Day "
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+          "id": "1310591085282910210",
+          "name": "Thanksgiving Day "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for all years for Thanksgiving Day ",
+          "id": "1310591085282910210",
+          "name": "Thanksgiving Day "
+        }
+      }
+    ],
+    "conversation_id": "1994457383259590660",
+    "created_at": "2025-11-28T17:24:30.000Z",
+    "edit_controls": {
+      "editable_until": "2025-11-28T18:24:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1994457383259590660"
+    ],
+    "entities": {
+      "annotations": [
+        {
+          "end": 87,
+          "normalized_text": "Nano Banana Pro",
+          "probability": 0.8764,
+          "start": 73,
+          "type": "Other"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qnZWOK4n70",
+          "end": 239,
+          "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+          "media_key": "3_1994457379589820416",
+          "start": 216,
+          "url": "https://t.co/qnZWOK4n70"
+        },
+        {
+          "display_url": "pic.x.com/qnZWOK4n70",
+          "end": 239,
+          "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+          "media_key": "3_1994457379581341696",
+          "start": 216,
+          "url": "https://t.co/qnZWOK4n70"
+        },
+        {
+          "display_url": "pic.x.com/qnZWOK4n70",
+          "end": 239,
+          "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+          "media_key": "3_1994457379568848901",
+          "start": 216,
+          "url": "https://t.co/qnZWOK4n70"
+        },
+        {
+          "display_url": "pic.x.com/qnZWOK4n70",
+          "end": 239,
+          "expanded_url": "https://x.com/WholeMarsBlog/status/1994457383259590660/photo/1",
+          "media_key": "3_1994457379577221120",
+          "start": 216,
+          "url": "https://t.co/qnZWOK4n70"
+        },
+        {
+          "display_url": "x.com/johncoogan/sta\u2026",
+          "end": 263,
+          "expanded_url": "https://twitter.com/johncoogan/status/1994277461912375330",
+          "start": 240,
+          "url": "https://t.co/s2rR8Pwmur"
+        }
+      ]
+    },
+    "id": "1994457383259590660",
+    "lang": "en",
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 2433,
+      "impression_count": 599101,
+      "like_count": 3712,
+      "quote_count": 24,
+      "reply_count": 114,
+      "retweet_count": 291
+    },
+    "referenced_tweets": [
+      {
+        "id": "1994277461912375330",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "My uncle is a contractor. Last night at Thanksgiving dinner I showed him Nano Banana Pro. \n\nHe gave me a prompt for a house for he was working on, and it spit out plans within a minute. He was absolutely blown away. https://t.co/qnZWOK4n70 https://t.co/s2rR8Pwmur"
+  }
+}

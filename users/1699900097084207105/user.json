@@ -1,0 +1,35 @@
+{
+  "created_at": "2023-09-07T21:39:09.000Z",
+  "description": "Three.js dev shipping frictionless AAA experiences\nCommunity feedback drives the roadmap \u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\u25fc\ufe0f\nDrop demo \u2192 get your feedback \u2192 ship upgrades fast \ud83d\ude80",
+  "entities": {
+    "url": {
+      "urls": [
+        {
+          "display_url": "renderfiction.com",
+          "end": 23,
+          "expanded_url": "https://www.renderfiction.com/",
+          "start": 0,
+          "url": "https://t.co/wL0fCGkrlt"
+        }
+      ]
+    }
+  },
+  "id": "1699900097084207105",
+  "location": "North Carolina, USA",
+  "name": "renderfiction",
+  "pinned_tweet_id": "2030043673648357397",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1791121998610857984/bGDxmpxU_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 2176,
+    "following_count": 194,
+    "like_count": 5114,
+    "listed_count": 53,
+    "media_count": 771,
+    "tweet_count": 3169
+  },
+  "url": "https://t.co/wL0fCGkrlt",
+  "username": "renderfiction",
+  "verified": true,
+  "verified_type": "blue"
+}
